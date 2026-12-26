@@ -40,7 +40,7 @@ Manual QA Engineer: тестую веб, мобільні застосунки (
 ## Проєкти
 
 ### Offer AI
-*Конструктор резюме з ШІ · Android | Android, FastAPI, OpenAI API, PostgreSQL, PDF / DOCX* | https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai, https://moslyharmless.github.io/
+*Конструктор резюме з ШІ · Android | Android, FastAPI, OpenAI API, PostgreSQL, PDF / DOCX* | https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai
 Перетворює досвід користувача на резюме та супровідний лист за допомогою OpenAI, перекладає їх і експортує у PDF та DOCX, зручні для ATS. Опублікований у Google Play.
 - Валідація кожного поля форми: обов'язкові поля, обмеження довжини, кирилиця та спецсимволи
 - Експорт PDF і DOCX: верстка, шрифти та кодування для англійських і українських резюме

@@ -40,7 +40,7 @@ Manual QA Engineer who tests web, mobile (Android, iOS) and API products and has
 ## Projects
 
 ### Offer AI
-*AI resume builder · Android | Android, FastAPI, OpenAI API, PostgreSQL, PDF / DOCX* | https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai, https://moslyharmless.github.io/
+*AI resume builder · Android | Android, FastAPI, OpenAI API, PostgreSQL, PDF / DOCX* | https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai
 Turns a user's experience into a resume and cover letter with OpenAI, translates it and exports ATS-friendly PDF and DOCX files. Released on Google Play.
 - Validation of every form field: required fields, length limits, Cyrillic and special characters
 - PDF and DOCX export: layout, fonts and encoding for English and Ukrainian resumes

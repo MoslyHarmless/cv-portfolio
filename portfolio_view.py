@@ -41,7 +41,7 @@ def body(lang):
                    "url.cv": rel + "cv/" + CV_FILES[lang], "url.phone": CONTACTS["phone_href"],
                    "url.telegram": CONTACTS["telegram_url"], "url.email": "mailto:" + CONTACTS["email"],
                    "url.github": CONTACTS["github_url"], "url.linkedin": CONTACTS["linkedin_url"],
-                   "url.offer_play": source_links["offer-ai"]["play"], "url.offer_site": source_links["offer-ai"]["site"],
+                   "url.offer_play": source_links["offer-ai"]["play"],
                    "url.vpn_site": source_links["rushvpn"]["site"], "url.voice_site": source_links["voxflow"]["site"]})
     labels = LABELS[lang]
     params.update({"label." + k: value for k, value in labels.items() if k != "alt"})

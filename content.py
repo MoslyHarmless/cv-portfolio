@@ -32,7 +32,6 @@ PROJECTS = [
         "stack": ["Android", "FastAPI", "OpenAI API", "PostgreSQL", "PDF / DOCX"],
         "links": [
             ("play", "https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai"),
-            ("site", "https://moslyharmless.github.io/"),
         ],
         "en": {
             "kind": "AI resume builder · Android",
