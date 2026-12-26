@@ -21,6 +21,13 @@ class Elements(HTMLParser):
         return [a for t, a in self.nodes if t == tag]
 
 class SiteRegression(unittest.TestCase):
+    def test_search_console_verification(self):
+        expected="google-site-verification: googledb36915a2a38ae25.html"
+        self.assertEqual((ROOT/"googledb36915a2a38ae25.html").read_bytes(),expected.encode("ascii"))
+        metas=Elements(page("en")).attrs("meta")
+        self.assertEqual([a.get("content") for a in metas if a.get("name")=="google-site-verification"],
+                         ["Ze5hualLxpNl7kJtGa7P-U2ciAqW7i-XWByDMtr2btA"])
+
     def test_personal_first_and_portrait(self):
         for lang, suffix in PAGE_PATH.items():
             with self.subTest(lang=lang):
