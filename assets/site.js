@@ -1,58 +1,33 @@
-(function () {
+/* The two languages and cases work without JS. This enhances appearance and menus only. */
+(() => {
   const root = document.documentElement;
-  const header = document.querySelector(".site-header");
-  const nav = document.getElementById("nav");
-  const menuBtn = document.querySelector(".menu-toggle");
-
-  // Theme toggle: remembers an explicit choice, otherwise follows the system.
-  document.querySelector("[data-theme-toggle]")?.addEventListener("click", () => {
-    const dark = root.dataset.theme
-      ? root.dataset.theme === "dark"
-      : matchMedia("(prefers-color-scheme: dark)").matches;
-    root.dataset.theme = dark ? "light" : "dark";
-    try { localStorage.setItem("theme", root.dataset.theme); } catch (_) {}
-  });
-
-  // Mobile menu
-  const closeMenu = () => {
-    nav.classList.remove("open");
-    menuBtn.setAttribute("aria-expanded", "false");
-  };
-  menuBtn?.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    menuBtn.setAttribute("aria-expanded", String(open));
-  });
-  nav.addEventListener("click", (e) => { if (e.target.closest("a")) closeMenu(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); });
-
-  // Header border once the page scrolls
-  const onScroll = () => header.classList.toggle("scrolled", scrollY > 8);
-  addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
-
-  // Highlight the section in view
-  const links = new Map([...nav.querySelectorAll("a")].map((a) => [a.hash.slice(1), a]));
-  const spy = new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      links.forEach((a) => a.removeAttribute("aria-current"));
-      links.get(entry.target.id)?.setAttribute("aria-current", "true");
-    }
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  links.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
-
-  // Reveal on scroll
-  const items = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) { entry.target.classList.add("in"); io.unobserve(entry.target); }
-      }
-    }, { rootMargin: "0px 0px -8% 0px" });
-    items.forEach((el) => io.observe(el));
-  } else {
-    items.forEach((el) => el.classList.add("in"));
+  const theme = document.querySelector('[data-theme-toggle]');
+  const system = window.matchMedia('(prefers-color-scheme: dark)');
+  function explicit() {
+    try { const x = localStorage.getItem('theme'); return x === 'light' || x === 'dark' ? x : null; }
+    catch (_) { return null; }
   }
-
-  document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
+  function apply(value) {
+    root.dataset.theme = value;
+    theme?.setAttribute('aria-pressed', String(value === 'dark'));
+  }
+  apply(explicit() || (system.matches ? 'dark' : 'light'));
+  theme?.addEventListener('click', () => {
+    const x = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('theme', x); } catch (_) {}
+    apply(x);
+  });
+  system.addEventListener?.('change', () => { if (!explicit()) apply(system.matches ? 'dark' : 'light'); });
+  const menu = document.querySelector('.mobile-menu');
+  menu?.addEventListener('click', e => {
+    const anchor = e.target.closest('a[href^="#"]');
+    if (anchor) {
+      menu.open = false;
+      const section = document.getElementById(anchor.hash.slice(1));
+      if (section) { section.tabIndex = -1; section.focus({preventScroll:true}); }
+    }
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu?.open) { menu.open = false; menu.querySelector('summary').focus(); }
+  });
 })();

@@ -48,8 +48,8 @@ Turns a user's experience into a resume and cover letter with OpenAI, translates
 - Backend API in Postman: status codes, error payloads, timeouts
 
 ### RushVPN
-*VPN client · Android | Android, WireGuard, RevenueCat, AdMob* | https://play.google.com/store/apps/details?id=com.rushvpn.ukr, https://moslyharmless.github.io/rush-vpn-website/
-A fast WireGuard VPN client with a premium tier on RevenueCat. Released on Google Play.
+*VPN client · Android | Android, WireGuard, RevenueCat, AdMob* | https://moslyharmless.github.io/rush-vpn-website/
+A WireGuard VPN client with a premium tier on RevenueCat. Previously released on Google Play.
 - Network handover between Wi-Fi and mobile data: auto-reconnect and tunnel states
 - Subscription purchase, restore and expiry in the RevenueCat sandbox
 - Onboarding and the system VPN permission, including the denial path

@@ -1,0 +1,594 @@
+{
+  "global.skip-to-content": {
+    "en": "Skip to content",
+    "uk": "До змісту"
+  },
+  "nav.work": {
+    "en": "Work",
+    "uk": "Кейси"
+  },
+  "nav.services": {
+    "en": "Services",
+    "uk": "Послуги"
+  },
+  "nav.experience": {
+    "en": "Experience",
+    "uk": "Досвід"
+  },
+  "nav.contact": {
+    "en": "Contact",
+    "uk": "Контакти"
+  },
+  "top.manual-qa-engineer-product-developer": {
+    "en": "Manual QA Engineer · Product Developer",
+    "uk": "QA-інженер · Розробник продуктів"
+  },
+  "top.maksym": {
+    "en": "Maksym",
+    "uk": "Максим"
+  },
+  "top.kasianov": {
+    "en": "Kasianov.",
+    "uk": "Касьянов."
+  },
+  "top.i-test-mobile-apps-web-products-and": {
+    "en": "I test mobile apps, web products and APIs. I also build my own, then check what happens when things don’t go to plan.",
+    "uk": "Тестую мобільні застосунки, веб і API. Створюю власні продукти й перевіряю, що станеться, коли щось піде не за планом."
+  },
+  "top.explore-7-cases": {
+    "en": "Explore 7 cases",
+    "uk": "7 кейсів"
+  },
+  "top.download-cv-pdf": {
+    "en": "Download CV · PDF",
+    "uk": "Резюме · PDF"
+  },
+  "top.zhytomyr-ukraine-open-to-work": {
+    "en": "Zhytomyr, Ukraine · Open to work",
+    "uk": "Житомир, Україна · Відкритий до пропозицій"
+  },
+  "top.published-store-screen-studio-illustration": {
+    "en": "Published store screen · studio illustration",
+    "uk": "Екран із Google Play · ілюстрація"
+  },
+  "global.case-studies-in-this-portfolio": {
+    "en": "Case studies in this portfolio",
+    "uk": "Кейсів у портфоліо"
+  },
+  "global.english-ukrainian-native": {
+    "en": "English · Ukrainian native",
+    "uk": "Англійська · українська рідна"
+  },
+  "global.6-yrs": {
+    "en": "6 yrs",
+    "uk": "6 р."
+  },
+  "global.in-hardware-and-software-diagnostics": {
+    "en": "In hardware and software diagnostics",
+    "uk": "Досвіду в діагностиці техніки та ПЗ"
+  },
+  "work.portfolio-01": {
+    "en": "Portfolio / 01",
+    "uk": "Портфоліо / 01"
+  },
+  "work.selected-work": {
+    "en": "Selected work",
+    "uk": "Вибрані роботи"
+  },
+  "work.seven-projects-from-android-products-to-voice": {
+    "en": "Seven projects, from Android products to voice and messaging tools. Each case separates what the product does from how I tested it.",
+    "uk": "Сім проєктів: від Android-застосунків до голосових інструментів і ботів. У кожному кейсі — що робить продукт і як я його перевіряв."
+  },
+  "work.offer-ai": {
+    "en": "Offer AI",
+    "uk": "Offer AI"
+  },
+  "work.voxflow-temp-mail": {
+    "en": "VoxFlow Temp Mail",
+    "uk": "VoxFlow Temp Mail"
+  },
+  "work.rushvpn": {
+    "en": "RushVPN",
+    "uk": "RushVPN"
+  },
+  "work.nutriscan-ai": {
+    "en": "NutriScan AI",
+    "uk": "NutriScan AI"
+  },
+  "work.interview-ai": {
+    "en": "Interview AI",
+    "uk": "Interview AI"
+  },
+  "work.razom": {
+    "en": "Razom",
+    "uk": "Razom"
+  },
+  "work.voxflow-voice": {
+    "en": "VoxFlow Voice",
+    "uk": "VoxFlow Voice"
+  },
+  "offer-ai.from-work-history-to-an-exportable-r": {
+    "en": "From work history to an exportable résumé.",
+    "uk": "Від досвіду роботи до готового резюме."
+  },
+  "offer-ai.i-built-and-tested-an-android-r": {
+    "en": "I built and tested an Android résumé builder with a FastAPI backend. It turns structured experience into a résumé or cover letter, supports translation and exports documents. The Android app is available on Google Play.",
+    "uk": "Я створив і протестував Android-конструктор резюме з бекендом на FastAPI. Він формує резюме або супровідний лист із даних користувача, підтримує переклад та експортує документи. Android-застосунок доступний у Google Play."
+  },
+  "offer-ai.the-key-risk-is-not-whether-the": {
+    "en": "The key risk is not whether the PDF button works: it is whether the resulting document still preserves the person’s facts, Cyrillic text and layout.",
+    "uk": "Головний ризик не в тому, чи працює кнопка PDF, а в тому, чи зберігає документ факти про людину, кирилицю та верстку."
+  },
+  "offer-ai.google-play": {
+    "en": "Google Play",
+    "uk": "Google Play"
+  },
+  "offer-ai.product-website": {
+    "en": "Product website",
+    "uk": "Сайт продукту"
+  },
+  "offer-ai.what-i-tested": {
+    "en": "What I tested",
+    "uk": "Що я перевіряв"
+  },
+  "offer-ai.official-google-play-gallery-preview-and-templates": {
+    "en": "Official Google Play gallery · Preview and templates",
+    "uk": "Офіційна галерея Google Play · Перегляд і шаблони"
+  },
+  "bots.voxflow-mail-lifecycle": {
+    "en": "VoxFlow / Mail lifecycle",
+    "uk": "VoxFlow / Життєвий цикл скриньки"
+  },
+  "bots.min": {
+    "en": "min",
+    "uk": "хв"
+  },
+  "bots.create-an-address": {
+    "en": "Create an address",
+    "uk": "Створити адресу"
+  },
+  "bots.read-mail": {
+    "en": "Read mail",
+    "uk": "Отримати лист"
+  },
+  "bots.expire": {
+    "en": "Expire",
+    "uk": "Завершити"
+  },
+  "bots.service-flow-illustration-not-a-screenshot": {
+    "en": "Service flow · illustration, not a screenshot",
+    "uk": "Схема сервісу · не скриншот"
+  },
+  "bots.one-temporary-inbox-across-three-interfaces": {
+    "en": "One temporary inbox across three interfaces.",
+    "uk": "Одна тимчасова скринька в трьох інтерфейсах."
+  },
+  "bots.part-of-my-telegram-automation-work-a": {
+    "en": "Part of my Telegram automation work: a disposable inbox shared by the web service, Telegram bot and Firefox extension. The published extension lists a 20-minute address, message notifications and one-click code copying.",
+    "uk": "Частина моєї роботи з Telegram-автоматизацією: спільна тимчасова скринька для сайту, бота та розширення Firefox. В опублікованому розширенні є адреса на 20 хвилин, сповіщення та копіювання коду в один клік."
+  },
+  "bots.my-bot-testing-included-command-and-keyboard": {
+    "en": "My bot testing included command and keyboard handling, IMAP/SMTP delivery, message latency, attachments and verification codes. In separate bot projects I also worked on video downloads and booking flows.",
+    "uk": "У ботах я перевіряв команди й інлайн-клавіатури, доставку IMAP/SMTP, затримки, вкладення та коди підтвердження. В інших бот-проєктах також працював із завантаженням відео та сценаріями бронювання."
+  },
+  "bots.web-inbox": {
+    "en": "Web inbox",
+    "uk": "Вебскринька"
+  },
+  "bots.firefox-listing": {
+    "en": "Firefox listing",
+    "uk": "Firefox Add-ons"
+  },
+  "bots.telegram-bot": {
+    "en": "Telegram bot",
+    "uk": "Telegram-бот"
+  },
+  "rushvpn.connected-no-traffic": {
+    "en": "Connected. No traffic.",
+    "uk": "З’єднання є. Трафіку немає."
+  },
+  "rushvpn.i-built-and-tested-a-wireguard-client": {
+    "en": "I built and tested a WireGuard client with a paid tier. A network handover is a good example of a deceptive pass: the status can still say “Connected” even when requests do not go through.",
+    "uk": "Я створив і протестував WireGuard-клієнт з платним тарифом. Перемикання мережі — приклад оманливого успіху: індикатор показує «Підключено», хоча запити не проходять."
+  },
+  "rushvpn.project-website": {
+    "en": "Project website",
+    "uk": "Сайт проєкту"
+  },
+  "rushvpn.other-checks": {
+    "en": "Other checks",
+    "uk": "Інші перевірки"
+  },
+  "rushvpn.example-report-based-on-project-testing": {
+    "en": "Example report · based on project testing",
+    "uk": "Приклад звіту · за матеріалами тестування"
+  },
+  "rushvpn.environment": {
+    "en": "Environment",
+    "uk": "Умови"
+  },
+  "rushvpn.android-14-pixel-7-rushvpn-1-3": {
+    "en": "Android 14 · Pixel 7 · RushVPN 1.3",
+    "uk": "Android 14 · Pixel 7 · RushVPN 1.3"
+  },
+  "rushvpn.reproduce": {
+    "en": "Reproduce",
+    "uk": "Кроки"
+  },
+  "rushvpn.connect-on-wi-fi-load-a-page": {
+    "en": "Connect on Wi-Fi, load a page, disable Wi-Fi with mobile data enabled and reload.",
+    "uk": "Підключитися через Wi-Fi, відкрити сторінку, вимкнути Wi-Fi з активними мобільними даними та оновити сторінку."
+  },
+  "rushvpn.expected": {
+    "en": "Expected",
+    "uk": "Очікування"
+  },
+  "rushvpn.traffic-resumes-through-the-tunnel-within-five": {
+    "en": "Traffic resumes through the tunnel within five seconds.",
+    "uk": "Трафік через тунель відновлюється протягом п’яти секунд."
+  },
+  "rushvpn.observed": {
+    "en": "Observed",
+    "uk": "Фактично"
+  },
+  "rushvpn.the-status-remains-connected-traffic-resumes-only": {
+    "en": "The status remains connected; traffic resumes only after a manual reconnect.",
+    "uk": "Статус активний; трафік відновлюється лише після ручного перепідключення."
+  },
+  "work.four-more-projects": {
+    "en": "Four more projects",
+    "uk": "Ще чотири проєкти"
+  },
+  "work.independent-case-notes": {
+    "en": "Independent case notes",
+    "uk": "Нотатки з власних проєктів"
+  },
+  "nutriscan.04-product-data": {
+    "en": "04 / PRODUCT DATA",
+    "uk": "04 / ДАНІ ПРО ПРОДУКТИ"
+  },
+  "nutriscan.barcode-to-ingredient-warning": {
+    "en": "Barcode to ingredient warning",
+    "uk": "Від штрихкоду до попередження про склад"
+  },
+  "nutriscan.i-integrated-product-search-with-the-open": {
+    "en": "I integrated product search with the Open Food Facts API and a backend. The interface flags allergens and risky ingredients; a missing product must not look like a green safety verdict.",
+    "uk": "Я поєднав пошук товару через Open Food Facts API із бекендом. Інтерфейс позначає алергени та потенційно ризикові інгредієнти; відсутність даних не повинна виглядати як підтвердження безпечності."
+  },
+  "nutriscan.test-focus": {
+    "en": "Test focus",
+    "uk": "Фокус перевірок"
+  },
+  "nutriscan.low-light-curved-packaging-and-damaged-labels": {
+    "en": "Low light, curved packaging and damaged labels. Missing records and warning copy.",
+    "uk": "Слабке світло, вигнуте паковання й пошкоджені етикетки. Відсутні записи й тексти попереджень."
+  },
+  "nutriscan.complete-test-scope": {
+    "en": "Complete test scope",
+    "uk": "Повний обсяг перевірок"
+  },
+  "aurora.05-voice-ai": {
+    "en": "05 / VOICE & AI",
+    "uk": "05 / ГОЛОС І ШІ"
+  },
+  "aurora.an-interview-that-can-be-interrupted": {
+    "en": "An interview that can be interrupted",
+    "uk": "Співбесіда, яку можуть перервати"
+  },
+  "aurora.i-built-and-tested-a-mobile-interview": {
+    "en": "I built and tested a mobile interview simulator with voice and text sessions. Testing followed the full conversation, not just one successful model reply.",
+    "uk": "Я створив і протестував мобільний симулятор співбесід із голосовими та текстовими сесіями. Перевіряв усю розмову, а не лише одну вдалу відповідь моделі."
+  },
+  "aurora.test-focus": {
+    "en": "Test focus",
+    "uk": "Фокус перевірок"
+  },
+  "aurora.speech-recognition-with-noise-and-accents-session": {
+    "en": "Speech recognition with noise and accents; session recovery after network loss; zero credits.",
+    "uk": "Розпізнавання мовлення з шумом та акцентами; відновлення сесії після втрати мережі; нульовий баланс кредитів."
+  },
+  "aurora.complete-test-scope": {
+    "en": "Complete test scope",
+    "uk": "Повний обсяг перевірок"
+  },
+  "razom.06-mobile-flows": {
+    "en": "06 / MOBILE FLOWS",
+    "uk": "06 / МОБІЛЬНІ СЦЕНАРІЇ"
+  },
+  "razom.from-a-map-pin-to-a-returned": {
+    "en": "From a map pin to a returned car",
+    "uk": "Від точки на мапі до повернення авто"
+  },
+  "razom.i-built-and-tested-a-car-sharing": {
+    "en": "I built and tested a car-sharing flow with map search, document upload and booking. A valid map result is only the beginning: verification and the rental state must agree.",
+    "uk": "Я створив і протестував сценарій каршерингу з пошуком на мапі, завантаженням документів і бронюванням. Успішного пошуку замало: перевірка користувача і стан оренди мають узгоджуватись."
+  },
+  "razom.test-focus": {
+    "en": "Test focus",
+    "uk": "Фокус перевірок"
+  },
+  "razom.boundary-values-at-sign-up-file-size": {
+    "en": "Boundary values at sign-up, file size and type, filters, booking through return.",
+    "uk": "Граничні значення під час реєстрації, розмір і тип файлів, фільтри, шлях від бронювання до повернення."
+  },
+  "razom.complete-test-scope": {
+    "en": "Complete test scope",
+    "uk": "Повний обсяг перевірок"
+  },
+  "voxflow.07-web-audio": {
+    "en": "07 / WEB AUDIO",
+    "uk": "07 / ВЕБАУДІО"
+  },
+  "voxflow.from-a-spoken-note-to-a-task": {
+    "en": "From a spoken note to a task list",
+    "uk": "Від голосової нотатки до списку задач"
+  },
+  "voxflow.in-a-separate-project-from-temp-mail": {
+    "en": "In a separate project from Temp Mail, I built and tested a web app that turns voice notes into structured tasks. I tested both the happy path and what a user sees without microphone access.",
+    "uk": "Це окремий від Temp Mail проєкт: я створив і протестував вебзастосунок, який перетворює голосові нотатки на структуровані задачі. Перевіряв як звичайний сценарій, так і стан без доступу до мікрофона."
+  },
+  "voxflow.test-focus": {
+    "en": "Test focus",
+    "uk": "Фокус перевірок"
+  },
+  "voxflow.permission-denied-long-unstructured-notes-mobile-and": {
+    "en": "Permission denied, long unstructured notes, mobile and desktop layouts.",
+    "uk": "Відмова в дозволі, довгі неструктуровані нотатки, мобільна й настільна версії."
+  },
+  "voxflow.complete-test-scope": {
+    "en": "Complete test scope",
+    "uk": "Повний обсяг перевірок"
+  },
+  "voxflow.project-website": {
+    "en": "Project website",
+    "uk": "Сайт проєкту"
+  },
+  "services.services-02": {
+    "en": "Services / 02",
+    "uk": "Послуги / 02"
+  },
+  "services.what-i-can-do-for-you": {
+    "en": "What I can do for you",
+    "uk": "Чим можу допомогти"
+  },
+  "services.two-ways-to-work-together-i-can": {
+    "en": "Two ways to work together: I can build a product or test one that already exists.",
+    "uk": "Два формати співпраці: можу створити продукт або перевірити вже наявний."
+  },
+  "services.mobile-applications": {
+    "en": "Mobile applications",
+    "uk": "Мобільні застосунки"
+  },
+  "services.android-and-flutter-interfaces-backed-by-apis": {
+    "en": "Android and Flutter interfaces backed by APIs and databases. Examples: Offer AI, NutriScan and Razom.",
+    "uk": "Android- та Flutter-інтерфейси з API і базами даних. Приклади: Offer AI, NutriScan і Razom."
+  },
+  "services.bots-web-services": {
+    "en": "Bots & web services",
+    "uk": "Боти й вебсервіси"
+  },
+  "services.telegram-workflows-web-interfaces-email-and-notifications": {
+    "en": "Telegram workflows, web interfaces, email and notifications. Example: VoxFlow Temp Mail.",
+    "uk": "Сценарії в Telegram, вебінтерфейси, пошта та сповіщення. Приклад: VoxFlow Temp Mail."
+  },
+  "services.ai-integrations": {
+    "en": "AI integrations",
+    "uk": "ШІ-інтеграції"
+  },
+  "services.connect-language-or-speech-models-to-a": {
+    "en": "Connect language or speech models to a useful workflow, then test output, timeouts and fallbacks.",
+    "uk": "Інтегрую мовні моделі або розпізнавання мовлення в робочий сценарій; перевіряю результат, тайм-аути та резервні сценарії."
+  },
+  "services.qa-regression": {
+    "en": "QA & regression",
+    "uk": "QA й регресія"
+  },
+  "services.manual-web-mobile-and-api-testing-reproducible": {
+    "en": "Manual web, mobile and API testing, reproducible reports and automation for repeatable checks.",
+    "uk": "Ручне тестування вебу, мобільних застосунків та API, відтворювані баг-репорти й автоматизація повторюваних перевірок."
+  },
+  "approach.method-03": {
+    "en": "Method / 03",
+    "uk": "Підхід / 03"
+  },
+  "approach.how-i-test": {
+    "en": "How I test",
+    "uk": "Як я тестую"
+  },
+  "approach.understand-the-flow": {
+    "en": "Understand the flow",
+    "uk": "Зрозуміти сценарій"
+  },
+  "approach.map-what-the-user-wants-to-achieve": {
+    "en": "Map what the user wants to achieve and clarify ambiguous requirements before testing.",
+    "uk": "Визначаю мету користувача та уточнюю неоднозначні вимоги до початку тестування."
+  },
+  "approach.select-the-risks": {
+    "en": "Select the risks",
+    "uk": "Виділити ризики"
+  },
+  "approach.design-cases-with-equivalence-classes-boundary-values": {
+    "en": "Design cases with equivalence classes, boundary values and state transitions.",
+    "uk": "Створюю кейси за класами еквівалентності, граничними значеннями та переходами станів."
+  },
+  "approach.exercise-the-system": {
+    "en": "Exercise the system",
+    "uk": "Перевірити систему"
+  },
+  "approach.test-real-devices-and-browsers-inspect-http": {
+    "en": "Test real devices and browsers; inspect HTTP in Postman and DevTools, and check stored data with SQL.",
+    "uk": "Перевіряю пристрої та браузери, HTTP у Postman і DevTools, збережені дані через SQL."
+  },
+  "approach.make-the-defect-actionable": {
+    "en": "Make the defect actionable",
+    "uk": "Описати відтворення"
+  },
+  "approach.report-environment-steps-expected-and-actual-results": {
+    "en": "Report environment, steps, expected and actual results with relevant evidence; retest after the fix.",
+    "uk": "Фіксую середовище, кроки, очікуваний і фактичний результати та докази; повторюю перевірку після виправлення."
+  },
+  "experience.background-04": {
+    "en": "Background / 04",
+    "uk": "Досвід / 04"
+  },
+  "experience.experience-tools": {
+    "en": "Experience & tools",
+    "uk": "Досвід та інструменти"
+  },
+  "experience.present": {
+    "en": "Present",
+    "uk": "дотепер"
+  },
+  "experience.manual-qa-engineer-app-developer": {
+    "en": "Manual QA Engineer & App Developer",
+    "uk": "Manual QA Engineer та розробник застосунків"
+  },
+  "experience.independent-products-mobile-web-and-telegram": {
+    "en": "Independent products · Mobile, web and Telegram",
+    "uk": "Власні продукти · Мобільні застосунки, веб і Telegram"
+  },
+  "experience.designed-and-tested-products-end-to-end": {
+    "en": "Designed and tested products end to end, wrote test plans and bug reports, exercised REST APIs and automated stable UI checks with Playwright or Selenium in CI.",
+    "uk": "Проєктував і тестував власні продукти, створював тест-плани й баг-репорти, перевіряв REST API та автоматизував стабільні UI-сценарії за допомогою Playwright або Selenium у CI."
+  },
+  "experience.dec-2020-jan-2022": {
+    "en": "Dec 2020 – Jan 2022",
+    "uk": "Грудень 2020 – Січень 2022"
+  },
+  "experience.procurement-manager": {
+    "en": "Procurement Manager",
+    "uk": "Менеджер із закупівель"
+  },
+  "experience.reseller-ukraine": {
+    "en": "Reseller, Ukraine",
+    "uk": "Реселер, Україна"
+  },
+  "experience.checked-every-delivery-against-technical-specifications-and": {
+    "en": "Checked every delivery against technical specifications and acceptance criteria before sign-off. Logged discrepancies and resolved them with suppliers: the same loop as defect reporting.",
+    "uk": "Перевіряв кожну поставку на відповідність технічним специфікаціям і критеріям приймання. Фіксував розбіжності й закривав їх з постачальниками: той самий цикл, що й робота з дефектами."
+  },
+  "experience.dec-2014-nov-2020": {
+    "en": "Dec 2014 – Nov 2020",
+    "uk": "Грудень 2014 – Листопад 2020"
+  },
+  "experience.diagnostics-specialist": {
+    "en": "Diagnostics Specialist",
+    "uk": "Спеціаліст з діагностики"
+  },
+  "experience.it-repair-ukraine": {
+    "en": "IT Repair, Ukraine",
+    "uk": "Ремонт техніки, Україна"
+  },
+  "experience.six-years-of-finding-the-root-cause": {
+    "en": "Six years of finding the root cause of hardware and software faults in computers and phones. Reproduced intermittent issues, isolated the failing component and verified every fix.",
+    "uk": "Шість років пошуку першопричин апаратних і програмних несправностей комп'ютерів і телефонів. Відтворював нестабільні проблеми, ізолював несправний компонент і перевіряв кожен ремонт."
+  },
+  "experience.working-toolkit": {
+    "en": "Working toolkit",
+    "uk": "Робочі інструменти"
+  },
+  "experience.test-design": {
+    "en": "Test design",
+    "uk": "Тест-дизайн"
+  },
+  "experience.boundary-values-equivalence-classes-state-transitions-decision": {
+    "en": "Boundary values, equivalence classes, state transitions, decision tables.",
+    "uk": "Граничні значення, класи еквівалентності, переходи станів, таблиці рішень."
+  },
+  "experience.quality-workflow": {
+    "en": "Quality workflow",
+    "uk": "QA-процес"
+  },
+  "experience.jira-testrail-checklists-smoke-and-regression-testing": {
+    "en": "Jira, TestRail, checklists, smoke and regression testing.",
+    "uk": "Jira, TestRail, чек-листи, smoke- та регресійне тестування."
+  },
+  "experience.api-data": {
+    "en": "API & data",
+    "uk": "API та дані"
+  },
+  "experience.postman-http-json-postgresql-sql-joins": {
+    "en": "Postman, HTTP/JSON, PostgreSQL, SQL joins.",
+    "uk": "Postman, HTTP/JSON, PostgreSQL, SQL JOIN."
+  },
+  "experience.mobile-web": {
+    "en": "Mobile & web",
+    "uk": "Mobile та web"
+  },
+  "experience.android-studio-logcat-chrome-devtools-playwright-selenium": {
+    "en": "Android Studio, Logcat, Chrome DevTools, Playwright, Selenium.",
+    "uk": "Android Studio, Logcat, Chrome DevTools, Playwright, Selenium."
+  },
+  "experience.development": {
+    "en": "Development",
+    "uk": "Розробка"
+  },
+  "experience.python-flutter-dart-fastapi-javascript-typescript-next": {
+    "en": "Python, Flutter/Dart, FastAPI, JavaScript/TypeScript, Next.js.",
+    "uk": "Python, Flutter/Dart, FastAPI, JavaScript/TypeScript, Next.js."
+  },
+  "experience.education-languages": {
+    "en": "Education & languages",
+    "uk": "Освіта та мови"
+  },
+  "experience.management-of-foreign-economic-activity": {
+    "en": "Management of Foreign Economic Activity",
+    "uk": "Менеджмент зовнішньоекономічної діяльності"
+  },
+  "experience.donetsk-state-university-of-management": {
+    "en": "Donetsk State University of Management",
+    "uk": "Донецький державний університет управління"
+  },
+  "experience.2009-2014": {
+    "en": "2009 – 2014",
+    "uk": "2009 – 2014"
+  },
+  "experience.manual-qa-courses": {
+    "en": "Manual QA courses",
+    "uk": "Курси Manual QA"
+  },
+  "experience.itvdn-popeliuha-qa-and-other-authors": {
+    "en": "ITVDN, Popeliuha QA and other authors",
+    "uk": "ITVDN, Popeliuha QA та інші автори"
+  },
+  "experience.courses": {
+    "en": "Courses",
+    "uk": "Курси"
+  },
+  "experience.ukrainian-native-english-b2-upper-intermediate": {
+    "en": "Ukrainian: native · English: B2, upper-intermediate",
+    "uk": "Українська: рідна · Англійська: B2, вище середнього"
+  },
+  "contact.working-together": {
+    "en": "Working together",
+    "uk": "Співпраця"
+  },
+  "contact.let-s-talk": {
+    "en": "Let’s talk.",
+    "uk": "Поспілкуймось."
+  },
+  "contact.zhytomyr-ukraine-remote-hybrid-or-on-site": {
+    "en": "Zhytomyr, Ukraine · Remote, hybrid or on-site",
+    "uk": "Житомир, Україна · Віддалено, гібрид або офіс"
+  },
+  "contact.for-a-qa-role-share-the-team": {
+    "en": "For a QA role, share the team and the product. For a build, tell me what the user needs to be able to do.",
+    "uk": "Якщо це QA-роль — розкажіть про команду й продукт. Якщо потрібна розробка — почнімо з того, що має вміти користувач."
+  },
+  "contact.message-on-telegram": {
+    "en": "Message on Telegram",
+    "uk": "Написати в Telegram"
+  },
+  "contact.github": {
+    "en": "GitHub",
+    "uk": "GitHub"
+  },
+  "contact.linkedin": {
+    "en": "LinkedIn",
+    "uk": "LinkedIn"
+  },
+  "global.back-to-top": {
+    "en": "Back to top ↑",
+    "uk": "На початок ↑"
+  }
+}

@@ -1,14 +1,16 @@
-"""Build the static site and the CV from content.py.
+"""Build the static site and CV from content.py, portfolio-copy.json and templates/portfolio.html.
 
     python build.py          # HTML pages, Markdown CVs, sitemap
     python build.py --pdf    # the same, plus PDF CVs and og.png (needs Playwright and Microsoft Edge)
 """
 
 import json
+import os
 import sys
 from html import escape
 from pathlib import Path
 
+from portfolio_view import body as portfolio_body
 from content import BASE_URL, CONTACTS, CV_FILES, EDUCATION, JOBS, LINK_LABELS, PROJECTS, SKILLS, TEXT
 
 ROOT = Path(__file__).parent
@@ -18,19 +20,6 @@ PAGE_PATH = {"en": "", "uk": "uk/"}
 
 def e(text):
     return escape(str(text), quote=True)
-
-
-def icon(name):
-    return f'<svg class="icon" aria-hidden="true"><use href="#i-{name}"/></svg>'
-
-
-ICONS = """<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
-  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
-</svg>"""
 
 
 def json_ld(lang):
@@ -101,202 +90,20 @@ def head(lang):
 <meta name="twitter:description" content="{e(t["description"])}">
 <meta name="twitter:image" content="{BASE_URL}og.png">
 <link rel="icon" href="{r}favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="preload" href="{r}assets/fonts/sans.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{r}assets/site.css">
-<script>try{{var s=localStorage.getItem("theme");if(s)document.documentElement.dataset.theme=s}}catch(_){{}}document.documentElement.classList.add("js")</script>
+<script>try{{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.dataset.theme="dark"}}catch(_){{}}document.documentElement.classList.add("js")</script>
 <script src="{r}assets/site.js" defer></script>
 <script type="application/ld+json">{json_ld(lang)}</script>
 </head>"""
-
-
-def header(lang):
-    t = TEXT[lang]
-    other, label, title = t["lang_switch"]
-    other_href = ("../" if lang == "uk" else "./") + PAGE_PATH[other]
-    nav = "".join(f'<li><a href="#{i}">{e(n)}</a></li>' for i, n in t["nav"])
-    return f"""<a class="skip" href="#main">{e(t["skip"])}</a>
-<header class="site-header">
-  <div class="wrap header-row">
-    <a class="brand" href="#top" aria-label="{e(t["name"])}"><span class="brand-mark">MK</span><span class="brand-name">{e(t["name"])}</span></a>
-    <nav class="nav" id="nav" aria-label="{e(t["menu"])}"><ul>{nav}</ul></nav>
-    <div class="header-tools">
-      <a class="tool lang" href="{other_href}" hreflang="{other}" lang="{other}" title="{e(title)}">{label}</a>
-      <button class="tool" type="button" data-theme-toggle aria-label="{e(t["theme"])}">{icon("theme")}</button>
-      <button class="tool menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="{e(t["menu"])}">{icon("menu")}</button>
-    </div>
-  </div>
-</header>"""
-
-
-def hero(lang):
-    t = TEXT[lang]
-    r = "../" if lang == "uk" else "./"
-    rows = "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in t["status"][:-1])
-    k, v = t["status"][-1]
-    rows += f'<div><dt>{e(k)}</dt><dd><span class="dot" aria-hidden="true"></span>{e(v)}</dd></div>'
-    facts = "".join(f'<li><span class="fact-num">{e(n)}</span><span class="fact-text">{e(x)}</span></li>' for n, x in t["facts"])
-    return f"""<section class="hero wrap" id="top" aria-labelledby="name">
-  <div class="hero-main">
-    <p class="eyebrow">{e(t["role"])}</p>
-    <h1 id="name">{e(t["name"])}</h1>
-    <p class="lead">{e(t["lead"])}</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="{r}cv/{CV_FILES[lang]}" download>{icon("down")}{e(t["cta_cv"])} <span class="btn-meta">PDF</span></a>
-      <a class="btn" href="{CONTACTS["telegram_url"]}" target="_blank" rel="noopener">{e(t["cta_tg"])}</a>
-    </div>
-  </div>
-  <aside class="profile" aria-label="{e(t["status_label"])}">
-    <p class="profile-label">{e(t["status_label"])}</p>
-    <dl>{rows}</dl>
-  </aside>
-  <ul class="facts">{facts}</ul>
-</section>"""
-
-
-def section_head(num, sid, title, intro=""):
-    p = f'<p class="section-intro">{e(intro)}</p>' if intro else ""
-    return f'<div class="section-head"><span class="section-num">{num}</span><h2 id="{sid}-title">{e(title)}</h2>{p}</div>'
-
-
-def projects(lang):
-    t = TEXT[lang]
-    items = []
-    for i, p in enumerate(PROJECTS, 1):
-        c = p[lang]
-        links = "".join(
-            f'<a href="{e(u)}" target="_blank" rel="noopener">{e(LINK_LABELS[lang][k])}{icon("arrow")}</a>'
-            for k, u in p["links"])
-        links = f'<p class="project-links">{links}</p>' if links else ""
-        stack = "".join(f"<li>{e(s)}</li>" for s in p["stack"])
-        checks = "".join(f"<li>{icon('check')}<span>{e(x)}</span></li>" for x in c["checks"])
-        items.append(f"""<article class="project reveal" id="{p["id"]}">
-  <div class="project-id">
-    <span class="project-num">{i:02d}</span>
-    <h3>{e(c.get("name", p["name"]))}</h3>
-    <p class="project-kind">{e(c["kind"])}</p>
-    {links}
-  </div>
-  <div class="project-body">
-    <p>{e(c["summary"])}</p>
-    <ul class="tags" aria-label="Stack">{stack}</ul>
-  </div>
-  <div class="project-checks">
-    <p class="mini-label">{e(t["checked"])}</p>
-    <ul>{checks}</ul>
-  </div>
-</article>""")
-    return f"""<section class="section wrap" id="work" aria-labelledby="work-title">
-  {section_head("01", "work", t["work_title"], t["work_intro"])}
-  <div class="projects">{"".join(items)}</div>
-  <p class="more"><a class="text-link" href="{CONTACTS["github_url"]}?tab=repositories" target="_blank" rel="noopener">{e(t["more_repos"])}{icon("arrow")}</a></p>
-</section>"""
-
-
-def approach(lang):
-    t = TEXT[lang]
-    b = t["bug"]
-    steps = "".join(
-        f'<li class="reveal"><span class="step-num">{i:02d}</span><h3>{e(h)}</h3><p>{e(x)}</p></li>'
-        for i, (h, x) in enumerate(t["steps"], 1))
-    fields = "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in b["fields"])
-    bsteps = "".join(f"<li>{e(s)}</li>" for s in b["steps"])
-    return f"""<section class="section wrap" id="approach" aria-labelledby="approach-title">
-  {section_head("02", "approach", t["approach_title"], t["approach_intro"])}
-  <ol class="steps">{steps}</ol>
-  <figure class="bug reveal">
-    <figcaption><span class="mini-label">{e(t["bug_label"])}</span><span class="bug-note">{e(t["bug_note"])}</span></figcaption>
-    <div class="bug-card">
-      <p class="bug-title">{e(b["title"])}</p>
-      <dl class="bug-fields">{fields}</dl>
-      <div class="bug-grid">
-        <div><p class="mini-label">{e(b["steps_label"])}</p><ol>{bsteps}</ol></div>
-        <div>
-          <p class="mini-label">{e(b["expected_label"])}</p><p>{e(b["expected"])}</p>
-          <p class="mini-label">{e(b["actual_label"])}</p><p class="bug-actual">{e(b["actual"])}</p>
-          <p class="mini-label">{e(b["attach_label"])}</p><p>{e(b["attach"])}</p>
-        </div>
-      </div>
-    </div>
-  </figure>
-</section>"""
 
 
 def all_jobs(lang):
     return [TEXT[lang]["exp_current"]] + [j[lang] for j in JOBS]
 
 
-def timeline(entries):
-    rows = []
-    for j in entries:
-        pts = "".join(f"<li>{e(x)}</li>" for x in j["points"])
-        pts = f"<ul>{pts}</ul>" if pts else ""
-        rows.append(f"""<li class="job reveal">
-  <p class="job-period">{e(j["period"])}</p>
-  <div><h3>{e(j["title"])}</h3><p class="job-org">{e(j["org"])}</p>{pts}</div>
-</li>""")
-    return "".join(rows)
-
-
-def experience(lang):
-    t = TEXT[lang]
-    return f"""<section class="section wrap" id="experience" aria-labelledby="experience-title">
-  {section_head("03", "experience", t["exp_title"])}
-  <ol class="jobs">{timeline(all_jobs(lang))}</ol>
-  <h3 class="sub-head reveal">{e(t["edu_title"])}</h3>
-  <ol class="jobs">{timeline([x[lang] for x in EDUCATION])}</ol>
-</section>"""
-
-
-def skills(lang):
-    t = TEXT[lang]
-    rows = "".join(f"<div class=\"reveal\"><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in SKILLS[lang])
-    return f"""<section class="section wrap" id="skills" aria-labelledby="skills-title">
-  {section_head("04", "skills", t["skills_title"])}
-  <dl class="skills">{rows}</dl>
-</section>"""
-
-
-def contact(lang):
-    t = TEXT[lang]
-    L = t["contact_labels"]
-    c = CONTACTS
-    items = [
-        (L["phone"], c["phone"], c["phone_href"], False),
-        (L["telegram"], c["telegram"], c["telegram_url"], True),
-        (L["linkedin"], "maksym-kasianov", c["linkedin_url"], True),
-        (L["github"], "MoslyHarmless", c["github_url"], True),
-    ]
-    blank = ' target="_blank" rel="noopener"'
-    lis = "".join(
-        f'<li><span class="mini-label">{e(k)}</span><a href="{e(h)}"{blank if ext else ""}>{e(v)}</a></li>'
-        for k, v, h, ext in items)
-    return f"""<section class="section wrap contact" id="contact" aria-labelledby="contact-title">
-  {section_head("05", "contact", t["contact_title"], t["contact_text"])}
-  <a class="contact-mail" href="mailto:{c["email"]}">{c["email"]}{icon("arrow")}</a>
-  <ul class="contact-list">{lis}</ul>
-</section>"""
-
-
 def page(lang):
-    t = TEXT[lang]
-    body = "\n".join([hero(lang), projects(lang), approach(lang), experience(lang), skills(lang), contact(lang)])
-    return f"""{head(lang)}
-<body>
-{ICONS}
-{header(lang)}
-<main id="main" tabindex="-1">
-{body}
-</main>
-<footer class="site-footer"><div class="wrap"><div class="footer-row">
-  <p>© <span data-year>2026</span> {e(t["name"])}</p>
-  <p class="footer-note">{e(t["footer"])}</p>
-  <a class="text-link" href="#top">{e(t["top"])} ↑</a>
-</div></div></footer>
-</body>
-</html>
-"""
+    return head(lang) + "\n" + portfolio_body(lang) + "</html>\n"
 
 
 # ---------- CV ----------
@@ -423,16 +230,17 @@ def main():
 
 
 def render_files():
-    # Playwright drives the installed Edge, so web fonts finish loading before capture.
+    # Use Edge by default or a local Chromium binary set in PORTFOLIO_BROWSER.
     from playwright.sync_api import sync_playwright
 
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(channel="msedge")
+        exe = os.environ.get("PORTFOLIO_BROWSER")
+        browser = pw.chromium.launch(executable_path=exe) if exe else pw.chromium.launch(channel="msedge")
         page = browser.new_page(viewport={"width": 1200, "height": 630})
         for lang in LANGS:
             pdf = ROOT / "cv" / CV_FILES[lang]
             page.goto((ROOT / "cv/print" / f"{lang}.html").as_uri())
-            page.pdf(path=str(pdf), format="A4", prefer_css_page_size=True, print_background=True)
+            page.pdf(path=str(pdf), format="A4", prefer_css_page_size=True, print_background=True, tagged=True)
             print("wrote", pdf.relative_to(ROOT))
         page.goto((ROOT / "og.html").as_uri(), wait_until="networkidle")
         page.evaluate("document.fonts.ready")

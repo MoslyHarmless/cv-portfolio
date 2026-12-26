@@ -1,0 +1,152 @@
+<!-- Shared body. Named slots resolve in portfolio_view.py; copy lives in portfolio-copy.json. -->
+<body>
+  <a class="skip" href="#main">{{global.skip-to-content}}</a>
+  <header class="wrap">
+    <a class="mark" href="#main"><span class="mk">MK</span><span>Maksym Kasianov</span></a>
+    <div class="navright"><nav aria-label="{{label.nav}}" id="nav">
+        <a href="#work">{{nav.work}}</a>
+        <a href="#services">{{nav.services}}</a>
+        <a href="#experience">{{nav.experience}}</a>
+        <a href="#contact">{{nav.contact}}</a>
+      </nav><details class="mobile-menu">
+        <summary aria-label="{{label.menu}}"><span aria-hidden="true">☰</span></summary>
+        <nav aria-label="{{label.menu}}">
+          <a href="#work">{{nav.work}}</a>
+          <a href="#services">{{nav.services}}</a>
+          <a href="#experience">{{nav.experience}}</a>
+          <a href="#contact">{{nav.contact}}</a>
+        </nav>
+      </details><div class="lang"><a href="{{route.en}}" hreflang="en" lang="en" aria-label="English" data-locale-link="en">EN</a><a href="{{route.uk}}" hreflang="uk" lang="uk" aria-label="Українська" data-locale-link="uk">УКР</a></div><button type="button" class="theme-toggle" data-theme-toggle="" aria-label="{{label.theme}}" title="{{label.theme}}"><span aria-hidden="true">&#9680;</span></button></div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="hero" id="top">
+      <div><div class="kicker"><span>{{top.manual-qa-engineer-product-developer}}</span></div><h1 id="name"><span>{{top.maksym}}</span><span>{{top.kasianov}}</span></h1><p class="lead">{{top.i-test-mobile-apps-web-products-and}}</p><div class="hero-links"><a href="#work" class="primary"><span>{{top.explore-7-cases}}</span><span aria-hidden="true">↓</span></a><a id="cv" class="textlink" href="{{url.cv}}" download="">{{top.download-cv-pdf}}</a></div><p class="location">{{top.zhytomyr-ukraine-open-to-work}}</p></div>
+      <figure class="figure">
+        <div class="art"><img src="{{asset}}images/offer-studio-1400.webp" width="1400" height="1260" alt="{{alt.0}}" decoding="async" srcset="{{asset}}images/offer-studio-720.webp 720w, {{asset}}images/offer-studio-1400.webp 1400w" sizes="(max-width: 680px) calc(100vw - 36px), (max-width: 1440px) 48vw, 650px" fetchpriority="high"></div>
+        <figcaption><span class="figtag">Offer AI · Android</span><span>{{top.published-store-screen-studio-illustration}}</span></figcaption>
+      </figure>
+    </section>
+    <div class="facts"><div class="fact"><strong>7</strong><small>{{global.case-studies-in-this-portfolio}}</small></div><div class="fact"><strong>B2</strong><small>{{global.english-ukrainian-native}}</small></div><div class="fact"><strong>{{global.6-yrs}}</strong><small>{{global.in-hardware-and-software-diagnostics}}</small></div></div>
+    <section id="work" class="sectionblock" aria-labelledby="work-title">
+      <div class="section-lead"><div class="kicker"><span>{{work.portfolio-01}}</span></div><h2 id="work-title">{{work.selected-work}}</h2></div>
+      <p class="intro">{{work.seven-projects-from-android-products-to-voice}}</p>
+      <nav class="project-index" aria-label="{{label.index}}">
+        <a href="#offer-ai"><span>{{work.offer-ai}}</span></a>
+        <a href="#bots"><span>{{work.voxflow-temp-mail}}</span></a>
+        <a href="#rushvpn"><span>{{work.rushvpn}}</span></a>
+        <a href="#nutriscan"><span>{{work.nutriscan-ai}}</span></a>
+        <a href="#aurora"><span>{{work.interview-ai}}</span></a>
+        <a href="#razom"><span>{{work.razom}}</span></a>
+        <a href="#voxflow"><span>{{work.voxflow-voice}}</span></a>
+      </nav>
+      <article id="offer-ai" class="story offer">
+        <div class="story-text"><p class="eyeline">01 / Android · AI</p><h3>Offer AI</h3><h4>{{offer-ai.from-work-history-to-an-exportable-r}}</h4><p class="bodycopy">{{offer-ai.i-built-and-tested-an-android-r}}</p><p class="pull">{{offer-ai.the-key-risk-is-not-whether-the}}</p><p class="tech">Android · FastAPI · OpenAI API · PostgreSQL · PDF / DOCX</p><div class="proof-links"><a href="{{url.offer_play}}" class="evidlink"><span>{{offer-ai.google-play}}</span> <span aria-hidden="true">↗</span></a><a href="{{url.offer_site}}" class="evidlink"><span>{{offer-ai.product-website}}</span> <span aria-hidden="true">↗</span></a></div><details>
+            <summary><span>{{offer-ai.what-i-tested}}</span></summary>
+            <ul class="checklist">{{checks.offer-ai}}</ul>
+          </details></div>
+        <figure class="store-gallery">
+          <div class="gallery-frame"><img loading="lazy" src="{{asset}}images/offer-preview-520.webp" width="520" height="925" alt="{{alt.1}}" decoding="async"><img loading="lazy" src="{{asset}}images/offer-templates-520.webp" width="520" height="925" alt="{{alt.2}}" decoding="async"></div>
+          <figcaption><span>{{offer-ai.official-google-play-gallery-preview-and-templates}}</span></figcaption>
+        </figure>
+      </article>
+      <article id="bots" class="story mail">
+        <div class="mail-art" role="img" aria-label="{{label.lifecycle}}"><div class="eyeline"><span>{{bots.voxflow-mail-lifecycle}}</span></div><div class="mail-time">20<span>{{bots.min}}</span></div><div class="mail-leg"><span>{{bots.create-an-address}}</span><i></i><span>{{bots.read-mail}}</span><i></i><span>{{bots.expire}}</span></div><div class="mail-cap"><span>{{bots.service-flow-illustration-not-a-screenshot}}</span></div></div>
+        <div class="story-text"><p class="eyeline">02 / Telegram · Web · Firefox</p><h3>VoxFlow Temp Mail</h3><h4>{{bots.one-temporary-inbox-across-three-interfaces}}</h4><p class="bodycopy">{{bots.part-of-my-telegram-automation-work-a}}</p><p class="bodycopy">{{bots.my-bot-testing-included-command-and-keyboard}}</p><p class="tech">Python · aiogram 3 · PostgreSQL · IMAP/SMTP</p><div class="proof-links"><a href="https://temp-mail.voxflow.uk/" class="evidlink"><span>{{bots.web-inbox}}</span> <span aria-hidden="true">↗</span></a><a href="https://addons.mozilla.org/en-US/firefox/addon/voxflow-temp-mail/" class="evidlink"><span>{{bots.firefox-listing}}</span> <span aria-hidden="true">↗</span></a><a href="https://t.me/tempmailtime_bot" class="evidlink"><span>{{bots.telegram-bot}}</span> <span aria-hidden="true">↗</span></a></div></div>
+      </article>
+      <article id="rushvpn" class="vpn">
+        <div class="eyeline">03 / Android · WireGuard</div>
+        <div class="vpn-grid"><div><h3>RushVPN</h3><h4>{{rushvpn.connected-no-traffic}}</h4><p class="bodycopy">{{rushvpn.i-built-and-tested-a-wireguard-client}}</p><p class="tech">Android · WireGuard · RevenueCat · AdMob</p><div class="proof-links"><a href="{{url.vpn_site}}" class="evidlink"><span>{{rushvpn.project-website}}</span> <span aria-hidden="true">↗</span></a></div><details>
+              <summary><span>{{rushvpn.other-checks}}</span></summary>
+              <ul class="checklist">{{checks.rushvpn}}</ul>
+            </details></div><aside class="report">
+            <p class="eyeline"><span>{{rushvpn.example-report-based-on-project-testing}}</span></p>
+            <div class="report-line"><b>{{rushvpn.environment}}</b><span>{{rushvpn.android-14-pixel-7-rushvpn-1-3}}</span></div>
+            <div class="report-line"><b>{{rushvpn.reproduce}}</b><span>{{rushvpn.connect-on-wi-fi-load-a-page}}</span></div>
+            <div class="report-line"><b>{{rushvpn.expected}}</b><span>{{rushvpn.traffic-resumes-through-the-tunnel-within-five}}</span></div>
+            <div class="report-line"><b>{{rushvpn.observed}}</b><span>{{rushvpn.the-status-remains-connected-traffic-resumes-only}}</span></div>
+          </aside></div>
+      </article>
+      <div class="morehead"><h3>{{work.four-more-projects}}</h3><span>{{work.independent-case-notes}}</span></div>
+      <div class="morecases"><article id="nutriscan" class="minor">
+          <div class="eyeline"><span>{{nutriscan.04-product-data}}</span></div>
+          <h3>NutriScan AI</h3>
+          <h4>{{nutriscan.barcode-to-ingredient-warning}}</h4>
+          <p class="bodycopy">{{nutriscan.i-integrated-product-search-with-the-open}}</p>
+          <div class="mini-risk"><b>{{nutriscan.test-focus}}</b><span>{{nutriscan.low-light-curved-packaging-and-damaged-labels}}</span></div>
+          <p class="tech">Flutter · Dart · FastAPI · Open Food Facts API</p>
+          <details>
+            <summary><span>{{nutriscan.complete-test-scope}}</span></summary>
+            <ul class="checklist">{{checks.nutriscan}}</ul>
+          </details>
+        </article><article id="aurora" class="minor">
+          <div class="eyeline"><span>{{aurora.05-voice-ai}}</span></div>
+          <h3>Interview AI — Aurora</h3>
+          <h4>{{aurora.an-interview-that-can-be-interrupted}}</h4>
+          <p class="bodycopy">{{aurora.i-built-and-tested-a-mobile-interview}}</p>
+          <div class="mini-risk"><b>{{aurora.test-focus}}</b><span>{{aurora.speech-recognition-with-noise-and-accents-session}}</span></div>
+          <p class="tech">Mobile · Speech-to-Text · LLM API · Subscriptions</p>
+          <details>
+            <summary><span>{{aurora.complete-test-scope}}</span></summary>
+            <ul class="checklist">{{checks.aurora}}</ul>
+          </details>
+        </article><article id="razom" class="minor">
+          <div class="eyeline"><span>{{razom.06-mobile-flows}}</span></div>
+          <h3>Razom Car Sharing</h3>
+          <h4>{{razom.from-a-map-pin-to-a-returned}}</h4>
+          <p class="bodycopy">{{razom.i-built-and-tested-a-car-sharing}}</p>
+          <div class="mini-risk"><b>{{razom.test-focus}}</b><span>{{razom.boundary-values-at-sign-up-file-size}}</span></div>
+          <p class="tech">Flutter · Maps · Document upload</p>
+          <details>
+            <summary><span>{{razom.complete-test-scope}}</span></summary>
+            <ul class="checklist">{{checks.razom}}</ul>
+          </details>
+        </article><article id="voxflow" class="minor">
+          <div class="eyeline"><span>{{voxflow.07-web-audio}}</span></div>
+          <h3>VoxFlow · Voice to Tasks</h3>
+          <h4>{{voxflow.from-a-spoken-note-to-a-task}}</h4>
+          <p class="bodycopy">{{voxflow.in-a-separate-project-from-temp-mail}}</p>
+          <div class="mini-risk"><b>{{voxflow.test-focus}}</b><span>{{voxflow.permission-denied-long-unstructured-notes-mobile-and}}</span></div>
+          <p class="tech">JavaScript · HTML / CSS · Web Audio</p>
+          <details>
+            <summary><span>{{voxflow.complete-test-scope}}</span></summary>
+            <ul class="checklist">{{checks.voxflow}}</ul>
+          </details>
+          <div class="proof-links"><a href="{{url.voice_site}}" class="evidlink"><span>{{voxflow.project-website}}</span> <span aria-hidden="true">↗</span></a></div>
+        </article></div>
+    </section>
+    <section id="services" class="sectionblock">
+      <div class="section-lead"><div class="kicker"><span>{{services.services-02}}</span></div><h2>{{services.what-i-can-do-for-you}}</h2></div>
+      <p class="intro">{{services.two-ways-to-work-together-i-can}}</p>
+      <div class="svcgrid"><div><h3>{{services.mobile-applications}}</h3><p class="bodycopy">{{services.android-and-flutter-interfaces-backed-by-apis}}</p></div><div><h3>{{services.bots-web-services}}</h3><p class="bodycopy">{{services.telegram-workflows-web-interfaces-email-and-notifications}}</p></div><div><h3>{{services.ai-integrations}}</h3><p class="bodycopy">{{services.connect-language-or-speech-models-to-a}}</p></div><div><h3>{{services.qa-regression}}</h3><p class="bodycopy">{{services.manual-web-mobile-and-api-testing-reproducible}}</p></div></div>
+    </section>
+    <section id="approach" class="sectionblock" aria-labelledby="approach-title">
+      <div class="section-lead"><div class="kicker"><span>{{approach.method-03}}</span></div><h2 id="approach-title">{{approach.how-i-test}}</h2></div>
+      <ol class="steps">
+        <li><h3>{{approach.understand-the-flow}}</h3><p class="bodycopy">{{approach.map-what-the-user-wants-to-achieve}}</p></li>
+        <li><h3>{{approach.select-the-risks}}</h3><p class="bodycopy">{{approach.design-cases-with-equivalence-classes-boundary-values}}</p></li>
+        <li><h3>{{approach.exercise-the-system}}</h3><p class="bodycopy">{{approach.test-real-devices-and-browsers-inspect-http}}</p></li>
+        <li><h3>{{approach.make-the-defect-actionable}}</h3><p class="bodycopy">{{approach.report-environment-steps-expected-and-actual-results}}</p></li>
+      </ol>
+    </section>
+    <section id="experience" class="sectionblock" aria-labelledby="experience-title">
+      <div class="section-lead"><div class="kicker"><span>{{experience.background-04}}</span></div><h2 id="experience-title">{{experience.experience-tools}}</h2></div>
+      <div class="xpcols"><div class="jobs"><div class="job"><p class="eyeline">2022 — <span>{{experience.present}}</span></p><h3>{{experience.manual-qa-engineer-app-developer}}</h3><p class="xp-org">{{experience.independent-products-mobile-web-and-telegram}}</p><p class="bodycopy">{{experience.designed-and-tested-products-end-to-end}}</p></div><div class="job"><p class="eyeline"><span>{{experience.dec-2020-jan-2022}}</span></p><h3>{{experience.procurement-manager}}</h3><p class="xp-org">{{experience.reseller-ukraine}}</p><p class="bodycopy">{{experience.checked-every-delivery-against-technical-specifications-and}}</p></div><div class="job"><p class="eyeline"><span>{{experience.dec-2014-nov-2020}}</span></p><h3>{{experience.diagnostics-specialist}}</h3><p class="xp-org">{{experience.it-repair-ukraine}}</p><p class="bodycopy">{{experience.six-years-of-finding-the-root-cause}}</p></div></div><aside class="tools" id="skills" aria-labelledby="skills-title">
+          <h3 id="skills-title">{{experience.working-toolkit}}</h3>
+          <div><b>{{experience.test-design}}</b><p>{{experience.boundary-values-equivalence-classes-state-transitions-decision}}</p></div>
+          <div><b>{{experience.quality-workflow}}</b><p>{{experience.jira-testrail-checklists-smoke-and-regression-testing}}</p></div>
+          <div><b>{{experience.api-data}}</b><p>{{experience.postman-http-json-postgresql-sql-joins}}</p></div>
+          <div><b>{{experience.mobile-web}}</b><p>{{experience.android-studio-logcat-chrome-devtools-playwright-selenium}}</p></div>
+          <div><b>{{experience.development}}</b><p>{{experience.python-flutter-dart-fastapi-javascript-typescript-next}}</p></div>
+        </aside></div>
+      <div class="edu"><h3>{{experience.education-languages}}</h3><div><p><b>{{experience.management-of-foreign-economic-activity}}</b><br><span>{{experience.donetsk-state-university-of-management}}</span> · <span>{{experience.2009-2014}}</span></p><p><b>{{experience.manual-qa-courses}}</b><br><span>{{experience.itvdn-popeliuha-qa-and-other-authors}}</span> · <span>{{experience.courses}}</span></p><p>{{experience.ukrainian-native-english-b2-upper-intermediate}}</p></div></div>
+    </section>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div><p class="kicker"><span>{{contact.working-together}}</span></p><h2 id="contact-title">{{contact.let-s-talk}}</h2><p class="location">{{contact.zhytomyr-ukraine-remote-hybrid-or-on-site}}</p></div>
+      <div><p class="bodycopy">{{contact.for-a-qa-role-share-the-team}}</p><div class="hero-links"><a class="primary" href="{{url.telegram}}"><span>{{contact.message-on-telegram}}</span> ↗</a><a class="textlink" href="{{url.email}}">Email ↗</a></div><div class="proof-links"><a href="{{url.github}}" class="evidlink"><span>{{contact.github}}</span> <span aria-hidden="true">↗</span></a><a href="{{url.linkedin}}" class="evidlink"><span>{{contact.linkedin}}</span> <span aria-hidden="true">↗</span></a><a href="{{url.phone}}" class="evidlink">{{phone}}</a></div></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 {{name}}</span>
+    <a href="#top">{{global.back-to-top}}</a>
+  </footer>
+</body>

@@ -60,12 +60,11 @@ PROJECTS = [
         "name": "RushVPN",
         "stack": ["Android", "WireGuard", "RevenueCat", "AdMob"],
         "links": [
-            ("play", "https://play.google.com/store/apps/details?id=com.rushvpn.ukr"),
             ("site", "https://moslyharmless.github.io/rush-vpn-website/"),
         ],
         "en": {
             "kind": "VPN client · Android",
-            "summary": "A fast WireGuard VPN client with a premium tier on RevenueCat. Released on Google Play.",
+            "summary": "A WireGuard VPN client with a premium tier on RevenueCat. Previously released on Google Play.",
             "checks": [
                 "Network handover between Wi-Fi and mobile data: auto-reconnect and tunnel states",
                 "Subscription purchase, restore and expiry in the RevenueCat sandbox",
@@ -75,7 +74,7 @@ PROJECTS = [
         },
         "uk": {
             "kind": "VPN-клієнт · Android",
-            "summary": "Швидкий VPN-клієнт на WireGuard із преміум-підпискою через RevenueCat. Опублікований у Google Play.",
+            "summary": "VPN-клієнт на WireGuard із преміум-підпискою через RevenueCat. Раніше був опублікований у Google Play.",
             "checks": [
                 "Перемикання між Wi-Fi і мобільною мережею: автоперепідключення та стани тунелю",
                 "Купівля, відновлення та закінчення підписки в пісочниці RevenueCat",
@@ -279,7 +278,7 @@ TEXT = {
         "og_locale": "en_US",
         "name": "Maksym Kasianov",
         "title": "Maksym Kasianov — Manual QA Engineer (Web, Mobile, API) | Portfolio",
-        "description": "Manual QA Engineer in Zhytomyr, Ukraine: web, mobile and API testing, test design, Jira bug reports, Postman. Seven products built and tested, two on Google Play.",
+        "description": "Seven case studies by Maksym Kasianov: Android, web, Telegram bots, AI integration and manual QA. Explore product builds, test scenarios and bilingual CVs.",
         "skip": "Skip to content",
         "nav": [("work", "Work"), ("approach", "Approach"), ("experience", "Experience"), ("skills", "Skills"), ("contact", "Contact")],
         "theme": "Switch colour theme",
@@ -359,7 +358,7 @@ TEXT = {
         "og_locale": "uk_UA",
         "name": "Максим Касьянов",
         "title": "Максим Касьянов — Manual QA Engineer (Web, Mobile, API) | Портфоліо",
-        "description": "Manual QA Engineer у Житомирі: тестування вебу, мобільних застосунків і API, тест-дизайн, баг-репорти в Jira, Postman. Сім продуктів створив і протестував, два в Google Play.",
+        "description": "Сім кейсів Максима Касьянова: Android, веб, Telegram-боти, інтеграції ШІ та ручне тестування. Приклади розробки, перевірок і резюме двома мовами.",
         "skip": "Перейти до змісту",
         "nav": [("work", "Проєкти"), ("approach", "Підхід"), ("experience", "Досвід"), ("skills", "Навички"), ("contact", "Контакти")],
         "theme": "Змінити тему",

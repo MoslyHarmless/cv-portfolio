@@ -48,8 +48,8 @@ Manual QA Engineer: тестую веб, мобільні застосунки (
 - API бекенду в Postman: коди відповіді, тіла помилок, таймаути
 
 ### RushVPN
-*VPN-клієнт · Android | Android, WireGuard, RevenueCat, AdMob* | https://play.google.com/store/apps/details?id=com.rushvpn.ukr, https://moslyharmless.github.io/rush-vpn-website/
-Швидкий VPN-клієнт на WireGuard із преміум-підпискою через RevenueCat. Опублікований у Google Play.
+*VPN-клієнт · Android | Android, WireGuard, RevenueCat, AdMob* | https://moslyharmless.github.io/rush-vpn-website/
+VPN-клієнт на WireGuard із преміум-підпискою через RevenueCat. Раніше був опублікований у Google Play.
 - Перемикання між Wi-Fi і мобільною мережею: автоперепідключення та стани тунелю
 - Купівля, відновлення та закінчення підписки в пісочниці RevenueCat
 - Онбординг і системний дозвіл на VPN, зокрема сценарій відмови
