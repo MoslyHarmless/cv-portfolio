@@ -526,3 +526,16 @@ body:has(#uk:checked) #nav a.uk,body:has(#uk:checked) .proof a.uk,body:has(#uk:c
   .intro-actions a[download]{border:1px solid ButtonText}
   .intro-offers li::before{background:CanvasText}
 }
+
+/* Soft, proportional radii frame photographs and product evidence, not the grid. */
+:root{
+  --portrait-radius:clamp(.9rem,2.25vw,2rem);
+  --media-radius:clamp(.65rem,1.2vw,1rem);
+  --still-radius:clamp(.4rem,.8vw,.75rem);
+}
+.intro-portrait img{border-radius:var(--portrait-radius)}
+.plate,.plate video,.motion-screen,.motion-screen video{border-radius:var(--media-radius)}
+.export img,.source-stills img{border-radius:var(--still-radius)}
+.motion-screen:has(video:focus-visible){outline:3px solid var(--accent);outline-offset:4px}
+.plate video:fullscreen,.motion-screen video:fullscreen{border-radius:0}
+
