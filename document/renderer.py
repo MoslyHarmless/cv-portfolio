@@ -1,6 +1,7 @@
 """Render the approved bilingual Document edition for GitHub Pages."""
 from base64 import b64encode
 from html import escape as h
+from hashlib import sha256
 import json
 import re
 from pathlib import Path
@@ -18,6 +19,7 @@ assert all(set(v)=={'en','uk'} and all(v.values()) for v in copy.values())
 template=read('page.html').replace('{{offer-content}}', read('offer.html'))
 style=read('site.css')+read('spreads.css')+read('motion.css')+read('personal.css')
 script=read('site.js')+'\n'+read('motion.js')
+style_version=sha256(style.encode('utf-8')).hexdigest()[:12]
 MIMES={'.woff':'font/woff','.mp4':'video/mp4','.webp':'image/webp','.pdf':'application/pdf','.svg':'image/svg+xml'}
 def data(name):
     f=ROOT/(name if name.startswith('cv/') or name=='favicon.svg' else 'assets/'+name)
@@ -184,7 +186,7 @@ class Edition:
             head=read('head-'+self.lang+'.html')
             head+=f'''<link rel="icon" href="{self.prefix}favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{self.prefix}assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="{self.prefix}assets/site.css">
+<link rel="stylesheet" href="{self.prefix}assets/site.css?v={style_version}">
 <script defer src="{self.prefix}assets/site.js"></script>
 '''
             out=OUT/('uk/index.html' if self.lang=='uk' else 'index.html')

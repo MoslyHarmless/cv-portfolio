@@ -2,6 +2,7 @@
 import json
 import unittest
 from html.parser import HTMLParser
+from hashlib import sha256
 from pathlib import Path
 
 from build import PAGE_PATH, ROOT, page
@@ -27,6 +28,8 @@ class SiteRegression(unittest.TestCase):
                 main_index=next(i for i,(t,a) in enumerate(d.nodes) if t=="main")
                 self.assertEqual(d.nodes[main_index+1][1].get("id"), "about")
                 self.assertEqual(len(d.attrs("h1")),1)
+                css=next(a["href"] for a in d.attrs("link") if a.get("rel")=="stylesheet")
+                self.assertTrue(css.endswith("site.css?v="+sha256((ROOT/"assets/site.css").read_bytes()).hexdigest()[:12]))
                 self.assertEqual(d.attrs("h1")[0].get("id"),"name")
                 indices={a.get("id"):i for i,(_,a) in enumerate(d.nodes) if a.get("id")}
                 self.assertLess(indices["about"],indices["work"])
