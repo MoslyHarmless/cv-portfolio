@@ -1,10 +1,10 @@
 # Maksym Kasianov
-**Junior Manual QA Engineer | Web, Mobile & API Testing**
+**Manual QA Engineer | Web, Mobile & API Testing**
 
 Zhytomyr, Ukraine | +380 75 615 17 81 | kasyanowmax@gmail.com | linkedin.com/in/maksym-kasianov | t.me/moslyharmless | github.com/MoslyHarmless | Portfolio: moslyharmless.github.io/cv-portfolio
 
 ## Summary
-Junior Manual QA Engineer who tests web, mobile (Android, iOS) and API products and has built eight of them from scratch, two released on Google Play. Writes test plans, test cases, checklists and clear bug reports in Jira; applies test design techniques, SDLC and STLC; automates UI smoke and regression checks with Selenium and Playwright in CI. Six years of hardware and software fault diagnostics give a habit of finding root causes, and a background in Python, Flutter and Next.js makes it easy to talk to developers.
+Manual QA Engineer who tests web, mobile (Android, iOS) and API products and has built eight of them from scratch, two released on Google Play. Writes test plans, test cases, checklists and clear bug reports in Jira; applies test design techniques, SDLC and STLC; automates UI smoke and regression checks with Selenium and Playwright in CI. Six years of hardware and software fault diagnostics give a habit of finding root causes, and a background in Python, Flutter and Next.js makes it easy to talk to developers.
 
 ## Skills
 - **Testing:** Manual testing of web, mobile (Android, iOS) and API; functional, smoke, sanity, regression, exploratory, UI/UX, cross-browser, compatibility and localization testing
