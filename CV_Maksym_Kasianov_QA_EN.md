@@ -4,7 +4,7 @@
 Zhytomyr, Ukraine | +380 75 615 17 81 | kasyanowmax@gmail.com | linkedin.com/in/maksym-kasianov | t.me/moslyharmless | github.com/MoslyHarmless | Portfolio: moslyharmless.github.io/cv-portfolio
 
 ## Summary
-Manual QA Engineer who tests web, mobile (Android, iOS) and API products and has built eight of them from scratch, two released on Google Play. Writes test plans, test cases, checklists and clear bug reports in Jira; applies test design techniques, SDLC and STLC; automates UI smoke and regression checks with Selenium and Playwright in CI. Six years of hardware and software fault diagnostics give a habit of finding root causes, and a background in Python, Flutter and Next.js makes it easy to talk to developers.
+Manual QA Engineer who tests web, mobile (Android, iOS) and API products and has built seven of them from scratch, two released on Google Play. Writes test plans, test cases, checklists and clear bug reports in Jira; applies test design techniques, SDLC and STLC; automates UI smoke and regression checks with Selenium and Playwright in CI. Six years of hardware and software fault diagnostics give a habit of finding root causes, and a background in Python, Flutter and Next.js makes it easy to talk to developers.
 
 ## Skills
 - **Testing:** Manual testing of web, mobile (Android, iOS) and API; functional, smoke, sanity, regression, exploratory, UI/UX, cross-browser, compatibility and localization testing
@@ -21,7 +21,7 @@ Manual QA Engineer who tests web, mobile (Android, iOS) and API products and has
 
 ### Manual QA Engineer & App Developer — Independent projects
 *2022 – Present*
-- Built and tested 8 products: Android and Flutter apps, web services and Telegram bots; 2 released on Google Play.
+- Built and tested 7 products: Android and Flutter apps, web services and Telegram bots; 2 released on Google Play.
 - Wrote test plans, test cases and checklists; ran test scenarios in TestRail and tracked defects in Jira.
 - Tested REST APIs in Postman and debugged network and console errors in Chrome DevTools.
 - Automated UI smoke and regression checks with Selenium WebDriver and Playwright and ran them in CI.
@@ -84,15 +84,6 @@ A privacy-first productivity app that turns voice notes into structured tasks an
 - Microphone permission, including the denied-access path
 - Long, messy notes split into clear tasks
 - Responsive layout in mobile and desktop browsers
-
-### ColoriumPremium
-*Service website · Next.js | Next.js, TypeScript, Telegram Bot API, JSON-LD* | https://moslyharmless.github.io/siteColorium/
-Website for a premium wallpaper painting service with a price calculator and leads delivered to Telegram.
-- Calculator logic with equivalence classes and boundary values
-- Playwright smoke tests for the calculator and forms, run in CI on every change
-- Form validation, spam protection and API rate limiting
-- Lead delivery to Telegram, including failures and retries
-- SEO: JSON-LD, sitemap, meta tags, Lighthouse
 
 ### Telegram bots
 *Automation · Python | Python, aiogram 3, PostgreSQL, IMAP / SMTP*
