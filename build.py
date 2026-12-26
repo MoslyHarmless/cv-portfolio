@@ -1,7 +1,7 @@
-"""Build the static site and CV from content.py, portfolio-copy.json and templates/portfolio.html.
+"""Build the Document portfolio and CVs from document/ and content.py.
 
     python build.py          # HTML pages, Markdown CVs, sitemap
-    python build.py --pdf    # the same, plus PDF CVs and og.png (needs Playwright and Microsoft Edge)
+    python build.py --pdf    # the same, plus PDF CVs (needs Playwright and Microsoft Edge)
 """
 
 import json
@@ -10,7 +10,7 @@ import sys
 from html import escape
 from pathlib import Path
 
-from portfolio_view import body as portfolio_body
+from document.renderer import Edition, style as document_style, script as document_script
 from content import BASE_URL, CONTACTS, CV_FILES, EDUCATION, JOBS, LINK_LABELS, PROJECTS, SKILLS, TEXT
 
 ROOT = Path(__file__).parent
@@ -22,88 +22,12 @@ def e(text):
     return escape(str(text), quote=True)
 
 
-def json_ld(lang):
-    t = TEXT[lang]
-    url = BASE_URL + PAGE_PATH[lang]
-    person = {
-        "@type": "Person",
-        "@id": BASE_URL + "#person",
-        "name": TEXT["en"]["name"],
-        "alternateName": [TEXT["uk"]["name"], "Mosly"],
-        "jobTitle": "Manual QA Engineer",
-        "description": t["description"],
-        "url": BASE_URL,
-        "email": "mailto:" + CONTACTS["email"],
-        "telephone": CONTACTS["phone_href"][4:],
-        "address": {"@type": "PostalAddress", "addressLocality": "Zhytomyr", "addressCountry": "UA"},
-        "knowsAbout": ["Manual testing", "Mobile testing", "Web testing", "API testing", "Regression testing",
-                       "Test design", "Test automation", "Selenium", "Playwright", "iOS testing", "Jira", "TestRail", "Postman", "Chrome DevTools", "SQL", "Python", "Flutter"],
-        "knowsLanguage": ["uk", "en"],
-        "alumniOf": {"@type": "CollegeOrUniversity", "name": EDUCATION[0]["en"]["org"]},
-        "sameAs": [CONTACTS["github_url"], CONTACTS["linkedin_url"], CONTACTS["telegram_url"]],
-    }
-    page = {
-        "@type": "ProfilePage",
-        "@id": url + "#page",
-        "url": url,
-        "name": t["title"],
-        "inLanguage": lang,
-        "mainEntity": {"@id": BASE_URL + "#person"},
-    }
-    return json.dumps({"@context": "https://schema.org", "@graph": [person, page]}, ensure_ascii=False)
-
-
-def head(lang):
-    t = TEXT[lang]
-    r = "../" if lang == "uk" else "./"
-    url = BASE_URL + PAGE_PATH[lang]
-    alt_locale = TEXT["uk" if lang == "en" else "en"]["og_locale"]
-    return f"""<!doctype html>
-<html lang="{lang}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(t["title"])}</title>
-<meta name="description" content="{e(t["description"])}">
-<meta name="author" content="{e(t["name"])}">
-<link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="en" href="{BASE_URL}">
-<link rel="alternate" hreflang="uk" href="{BASE_URL}uk/">
-<link rel="alternate" hreflang="x-default" href="{BASE_URL}">
-<meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="profile">
-<meta property="og:site_name" content="{e(t["name"])}">
-<meta property="og:locale" content="{t["og_locale"]}">
-<meta property="og:locale:alternate" content="{alt_locale}">
-<meta property="og:title" content="{e(t["title"])}">
-<meta property="og:description" content="{e(t["description"])}">
-<meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE_URL}og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{e(t["name"])} — {e(t["role"])}">
-<meta property="profile:first_name" content="Maksym">
-<meta property="profile:last_name" content="Kasianov">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(t["title"])}">
-<meta name="twitter:description" content="{e(t["description"])}">
-<meta name="twitter:image" content="{BASE_URL}og.png">
-<link rel="icon" href="{r}favicon.svg" type="image/svg+xml">
-<link rel="preload" href="{r}assets/fonts/sans.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="{r}assets/site.css">
-<script>try{{var s=localStorage.getItem("theme");if(s==="light"||s==="dark")document.documentElement.dataset.theme=s;else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.dataset.theme="dark"}}catch(_){{}}document.documentElement.classList.add("js")</script>
-<script src="{r}assets/site.js" defer></script>
-<script type="application/ld+json">{json_ld(lang)}</script>
-</head>"""
-
-
 def all_jobs(lang):
     return [TEXT[lang]["exp_current"]] + [j[lang] for j in JOBS]
 
 
 def page(lang):
-    return head(lang) + "\n" + portfolio_body(lang) + "</html>\n"
+    return Edition(lang).render()
 
 
 # ---------- CV ----------
@@ -217,6 +141,8 @@ def write(path, text):
 
 
 def main():
+    write("assets/site.css", document_style)
+    write("assets/site.js", document_script)
     write("index.html", page("en"))
     write("uk/index.html", page("uk"))
     write("sitemap.xml", sitemap())
@@ -242,10 +168,6 @@ def render_files():
             page.goto((ROOT / "cv/print" / f"{lang}.html").as_uri())
             page.pdf(path=str(pdf), format="A4", prefer_css_page_size=True, print_background=True, tagged=True)
             print("wrote", pdf.relative_to(ROOT))
-        page.goto((ROOT / "og.html").as_uri(), wait_until="networkidle")
-        page.evaluate("document.fonts.ready")
-        page.screenshot(path=str(ROOT / "og.png"))
-        print("wrote og.png")
         browser.close()
 
 

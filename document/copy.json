@@ -1,0 +1,334 @@
+{
+  "skip": {
+    "en": "Skip to content",
+    "uk": "До змісту"
+  },
+  "name": {
+    "en": "Maksym Kasianov",
+    "uk": "Максим Касьянов"
+  },
+  "nav": {
+    "en": "Main navigation",
+    "uk": "Основна навігація"
+  },
+  "language": {
+    "en": "Language",
+    "uk": "Мова"
+  },
+  "projects": {
+    "en": "Projects",
+    "uk": "Проєкти"
+  },
+  "contact": {
+    "en": "Contact",
+    "uk": "Контакти"
+  },
+  "cv": {
+    "en": "CV",
+    "uk": "Резюме"
+  },
+  "services": {
+    "en": "Services",
+    "uk": "Послуги"
+  },
+  "method": {
+    "en": "How I test",
+    "uk": "Як я тестую"
+  },
+  "experience": {
+    "en": "Experience",
+    "uk": "Досвід"
+  },
+  "skills": {
+    "en": "Skills",
+    "uk": "Навички"
+  },
+  "education": {
+    "en": "Education",
+    "uk": "Освіта"
+  },
+  "back": {
+    "en": "Back to top",
+    "uk": "На початок"
+  },
+  "read": {
+    "en": "Read case",
+    "uk": "Про кейс"
+  },
+  "other": {
+    "en": "More on this page",
+    "uk": "Інші розділи"
+  },
+  "links": {
+    "en": "Project links",
+    "uk": "Посилання на проєкти"
+  },
+  "play": {
+    "en": "Play film",
+    "uk": "Дивитися відео"
+  },
+  "pause": {
+    "en": "Pause film",
+    "uk": "Пауза"
+  },
+  "resume": {
+    "en": "Resume film",
+    "uk": "Продовжити"
+  },
+  "replay": {
+    "en": "Replay film",
+    "uk": "Ще раз"
+  },
+  "silent": {
+    "en": "Silent film, 12 seconds",
+    "uk": "Відео без звуку, 12 секунд"
+  },
+  "failure": {
+    "en": "Playback is unavailable. The film description follows.",
+    "uk": "Не вдалося відтворити відео. Нижче є його опис."
+  },
+  "native": {
+    "en": "Play film in the player · 0:12",
+    "uk": "Відео у програвачі · 0:12"
+  },
+  "checks": {
+    "en": "What I tested",
+    "uk": "Що я перевіряв"
+  },
+  "extra": {
+    "en": "Other checks",
+    "uk": "Інші перевірки"
+  },
+  "mail.lead": {
+    "en": "I built and tested the Telegram bot for VoxFlow Temp Mail. A free address lasts 20 minutes. You can also create one on the web or in Firefox.",
+    "uk": "Я розробив і протестував Telegram-бота VoxFlow Temp Mail. Безкоштовна адреса діє 20 хвилин. Її також можна створити на сайті або в розширенні Firefox."
+  },
+  "mail.title": {
+    "en": "Will the code arrive in time?",
+    "uk": "Чи встигне надійти код?"
+  },
+  "mail.test": {
+    "en": "A message can reach the server while someone is still waiting for it in Telegram. I checked delivery over IMAP and SMTP, measured the delay and compared the code in the email with the one shown by the bot.",
+    "uk": "Лист уже може бути на сервері, а користувач усе ще чекає на нього в Telegram. Я перевіряв доставку через IMAP і SMTP, вимірював затримку та звіряв код у листі з тим, що показує бот."
+  },
+  "mail.firefox": {
+    "en": "The Firefox extension notifies you when mail arrives and lets you copy a code in one click.",
+    "uk": "Розширення Firefox сповіщає про нові листи й дає змогу скопіювати код одним натисканням."
+  },
+  "mail.notes": {
+    "en": "In the bot I also tested commands, invalid input, keyboards and attachments. My other Telegram projects covered video downloads, bookings and payments with Telegram Stars.",
+    "uk": "У боті я також перевіряв команди, некоректне введення, клавіатури та вкладення. В інших Telegram-проєктах працював із завантаженням відео, бронюванням і платежами через Telegram Stars."
+  },
+  "mail.desc": {
+    "en": "The real web inbox shows Create address. The example address appears with a countdown. Copy changes to Copied.",
+    "uk": "У вебскриньці натискають Create address. З’являється демонстраційна адреса з таймером, а після копіювання кнопка Copy змінюється на Copied."
+  },
+  "mail.inbox": {
+    "en": "Web inbox",
+    "uk": "Вебскринька"
+  },
+  "mail.bot": {
+    "en": "Telegram bot",
+    "uk": "Telegram-бот"
+  },
+  "mail.guide": {
+    "en": "Bot guide",
+    "uk": "Інструкція до бота"
+  },
+  "mail.fire": {
+    "en": "Firefox extension",
+    "uk": "Розширення Firefox"
+  },
+  "vpn.lead": {
+    "en": "I built and tested a WireGuard client for Android with a paid subscription. On a phone, the connection has to survive a change of network.",
+    "uk": "Я розробив і протестував WireGuard-клієнт для Android із платною підпискою. Коли телефон змінює мережу, з’єднання має відновитися."
+  },
+  "vpn.title": {
+    "en": "The VPN says “Connected”. The page won’t load.",
+    "uk": "VPN показує «Підключено», але сторінка не завантажується."
+  },
+  "vpn.live": {
+    "en": "The status still reads “Connected”. Traffic returns only after a manual reconnect.",
+    "uk": "Статус залишається «Підключено». Трафік відновлюється лише після ручного перепідключення."
+  },
+  "vpn.link": {
+    "en": "RushVPN website",
+    "uk": "Сайт RushVPN"
+  },
+  "nutri.head": {
+    "en": "A barcode with no match",
+    "uk": "Коли штрихкоду немає в базі"
+  },
+  "nutri.body": {
+    "en": "I connected a barcode scanner to Open Food Facts through a FastAPI backend. It flags allergens and ingredients of concern. I checked that a missing record couldn’t be mistaken for an all-clear.",
+    "uk": "Я під’єднав сканер штрихкодів до Open Food Facts через бекенд на FastAPI. Застосунок позначає алергени та потенційно небезпечні інгредієнти. Я перевіряв, чи зрозуміло з екрана, що даних про продукт бракує й оцінити склад неможливо."
+  },
+  "aurora.head": {
+    "en": "An interrupted interview",
+    "uk": "Коли співбесіда переривається"
+  },
+  "aurora.body": {
+    "en": "I built a mobile interview simulator with voice and text sessions. I tested how the conversation resumed after a lost connection and what happened when the last credit ran out.",
+    "uk": "Я створив мобільний тренажер співбесід із голосовими й текстовими сесіями. Перевіряв, як відновлюється розмова після втрати зв’язку та що відбувається, коли закінчуються кредити."
+  },
+  "razom.body": {
+    "en": "I built a car-sharing flow with map search, filters and document verification. I followed a rental from booking to return, checking the sign-in and document upload steps along the way.",
+    "uk": "Я розробив сервіс каршерингу з пошуком на мапі, фільтрами й перевіркою документів. Пройшов увесь сценарій від бронювання до повернення авто, перевірив вхід і завантаження документів."
+  },
+  "razom.stack": {
+    "en": "Flutter · Maps · Document upload",
+    "uk": "Flutter · Мапи · Завантаження документів"
+  },
+  "voice.title": {
+    "en": "VoxFlow Voice",
+    "uk": "VoxFlow Voice"
+  },
+  "voice.body": {
+    "en": "This web app turns a spoken note into a task list. I built it separately from Temp Mail. I tested long, unstructured recordings and checked what people see when they decline microphone access.",
+    "uk": "Цей вебзастосунок перетворює голосову нотатку на список завдань. Я розробив його окремо від Temp Mail. Тестував довгі неструктуровані записи й перевіряв, що бачить людина, коли забороняє доступ до мікрофона."
+  },
+  "voice.link": {
+    "en": "VoxFlow Voice website",
+    "uk": "Сайт VoxFlow Voice"
+  },
+  "svc.qa": {
+    "en": "QA and regression testing",
+    "uk": "QA та регресійне тестування"
+  },
+  "svc.qa.desc": {
+    "en": "I test websites, mobile apps and APIs, document reproducible defects and automate stable checks.",
+    "uk": "Тестую сайти, мобільні застосунки й API, описую кроки відтворення дефектів та автоматизую стабільні перевірки."
+  },
+  "svc.mobile": {
+    "en": "Mobile applications",
+    "uk": "Мобільні застосунки"
+  },
+  "svc.mobile.desc": {
+    "en": "I build Android and Flutter apps, connect them to APIs and set up the data they need.",
+    "uk": "Розробляю застосунки для Android і на Flutter, підключаю їх до API та налаштовую бази даних."
+  },
+  "svc.bots": {
+    "en": "Bots and web services",
+    "uk": "Боти й вебсервіси"
+  },
+  "svc.bots.desc": {
+    "en": "I connect Telegram workflows with web interfaces, email and notifications.",
+    "uk": "Поєдную сценарії в Telegram із вебінтерфейсами, електронною поштою та сповіщеннями."
+  },
+  "svc.ai": {
+    "en": "AI integrations",
+    "uk": "Інтеграції ШІ"
+  },
+  "svc.ai.desc": {
+    "en": "I integrate language and speech models, then test output, timeouts and fallback behaviour.",
+    "uk": "Інтегрую мовні моделі й розпізнавання мовлення, перевіряю відповіді, тайм-аути та резервні сценарії."
+  },
+  "method.goal": {
+    "en": "I start with what a person needs to do and clarify any gaps in the requirements. I use equivalence classes, boundary values and state transitions to choose test cases.",
+    "uk": "Спершу з’ясовую, чого хоче досягти користувач, і уточнюю неоднозначні вимоги. Для вибору тестових сценаріїв використовую класи еквівалентності, граничні значення й переходи між станами."
+  },
+  "method.check": {
+    "en": "I run those cases on real devices and in browsers. I inspect HTTP requests in Postman and DevTools and check the stored data with SQL.",
+    "uk": "Виконую перевірки на реальних пристроях і в браузерах. Аналізую HTTP-запити в Postman і DevTools, а за допомогою SQL перевіряю збережені дані."
+  },
+  "method.report": {
+    "en": "For each defect I record the environment, steps, expected and actual results, and supporting evidence. I run the same steps again after the fix.",
+    "uk": "Для кожного дефекту фіксую оточення, кроки, очікуваний і фактичний результати й додаю докази. Після виправлення повторюю ті самі кроки."
+  },
+  "method.link": {
+    "en": "Read the RushVPN example",
+    "uk": "Переглянути приклад із RushVPN"
+  },
+  "tools.more": {
+    "en": "Testing methods and workflow",
+    "uk": "Методи й процес тестування"
+  },
+  "contact.lead": {
+    "en": "I’m open to QA and development work. Tell me about the product and what you need built or tested.",
+    "uk": "Відкритий до пропозицій у QA та розробці. Розкажіть про продукт і що потрібно розробити чи протестувати."
+  },
+  "contact.cv": {
+    "en": "Download CV",
+    "uk": "Завантажити резюме"
+  },
+  "employment.0": {
+    "en": "I build and test mobile apps, web services and Telegram bots. I write test plans, manage test cases in TestRail, report issues in Jira and check REST APIs. I run automated smoke and regression tests in CI with Playwright and Selenium.",
+    "uk": "Розробляю й тестую мобільні застосунки, вебсервіси та Telegram-ботів. Пишу тест-плани, веду кейси в TestRail, фіксую дефекти в Jira й перевіряю REST API. Запускаю автоматизовані smoke- та регресійні тести в CI за допомогою Playwright і Selenium."
+  },
+  "employment.1": {
+    "en": "I checked deliveries against technical specifications and acceptance criteria, recorded discrepancies and resolved them with suppliers.",
+    "uk": "Звіряв поставки з технічними специфікаціями й критеріями приймання, фіксував розбіжності та усував їх разом із постачальниками."
+  },
+  "employment.2": {
+    "en": "For six years I diagnosed hardware and software faults in computers and phones. I reproduced intermittent problems, isolated the cause and verified each repair.",
+    "uk": "Шість років діагностував апаратні й програмні несправності комп’ютерів і телефонів. Відтворював нестабільні проблеми, знаходив причину та перевіряв кожен ремонт."
+  },
+  "mail.media": {
+    "en": "Web inbox",
+    "uk": "Вебскринька"
+  },
+  "mail.caption": {
+    "en": "Create an address, then copy it.",
+    "uk": "Створення та копіювання адреси."
+  },
+  "mail.tech": {
+    "en": "Screen recording · 5 s",
+    "uk": "Запис екрана · 5 с"
+  },
+  "nutri.media": {
+    "en": "Android emulator",
+    "uk": "Емулятор Android"
+  },
+  "nutri.caption": {
+    "en": "Today → Food Diary → Scan History",
+    "uk": "Today → Food Diary → Scan History"
+  },
+  "nutri.tech": {
+    "en": "QA screenshots · 6.5 s",
+    "uk": "Монтаж QA-скриншотів · 6,5 с"
+  },
+  "nutri.desc": {
+    "en": "A sequence of real emulator screenshots: the Today screen, an empty food diary and a redacted scan history. No live barcode scan is shown.",
+    "uk": "Послідовність справжніх скриншотів з емулятора: головний екран, порожній харчовий щоденник та знеособлена історія сканувань. Сам процес сканування не показано."
+  },
+  "nutri.intro": {
+    "en": "Android food diary and barcode scanner",
+    "uk": "Харчовий щоденник і сканер штрихкодів для Android"
+  },
+  "nutri.stills": {
+    "en": "View the three screenshots",
+    "uk": "Переглянути три скриншоти"
+  },
+  "nutri.today": {
+    "en": "Today",
+    "uk": "Головний екран"
+  },
+  "nutri.diary": {
+    "en": "Food Diary",
+    "uk": "Харчовий щоденник"
+  },
+  "nutri.history": {
+    "en": "Scan History",
+    "uk": "Історія сканувань"
+  },
+  "motion.pause": {
+    "en": "Pause",
+    "uk": "Пауза"
+  },
+  "motion.play": {
+    "en": "Play",
+    "uk": "Відтворити"
+  },
+  "motion.loop": {
+    "en": "Silent loop",
+    "uk": "Беззвучна анімація"
+  },
+  "motion.still": {
+    "en": "Still images",
+    "uk": "Скриншоти"
+  },
+  "motion.save": {
+    "en": "Save image",
+    "uk": "Зберегти"
+  }
+}

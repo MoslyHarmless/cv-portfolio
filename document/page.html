@@ -1,0 +1,148 @@
+<body id="top">
+<a href="#main" class="skip">{{skip}}</a>
+<header class="mast">
+  <div class="identity"><h1 id="name">{{name}}</h1><p class="role">{{intro.role}}</p></div>
+  <div class="tools">
+    <nav id="nav" aria-labelledby="nav-label">
+      <span class="sr" id="nav-label">{{nav}}</span>
+      <a href="#work">{{projects}}</a><a href="#contact">{{contact}}</a>
+      {{pdf.head}}
+    </nav>
+    {{language-control}}
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article id="offer-ai" aria-labelledby="project">
+    <div class="feature">
+      <div class="lead">
+        <h2 id="project" lang="en">Offer AI</h2>
+        <p class="subject">{{intro.subject}}</p>
+        <p class="note">{{intro.note}}</p>
+        <div class="actions">{{button.offer}}<a class="case-link" href="#case">{{read}}</a></div>
+      </div>
+      {{stage.offer}}
+    </div>
+    {{offer-content}}
+  </article>
+
+  <section id="work" class="directory" aria-labelledby="work-title">
+    <div><h2 id="work-title">{{projects}}</h2></div>
+    <nav aria-labelledby="links-label" class="project-index">
+      <span class="sr" id="links-label">{{links}}</span>
+      <a href="#offer-ai">Offer AI</a><a href="#bots">VoxFlow Temp Mail</a><a href="#rushvpn">RushVPN</a>
+      <a href="#nutriscan">NutriScan AI</a><a href="#aurora">Interview AI — Aurora</a>
+      <a href="#razom">Razom Car Sharing</a><a href="#voxflow">{{voice.title}}</a>
+    </nav>
+    <nav aria-labelledby="other-label" class="page-index">
+      <span class="sr" id="other-label">{{other}}</span>
+      <a href="#services">{{services}}</a><a href="#approach">{{method}}</a><a href="#experience">{{experience}}</a><a href="#skills">{{skills}}</a><a href="#education">{{education}}</a>
+    </nav>
+  </section>
+
+  <article id="bots" class="section motion-case mail-case" aria-labelledby="bots-title">
+    <div class="motion-intro">
+      <h2 id="bots-title" lang="en">VoxFlow Temp Mail</h2>
+      <p>{{mail.lead}}</p>
+    </div>
+    {{motion.mail}}
+    <div class="motion-proof">
+      <h3>{{mail.title}}</h3>
+      <p>{{mail.test}}</p><p>{{mail.firefox}}</p>
+      <p class="stack">Python · aiogram 3 · PostgreSQL · IMAP/SMTP</p>
+      <div class="proof"><a href="{{url.bots.inbox}}">{{mail.inbox}}</a><a href="{{url.bots.bot}}">{{mail.bot}}</a><a href="{{url.bots.firefox}}">{{mail.fire}}</a>{{guide}}</div>
+      <details><summary>{{extra}}</summary><p>{{mail.notes}}</p></details>
+    </div>
+  </article>
+
+  <article id="rushvpn" class="section spread vpn" aria-labelledby="rush-title">
+    <div class="aside">
+      <h2 id="rush-title" lang="en">RushVPN</h2>
+      <p>{{vpn.lead}}</p>
+      <a class="store" href="{{url.rushvpn.site}}">{{vpn.link}}</a>
+      <p class="stack">Android · WireGuard · RevenueCat · AdMob</p>
+      <details><summary>{{extra}}</summary>{{checks.rushvpn}}</details>
+    </div>
+    <section class="report" id="report" aria-labelledby="report-title">
+      <p class="byline">{{rushvpn.example-report-based-on-project-testing}}</p>
+      <h3 id="report-title">{{vpn.title}}</h3>
+      <dl class="ledger">
+        <div><dt>{{rushvpn.environment}}</dt><dd>{{rushvpn.android-14-pixel-7-rushvpn-1-3}}</dd></div>
+        <div><dt>{{rushvpn.reproduce}}</dt><dd>{{rushvpn.connect-on-wi-fi-load-a-page}}</dd></div>
+        <div><dt>{{rushvpn.expected}}</dt><dd>{{rushvpn.traffic-resumes-through-the-tunnel-within-five}}</dd></div>
+        <div><dt>{{rushvpn.observed}}</dt><dd>{{vpn.live}}</dd></div>
+      </dl>
+    </section>
+  </article>
+  <article id="nutriscan" class="section motion-case nutri-case" aria-labelledby="nutri-title">
+    <div class="motion-intro">
+      <h2 id="nutri-title" lang="en">NutriScan AI</h2>
+      <p>{{nutri.intro}}</p>
+    </div>
+    {{motion.nutri}}
+    <div class="motion-proof">
+      <h3>{{nutri.head}}</h3><p>{{nutri.body}}</p>
+      <p class="stack">Flutter · Dart · FastAPI · Open Food Facts API</p>
+      <details><summary>{{checks}}</summary>{{checks.nutriscan}}</details>
+      <details class="still-disclosure"><summary>{{nutri.stills}}</summary>{{stills.nutri}}</details>
+    </div>
+  </article>
+  <article id="aurora" class="section spread short" aria-labelledby="aurora-title">
+    <div class="aside"><h2 id="aurora-title" lang="en">Interview AI — Aurora</h2><p class="stack">Speech-to-Text · LLM API · {{subscriptions}}</p></div>
+    <div class="body"><h3 class="short-title">{{aurora.head}}</h3><p>{{aurora.body}}</p><details><summary>{{checks}}</summary>{{checks.aurora}}</details></div>
+  </article>
+
+  <article id="razom" class="section spread short" aria-labelledby="razom-title">
+    <div class="aside"><h2 id="razom-title" lang="en">Razom Car Sharing</h2><p class="stack">{{razom.stack}}</p></div>
+    <div class="body"><p>{{razom.body}}</p><details><summary>{{checks}}</summary>{{checks.razom}}</details></div>
+  </article>
+  <article id="voxflow" class="section spread short" aria-labelledby="voice-title">
+    <div class="aside"><h2 id="voice-title" lang="en">{{voice.title}}</h2><p class="stack">JavaScript · HTML/CSS · Web Audio</p></div>
+    <div class="body"><p>{{voice.body}}</p>
+      <div class="proof"><a href="{{url.voxflow.site}}">{{voice.link}}</a></div>
+      <details><summary>{{checks}}</summary>{{checks.voxflow}}</details>
+    </div>
+  </article>
+  <section class="section spread services" id="services" aria-labelledby="services-title">
+    <div class="aside"><h2 id="services-title">{{services}}</h2></div>
+    <dl class="ledger">
+      <div><dt>{{svc.qa}}</dt><dd>{{svc.qa.desc}} <a href="#report">RushVPN</a></dd></div>
+      <div><dt>{{svc.mobile}}</dt><dd>{{svc.mobile.desc}} <a href="#offer-ai">Offer AI</a>, <a href="#nutriscan">NutriScan AI</a>, <a href="#razom">Razom</a></dd></div>
+      <div><dt>{{svc.bots}}</dt><dd>{{svc.bots.desc}} <a href="#bots">VoxFlow Temp Mail</a></dd></div>
+      <div><dt>{{svc.ai}}</dt><dd>{{svc.ai.desc}} <a href="#aurora">Interview AI</a></dd></div>
+    </dl>
+  </section>
+  <section class="section spread method" id="approach" aria-labelledby="approach-title">
+    <div class="aside"><h2 id="approach-title">{{method}}</h2></div>
+    <div class="body"><p>{{method.goal}}</p><p>{{method.check}}</p><p>{{method.report}}</p>
+      <div class="proof"><a href="#report">{{method.link}}</a></div>
+    </div>
+  </section>
+  <section class="section career" id="experience" aria-labelledby="experience-title">
+    <div class="resume-heading"><h2 id="experience-title">{{experience}}</h2>{{pdf.resume}}</div>
+    <div class="positions">{{jobs}}</div>
+  </section>
+  <section class="section spread skills" id="skills" aria-labelledby="skills-title">
+    <div class="aside"><h2 id="skills-title">{{skills}}</h2></div>
+    <div>{{skills-content}}</div>
+  </section>
+  <section class="section spread school" id="education" aria-labelledby="education-title">
+    <div class="aside"><h2 id="education-title">{{education}}</h2></div>
+    {{education-content}}
+  </section>
+  <section class="section spread reach" id="contact" aria-labelledby="contact-title">
+    <div class="aside"><h2 id="contact-title">{{contact}}</h2><p class="location">{{contact.zhytomyr-ukraine-remote-hybrid-or-on-site}}</p></div>
+    <div class="body">
+      <p>{{contact.lead}}</p>
+      <address>
+        <a class="mail" href="mailto:{{contact.email}}">{{contact.email}}</a>
+        <a class="phone" href="{{contact.phone_href}}">{{contact.phone}}</a>
+      </address>
+      <div class="proof"><a href="{{contact.telegram_url}}">Telegram</a>
+        <a href="{{contact.linkedin_url}}">LinkedIn</a>
+        <a href="{{contact.github_url}}">GitHub</a>
+        {{pdf.contact}}
+      </div>
+    </div>
+  </section>
+</main>
+<footer><span>© 2026 {{name}}</span><div class="foot-links"><a href="#work">{{projects}}</a><a href="#top">{{back}}</a></div></footer>

@@ -1,12 +1,11 @@
 # Portfolio, English / Ukrainian
 
-Run **python build.py** to regenerate both pages, print HTML, Markdown CVs and sitemap with the Python standard library. The existing PDF command is **python build.py --pdf** (Playwright and installed Microsoft Edge; alternatively set PORTFOLIO_BROWSER to a local Chromium executable). The latter also refreshes the 1200×630 social card from og.html.
+Run **python build.py** to regenerate both pages, their CSS and JavaScript, print HTML, Markdown CVs and sitemap with the Python standard library. The optional **python build.py --pdf** renders the two PDF CVs (Playwright and installed Microsoft Edge; alternatively set PORTFOLIO_BROWSER to a local Chromium executable). The approved social preview og.png is a static asset; update it intentionally rather than regenerating the previous edition's card.
 
-- content.py: shared professional facts, project test checklists and links, contacts and CV content.
-- templates/portfolio.html: shared semantic markup with named localised slots; no build-time JavaScript.
-- portfolio-copy.json: paired EN/UK narrative and UI text; portfolio_view.py escapes it and resolves source fields.
-- assets/site.css, assets/site.js: responsive design; native disclosure navigation and project checklists, optional saved colour preference. Both language pages, navigation and CV links work without JavaScript.
-- assets/images: Sculta 0.5.1 original phone geometry staged and rendered using Blender 4.3.2 CPU; lightweight 720/1400-wide WebP variants. The device screen and two gallery plates use the owner's public Offer AI Google Play gallery. The checklist is illustrative, not a user record. No third-party renderer or external font requests on the live page.
-- assets/fonts: locally served subsets of DM Sans and Bodoni Moda; SIL OFL licenses are included.
+- document/renderer.py, page.html, offer.html, head-*.html and paired JSON/CSS/JS: editable source of the owner-approved light Document motion edition. The facts and copy use the confirmed public portfolio; keep changes in both languages. If professional facts change, synchronize document/facts.json and content.py.
+- content.py: CV source and professional facts. Existing legacy portfolio_view.py, portfolio-copy.json and templates/portfolio.html describe the former design and are not used by the current site builder.
+- assets/media: local Offer AI store-gallery film, the silent authentic VoxFlow web-recording loop, and a silent NutriScan montage of archived emulator QA screenshots (September 2026). History data are redacted. No claim of a fresh emulator recording or scan. Motion pauses off screen, respects reduced-motion and has native no-JavaScript controls. No external media or paid generation is needed.
+- assets/fonts: Inter WOFF and its SIL OFL license. Older image and font assets remain available for backwards compatibility.
+- cv/: both current downloadable PDF files and print HTML. The approved release preserves the PDFs byte for byte.
 
-The public site is hosted on GitHub Pages. Preserve canonical / and /uk/ routes, historical section and project fragment IDs, and both PDF filenames when editing.
+The public site is hosted on GitHub Pages. Preserve canonical / and /uk/ routes, historical section/project fragment IDs, all public links and both PDF filenames when editing.

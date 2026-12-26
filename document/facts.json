@@ -1,0 +1,317 @@
+{
+  "BASE_URL": "https://moslyharmless.github.io/cv-portfolio/",
+  "CONTACTS": {
+    "email": "kasyanowmax@gmail.com",
+    "phone": "+380 75 615 17 81",
+    "phone_href": "tel:+380756151781",
+    "telegram": "@moslyharmless",
+    "telegram_url": "https://t.me/moslyharmless",
+    "linkedin": "linkedin.com/in/maksym-kasianov",
+    "linkedin_url": "https://www.linkedin.com/in/maksym-kasianov",
+    "github": "github.com/MoslyHarmless",
+    "github_url": "https://github.com/MoslyHarmless",
+    "portfolio": "moslyharmless.github.io/cv-portfolio"
+  },
+  "CV_FILES": {
+    "en": "CV_Maksym_Kasianov_QA_EN.pdf",
+    "uk": "CV_Maksym_Kasianov_QA_UA.pdf"
+  },
+  "checks": {
+    "offer-ai": {
+      "en": [
+        "Validation of every form field: required fields, length limits, Cyrillic and special characters",
+        "PDF and DOCX export: layout, fonts and encoding for English and Ukrainian resumes",
+        "AI output: invented facts, broken formatting, translation quality",
+        "Backend API in Postman: status codes, error payloads, timeouts"
+      ],
+      "uk": [
+        "Валідація кожного поля форми: обов'язкові поля, обмеження довжини, кирилиця та спецсимволи",
+        "Експорт PDF і DOCX: верстка, шрифти та кодування для англійських і українських резюме",
+        "Відповіді ШІ: вигадані факти, зламане форматування, якість перекладу",
+        "API бекенду в Postman: коди відповіді, тіла помилок, таймаути"
+      ]
+    },
+    "rushvpn": {
+      "en": [
+        "Network handover between Wi-Fi and mobile data: auto-reconnect and tunnel states",
+        "Subscription purchase, restore and expiry in the RevenueCat sandbox",
+        "Onboarding and the system VPN permission, including the denial path",
+        "Ads never block core actions; end-to-end UI/UX pass"
+      ],
+      "uk": [
+        "Перемикання між Wi-Fi і мобільною мережею: автоперепідключення та стани тунелю",
+        "Купівля, відновлення та закінчення підписки в пісочниці RevenueCat",
+        "Онбординг і системний дозвіл на VPN, зокрема сценарій відмови",
+        "Реклама не заважає основним діям; наскрізна перевірка UI/UX"
+      ]
+    },
+    "nutriscan": {
+      "en": [
+        "Barcode recognition in low light, with glare, on curved and damaged labels",
+        "Fallback when a product is missing from Open Food Facts",
+        "Allergen warnings and the medical disclaimer",
+        "GDPR: consent, data deletion, privacy policy"
+      ],
+      "uk": [
+        "Розпізнавання штрихкодів при слабкому світлі, відблисках, на вигнутих і пошкоджених етикетках",
+        "Поведінка, коли продукту немає в Open Food Facts",
+        "Попередження про алергени та медичний дисклеймер",
+        "GDPR: згода, видалення даних, політика конфіденційності"
+      ]
+    },
+    "aurora": {
+      "en": [
+        "Speech-to-Text accuracy with accents, background noise and long answers",
+        "Network loss in the middle of a session and session recovery",
+        "Credit limits and subscriptions, boundary values at zero credits",
+        "Relevance and tone of the interviewer's follow-up questions"
+      ],
+      "uk": [
+        "Точність Speech-to-Text з акцентом, фоновим шумом і довгими відповідями",
+        "Втрата мережі посеред сесії та її відновлення",
+        "Ліміти кредитів і підписки, граничні значення при нулі кредитів",
+        "Доречність і тон уточнювальних питань інтерв'юера"
+      ]
+    },
+    "razom": {
+      "en": [
+        "Sign-up and login: positive, negative and boundary-value cases",
+        "Document upload: file types, size limits, safe handling of personal data",
+        "Map search, filters and the full rental flow from booking to return"
+      ],
+      "uk": [
+        "Реєстрація та вхід: позитивні, негативні сценарії та граничні значення",
+        "Завантаження документів: типи файлів, обмеження розміру, безпечна обробка персональних даних",
+        "Пошук на мапі, фільтри та повний цикл оренди від бронювання до повернення"
+      ]
+    },
+    "voxflow": {
+      "en": [
+        "Microphone permission, including the denied-access path",
+        "Long, messy notes split into clear tasks",
+        "Responsive layout in mobile and desktop browsers"
+      ],
+      "uk": [
+        "Дозвіл на мікрофон, зокрема сценарій відмови",
+        "Довгі хаотичні нотатки розбиваються на зрозумілі задачі",
+        "Адаптивна верстка в мобільних і десктопних браузерах"
+      ]
+    },
+    "bots": {
+      "en": [
+        "Commands and inline keyboards, including invalid input",
+        "IMAP/SMTP delivery: latency, attachments, verification codes",
+        "Payments with Telegram Stars and premium limits"
+      ],
+      "uk": [
+        "Команди та інлайн-клавіатури, зокрема некоректне введення",
+        "Доставка IMAP/SMTP: затримки, вкладення, коди підтвердження",
+        "Оплата через Telegram Stars і преміум-ліміти"
+      ]
+    }
+  },
+  "links": {
+    "offer-ai": {
+      "play": "https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai"
+    },
+    "rushvpn": {
+      "site": "https://moslyharmless.github.io/rush-vpn-website/"
+    },
+    "voxflow": {
+      "site": "https://moslyharmless.github.io/VoxFlow/"
+    },
+    "bots": {
+      "inbox": "https://temp-mail.voxflow.uk/",
+      "firefox": "https://addons.mozilla.org/en-US/firefox/addon/voxflow-temp-mail/",
+      "bot": "https://t.me/tempmailtime_bot"
+    }
+  },
+  "tools": {
+    "en": [
+      [
+        "Testing",
+        "Manual testing of web, mobile (Android, iOS) and API; functional, smoke, sanity, regression, exploratory, UI/UX, cross-browser, compatibility and localization testing"
+      ],
+      [
+        "Test design",
+        "Equivalence partitioning, boundary value analysis, decision tables, state transition, error guessing"
+      ],
+      [
+        "Documentation",
+        "Test plans, test cases, checklists, bug reports, test summary reports"
+      ],
+      [
+        "Tools",
+        "Jira, TestRail, Trello, Postman, Chrome DevTools, Android Studio (Logcat, emulator), Git / GitHub"
+      ],
+      [
+        "Automation",
+        "Selenium WebDriver, Playwright, UI smoke and regression suites, running tests in CI"
+      ],
+      [
+        "API & data",
+        "REST API, HTTP / HTTPS, JSON, status codes, SQL (SELECT, JOIN, GROUP BY), PostgreSQL"
+      ],
+      [
+        "Process",
+        "SDLC, STLC, Agile / Scrum, bug life cycle, severity and priority"
+      ],
+      [
+        "Development",
+        "Python, Dart / Flutter, JavaScript / TypeScript, Next.js, FastAPI, HTML / CSS"
+      ],
+      [
+        "Languages",
+        "English — B2 (Upper-Intermediate), Ukrainian — native"
+      ]
+    ],
+    "uk": [
+      [
+        "Тестування",
+        "Ручне тестування вебу, мобільних застосунків (Android, iOS) і API; функціональне, smoke, sanity, регресійне, дослідницьке, UI/UX, кросбраузерне, тестування сумісності та локалізації"
+      ],
+      [
+        "Тест-дизайн",
+        "Класи еквівалентності, граничні значення, таблиці рішень, переходи станів, припущення про помилки"
+      ],
+      [
+        "Документація",
+        "Тест-плани, тест-кейси, чек-листи, баг-репорти, підсумкові звіти"
+      ],
+      [
+        "Інструменти",
+        "Jira, TestRail, Trello, Postman, Chrome DevTools, Android Studio (Logcat, емулятор), Git / GitHub"
+      ],
+      [
+        "Автоматизація",
+        "Selenium WebDriver, Playwright, UI smoke- і регресійні набори, запуск тестів у CI"
+      ],
+      [
+        "API і дані",
+        "REST API, HTTP / HTTPS, JSON, коди відповіді, SQL (SELECT, JOIN, GROUP BY), PostgreSQL"
+      ],
+      [
+        "Процеси",
+        "SDLC, STLC, Agile / Scrum, життєвий цикл дефекту, severity і priority"
+      ],
+      [
+        "Розробка",
+        "Python, Dart / Flutter, JavaScript / TypeScript, Next.js, FastAPI, HTML / CSS"
+      ],
+      [
+        "Мови",
+        "Англійська — B2 (Upper-Intermediate), українська — рідна"
+      ]
+    ]
+  },
+  "education": [
+    {
+      "en": {
+        "title": "Management of Foreign Economic Activity",
+        "org": "Donetsk State University of Management",
+        "period": "2009 – 2014",
+        "points": []
+      },
+      "uk": {
+        "title": "Менеджмент зовнішньоекономічної діяльності",
+        "org": "Донецький державний університет управління",
+        "period": "2009 – 2014",
+        "points": []
+      }
+    },
+    {
+      "en": {
+        "title": "Manual QA courses",
+        "org": "ITVDN, Popeliuha QA and other authors",
+        "period": "Courses",
+        "points": [
+          "Test design, test documentation, bug tracking in Jira, API testing in Postman, SQL basics."
+        ]
+      },
+      "uk": {
+        "title": "Курси Manual QA",
+        "org": "ITVDN, Popeliuha QA та інші автори",
+        "period": "Курси",
+        "points": [
+          "Тест-дизайн, тестова документація, баг-трекінг у Jira, тестування API в Postman, основи SQL."
+        ]
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "en": {
+        "title": "Manual QA Engineer & App Developer",
+        "org": "Independent projects",
+        "period": "2022 – Present",
+        "points": [
+          "Built and tested 7 products: Android and Flutter apps, web services and Telegram bots; 2 released on Google Play.",
+          "Wrote test plans, test cases and checklists; ran test scenarios in TestRail and tracked defects in Jira.",
+          "Tested REST APIs in Postman and debugged network and console errors in Chrome DevTools.",
+          "Automated UI smoke and regression checks with Selenium WebDriver and Playwright and ran them in CI.",
+          "Practised on commercial websites such as TakeCate: functional, UI and responsive layout testing."
+        ]
+      },
+      "uk": {
+        "title": "Manual QA Engineer і розробник застосунків",
+        "org": "Власні проєкти",
+        "period": "2022 – дотепер",
+        "points": [
+          "Створив і протестував 7 продуктів: Android- і Flutter-застосунки, вебсервіси та Telegram-боти; 2 опубліковані в Google Play.",
+          "Писав тест-плани, тест-кейси й чек-листи; вів тестові сценарії в TestRail і дефекти в Jira.",
+          "Тестував REST API в Postman, аналізував мережеві запити й помилки консолі в Chrome DevTools.",
+          "Автоматизував UI smoke- і регресійні перевірки на Selenium WebDriver і Playwright та запускав їх у CI.",
+          "Практикувався на комерційних сайтах, зокрема TakeCate: функціональне, UI та адаптивне тестування."
+        ]
+      }
+    },
+    {
+      "period": [
+        "2020-12",
+        "2022-01"
+      ],
+      "en": {
+        "title": "Procurement Manager",
+        "org": "Reseller, Ukraine",
+        "period": "Dec 2020 – Jan 2022",
+        "points": [
+          "Checked every delivery against technical specifications and acceptance criteria before sign-off.",
+          "Logged discrepancies and resolved them with suppliers: the same loop as defect reporting."
+        ]
+      },
+      "uk": {
+        "title": "Менеджер із закупівель",
+        "org": "Реселер, Україна",
+        "period": "Грудень 2020 – Січень 2022",
+        "points": [
+          "Перевіряв кожну поставку на відповідність технічним специфікаціям і критеріям приймання.",
+          "Фіксував розбіжності й закривав їх з постачальниками: той самий цикл, що й робота з дефектами."
+        ]
+      }
+    },
+    {
+      "period": [
+        "2014-12",
+        "2020-11"
+      ],
+      "en": {
+        "title": "Diagnostics Specialist",
+        "org": "IT Repair, Ukraine",
+        "period": "Dec 2014 – Nov 2020",
+        "points": [
+          "Six years of finding the root cause of hardware and software faults in computers and phones.",
+          "Reproduced intermittent issues, isolated the failing component and verified every fix."
+        ]
+      },
+      "uk": {
+        "title": "Спеціаліст з діагностики",
+        "org": "Ремонт техніки, Україна",
+        "period": "Грудень 2014 – Листопад 2020",
+        "points": [
+          "Шість років пошуку першопричин апаратних і програмних несправностей комп'ютерів і телефонів.",
+          "Відтворював нестабільні проблеми, ізолював несправний компонент і перевіряв кожен ремонт."
+        ]
+      }
+    }
+  ]
+}

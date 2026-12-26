@@ -38,7 +38,24 @@ class SiteRegression(unittest.TestCase):
                     link=a["href"]
                     if link.startswith("#"): self.assertIn(link[1:],ids)
                 for a in d.attrs("img"):
-                    self.assertTrue(a.get("alt")); self.assertTrue((ROOT/suffix/a["src"]).is_file())
+                    self.assertIn("alt", a)
+                    # The Offer export image has an equivalent adjacent figcaption.
+                    if not a["alt"]: self.assertTrue(a["src"].endswith("offer-export.webp"))
+                    self.assertTrue((ROOT/suffix/a["src"]).is_file())
+                clips = {a["id"]: a for a in d.attrs("video")}
+                self.assertEqual(set(clips), {"film", "mail-film", "nutri-film"})
+                for a in clips.values():
+                    self.assertIn("muted", a); self.assertIn("controls", a)
+                    self.assertNotIn("autoplay", a)
+                    self.assertTrue((ROOT/suffix/a["poster"]).is_file())
+                    if "src" in a: self.assertTrue((ROOT/suffix/a["src"]).is_file())
+                for a in d.attrs("source"):
+                    self.assertTrue((ROOT/suffix/a["src"]).is_file())
+                for a in d.attrs("a"):
+                    href = a["href"]
+                    if href.startswith(("./", "../")): self.assertTrue((ROOT/suffix/href).is_file())
+                for key in ("mail-film", "nutri-film"):
+                    self.assertIn("loop", clips[key]); self.assertIn("data-motion", clips[key])
                 self.assertTrue((ROOT/"cv"/CV_FILES[lang]).read_bytes().startswith(b"%PDF-"))
                 self.assertFalse(any(a.get("name")=="robots" and "noindex" in a.get("content","") for a in d.attrs("meta")))
 

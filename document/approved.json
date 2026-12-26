@@ -1,0 +1,106 @@
+{
+  "offer.0": {
+    "en": "Building Offer AI",
+    "uk": "Як я створив Offer AI"
+  },
+  "offer.1": {
+    "en": "I built the Android app and its FastAPI backend. People enter their work history, then use AI to draft a résumé or cover letter and translate it.",
+    "uk": "Я розробив Android-застосунок і його бекенд на FastAPI. Користувач описує свій досвід, а ШІ допомагає скласти й перекласти резюме або супровідний лист."
+  },
+  "offer.2": {
+    "en": "Offer AI on Google Play",
+    "uk": "Offer AI у Google Play"
+  },
+  "offer.3": {
+    "en": "Form fields",
+    "uk": "Поля форми"
+  },
+  "offer.4": {
+    "en": "I left required fields blank, tried Cyrillic and special characters, and tested entries right at the length limit.",
+    "uk": "Я залишав обов’язкові поля порожніми, вводив кирилицю й спецсимволи та перевіряв граничну довжину тексту."
+  },
+  "offer.5": {
+    "en": "Facts and translation",
+    "uk": "Факти й переклад"
+  },
+  "offer.6": {
+    "en": "I compared the draft and its translation with the original work history, looking for details the model had invented.",
+    "uk": "Я звіряв чернетку та переклад з описом досвіду, щоб помітити, де модель додала вигадані факти."
+  },
+  "offer.7": {
+    "en": "PDF and DOCX",
+    "uk": "PDF і DOCX"
+  },
+  "offer.8": {
+    "en": "I opened the exported files in English and Ukrainian to check the fonts, character encoding and layout.",
+    "uk": "Я відкривав готові файли українською й англійською та перевіряв шрифти, кодування символів і верстку."
+  },
+  "offer.9": {
+    "en": "API errors",
+    "uk": "Помилки API"
+  },
+  "offer.10": {
+    "en": "In Postman, I checked response codes, error messages and what happened when a request timed out.",
+    "uk": "У Postman перевіряв коди відповідей, повідомлення про помилки й поведінку запитів у разі тайм-ауту."
+  },
+  "offer.11": {
+    "en": "The finished résumé, ready to save or send as a PDF. From the Google Play listing.",
+    "uk": "Готове резюме можна зберегти або надіслати у форматі PDF. Екран із Google Play."
+  },
+  "intro.role": {
+    "en": "QA engineer & product developer",
+    "uk": "QA-інженер та розробник продуктів"
+  },
+  "intro.subject": {
+    "en": "Résumé builder for Android",
+    "uk": "Конструктор резюме для Android"
+  },
+  "intro.note": {
+    "en": "A name can look right in the preview. I open the PDF to check that every Cyrillic letter is still there.",
+    "uk": "У попередньому перегляді ім’я може виглядати правильно. Я відкриваю PDF і перевіряю, чи всі літери кирилиці на місці."
+  },
+  "intro.sr": {
+    "en": "In Offer AI, the Professional template is selected. The preview shows Emily Carter’s English résumé. The export screen offers to save or send the PDF. The film closes on the name, summary and skills. These are the app’s example screens from Google Play.",
+    "uk": "У застосунку Offer AI вибрано шаблон Professional. На екрані попереднього перегляду видно англомовне резюме Емілі Картер. Далі можна зберегти або надіслати PDF. У кінці крупним планом показано ім’я, опис досвіду та навички. Це зразок з екранів застосунку в Google Play."
+  },
+  "rushvpn.environment": {
+    "en": "Environment",
+    "uk": "Умови"
+  },
+  "rushvpn.android-14-pixel-7-rushvpn-1-3": {
+    "en": "Android 14 · Pixel 7 · RushVPN 1.3",
+    "uk": "Android 14 · Pixel 7 · RushVPN 1.3"
+  },
+  "rushvpn.reproduce": {
+    "en": "Reproduce",
+    "uk": "Кроки"
+  },
+  "rushvpn.connect-on-wi-fi-load-a-page": {
+    "en": "Connect on Wi-Fi, load a page, disable Wi-Fi with mobile data enabled and reload.",
+    "uk": "Підключитися через Wi-Fi, відкрити сторінку, вимкнути Wi-Fi з активними мобільними даними та оновити сторінку."
+  },
+  "rushvpn.expected": {
+    "en": "Expected",
+    "uk": "Очікування"
+  },
+  "rushvpn.traffic-resumes-through-the-tunnel-within-five": {
+    "en": "Traffic resumes through the tunnel within five seconds.",
+    "uk": "Трафік через тунель відновлюється протягом п’яти секунд."
+  },
+  "rushvpn.observed": {
+    "en": "Observed",
+    "uk": "Фактично"
+  },
+  "rushvpn.example-report-based-on-project-testing": {
+    "en": "Example report · based on project testing",
+    "uk": "Приклад звіту · за матеріалами тестування"
+  },
+  "experience.designed-and-tested-products-end-to-end": {
+    "en": "Designed and tested products end to end, wrote test plans and bug reports, exercised REST APIs and automated stable UI checks with Playwright or Selenium in CI.",
+    "uk": "Проєктував і тестував власні продукти, створював тест-плани й баг-репорти, перевіряв REST API та автоматизував стабільні UI-сценарії за допомогою Playwright або Selenium у CI."
+  },
+  "contact.zhytomyr-ukraine-remote-hybrid-or-on-site": {
+    "en": "Zhytomyr, Ukraine · Remote, hybrid or on-site",
+    "uk": "Житомир, Україна · Віддалено, гібрид або офіс"
+  }
+}

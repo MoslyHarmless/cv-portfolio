@@ -1,0 +1,61 @@
+/* Product evidence, not promotional art. Player layout follows the original aspect ratio. */
+.motion-case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,min(43%,32rem));grid-template-rows:auto 1fr;column-gap:clamp(2.5rem,7vw,8.5rem);align-items:start}
+.motion-intro{grid-column:1;grid-row:1}
+.motion-intro>p{max-width:44ch;margin-top:1.3rem}
+.motion-proof{grid-column:1;grid-row:2;padding-top:clamp(1.8rem,3.4vw,3.8rem);max-width:60ch}
+.motion-proof h3,.short-title{font-size:clamp(1.3rem,1.7vw,1.95rem);letter-spacing:-.038em;line-height:1.22}
+.motion-proof h3+p,.short-title+p{margin-top:.86rem}
+.motion-proof p+p{margin-top:.76rem}
+.motion-proof .stack{margin-top:1.15rem}
+.motion-proof details,.source-stills figcaption{margin-top:.45rem}
+.motion-view{width:100%;min-width:0;grid-column:2;grid-row:1/3}
+.motion-meta,.motion-view>figcaption{display:flex;align-items:center;justify-content:space-between;gap:.75rem;line-height:1.35;font-size:.94rem;letter-spacing:-.015em}
+.motion-meta{min-height:2.8rem;align-items:center;border-top:1px solid var(--rule);color:var(--ink)}
+.motion-meta>span{font-weight:700}
+.motion-toggle{padding:.4rem .25rem .4rem .65rem;min-height:2.75rem;display:inline-flex;justify-content:flex-end;align-items:center;gap:.45rem;font:inherit;background:transparent;color:var(--ink);border:0;text-decoration:underline;text-underline-offset:.23em;text-decoration-color:var(--rule);cursor:pointer}
+.motion-toggle:hover{color:var(--accent);text-decoration-color:currentColor}
+.motion-toggle[hidden],.motion-toggle [hidden]{display:none!important}
+.motion-icon{display:block;width:.8rem;height:.8rem;fill:currentColor;flex:none}
+.motion-screen{overflow:hidden;background:#dfe6e1}
+.motion-screen video{display:block;object-fit:contain;height:auto;width:100%;border:0;background:#dfe6e1}
+.mail-view video{aspect-ratio:760/1000}
+.motion-view>figcaption{flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:.8rem;row-gap:.2rem;color:var(--secondary);margin-top:.62rem}
+.motion-view>figcaption strong{font-weight:400;color:var(--ink)}
+.motion-view figcaption span:not(.en):not(.uk){font-size:.85rem}
+.nutri-case{grid-template-columns:minmax(17rem,var(--seam)) minmax(0,1fr);column-gap:clamp(1.6rem,4.8vw,5.8rem)}
+.nutri-case .motion-intro,.nutri-case .motion-proof{grid-column:2}
+.nutri-case .motion-proof{max-width:54ch}
+.nutri-case .motion-intro>p{color:var(--secondary);margin-top:.55rem}
+.nutri-view{grid-column:1;max-width:20.5rem;justify-self:start;width:clamp(16rem,21vw,20.5rem)}
+.nutri-view .motion-screen,.nutri-view video{background:#132019}
+.nutri-view video{aspect-ratio:720/1600}
+.nutri-view>figcaption{display:block}
+.nutri-view>figcaption>span{display:block;margin-top:.24rem}
+.source-stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;max-width:30rem;padding:.35rem 0 .8rem}
+.source-stills img{width:100%;height:auto;display:block}
+.source-stills figcaption{font-size:.91rem;color:var(--ink)}
+.still-download{display:inline-flex;align-items:center;min-height:2.75rem;font-size:.85rem;color:var(--accent)}
+@media(max-width:64rem) and (min-width:46.01rem){
+ .motion-case{column-gap:2.3rem;grid-template-columns:minmax(0,1fr) minmax(0,42%)}
+ .nutri-case{grid-template-columns:minmax(13.8rem,30%) minmax(0,1fr)}
+ .nutri-view{width:min(100%,18rem)}
+ .motion-meta,.motion-view>figcaption{font-size:.9rem}
+}
+@media(max-width:46rem){
+ .motion-case{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .motion-intro>p{margin-top:.9rem}
+ .motion-proof{padding:0;margin-top:1.65rem;max-width:none}
+ .motion-view{margin-top:1.25rem}
+ .motion-meta,.motion-view>figcaption{font-size:.9rem}
+ .nutri-view{width:min(100%,19.2rem);max-width:none}
+ .nutri-case .motion-intro>p{margin-top:.4rem}
+ .source-stills{gap:.43rem}
+}
+@media print{.motion-toggle,.still-download{display:none!important}.motion-case{break-inside:avoid}.motion-view{max-width:14rem}}
+
+@media(max-width:46rem){
+ .nutri-view{width:100%;max-width:none}
+ .nutri-view .motion-screen{width:clamp(14rem,calc(45svh - 7.5rem),18rem);max-width:100%;margin-inline:auto}
+ .nutri-view>figcaption{display:flex}
+ .nutri-view>figcaption>span{margin-top:0}
+}
