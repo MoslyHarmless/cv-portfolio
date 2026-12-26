@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offer AI Case Study: Android Résumé PDF &amp; API Testing | Maksym Kasianov</title>
+<meta name="description" content="A QA and development case study of Offer AI, an Android résumé builder: input validation, AI output, English and Ukrainian PDF/DOCX export, and FastAPI errors.">
+<meta name="author" content="Maksym Kasianov">
+<link rel="canonical" href="https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/">
+<link rel="alternate" hreflang="en" href="https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/">
+<link rel="alternate" hreflang="uk" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/">
+<link rel="alternate" hreflang="x-default" href="https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maksym Kasianov">
+<meta property="og:title" content="Offer AI Case Study: Android Résumé PDF &amp; API Testing | Maksym Kasianov">
+<meta property="og:description" content="A QA and development case study of Offer AI, an Android résumé builder: input validation, AI output, English and Ukrainian PDF/DOCX export, and FastAPI errors.">
+<meta property="og:url" content="https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/">
+<meta property="og:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maksym Kasianov — QA engineer &amp; product developer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Offer AI Case Study: Android Résumé PDF &amp; API Testing | Maksym Kasianov">
+<meta name="twitter:description" content="A QA and development case study of Offer AI, an Android résumé builder: input validation, AI output, English and Ukrainian PDF/DOCX export, and FastAPI errors.">
+<meta name="twitter:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta name="theme-color" content="#faf9f5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/#page","url":"https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/","name":"Offer AI Case Study: Android Résumé PDF & API Testing | Maksym Kasianov","description":"A QA and development case study of Offer AI, an Android résumé builder: input validation, AI output, English and Ukrainian PDF/DOCX export, and FastAPI errors.","inLanguage":"en","author":{"@type":"Person","@id":"https://moslyharmless.github.io/cv-portfolio/#person","name":"Maksym Kasianov","url":"https://moslyharmless.github.io/cv-portfolio/"},"breadcrumb":{"@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Portfolio","item":"https://moslyharmless.github.io/cv-portfolio/"},{"@type":"ListItem","position":2,"name":"Offer AI: testing a résumé from form to PDF","item":"https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/"}]}]}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=cc859d3e99d5">
+<link rel="stylesheet" href="../../assets/details.css?v=fbadd5aa8c91">
+</head><body id="top" class="detail-page">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="identity"><a class="brand" href="../../"><span aria-hidden="true">MK</span><span class="sr">Maksym Kasianov</span></a></div>
+  <div class="tools">
+    <nav id="nav" aria-label="Main navigation"><a href="../../">Portfolio</a><a href="../../#work">Projects</a><a href="../../#contact">Contact</a></nav>
+    <nav class="languages choices" aria-label="Language"><a href="../../case-studies/offer-ai/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a href="../../uk/case-studies/offer-ai/" hreflang="uk" lang="uk" aria-label="Українська">Українська</a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article class="detail-article" aria-labelledby="detail-title">
+    <header class="detail-heading">
+      <nav class="crumbs" aria-label="Portfolio"><a href="../../">Portfolio</a><span aria-hidden="true">/</span><span>Case study</span></nav>
+      <h1 id="detail-title">Offer AI: testing a résumé from form to PDF</h1>
+      <p class="detail-intro">I built Offer AI, an Android résumé builder with a FastAPI backend. Users enter their work history, generate or translate a résumé with AI, choose a template and export a document. A successful preview is not enough: the downloaded file also has to preserve the user&#x27;s information and remain readable.</p>
+      <p class="detail-author">By <a href="../../#about">Maksym Kasianov</a></p>
+      <p class="detail-stack">Android · FastAPI · OpenAI API · PostgreSQL</p>
+    </header>
+    <div class="detail-body">
+      <div class="detail-story">
+        
+        <section class="detail-section" aria-labelledby="section-1"><h2 id="section-1">Why the export flow matters</h2><p>The interface and exported document cross several boundaries: input, a generated response, template layout and the final file. Cyrillic can render correctly in a preview while a PDF font still fails, or a long entry can make a layout difficult to read. I checked the final PDF and DOCX directly rather than interpreting the preview as proof.</p></section>
+<section class="detail-section" aria-labelledby="section-2"><h2 id="section-2">What I tested</h2><ul><li>Form validation: required fields, length limits, Cyrillic and special characters.</li><li>AI output: comparing generated or translated text against the supplied work history to catch invented facts and broken formatting.</li><li>Export: checking the fonts, encoding and layout of English and Ukrainian PDF and DOCX files.</li><li>Backend errors: inspecting status codes, error responses and timeouts in Postman.</li></ul></section>
+<section class="detail-section" aria-labelledby="section-3"><h2 id="section-3">A repeatable test approach</h2><p>For a résumé export, start with a short valid example, then vary one input at a time: remove a required value, enter the allowed maximum length or use Ukrainian and English text with punctuation. Open the exported file separately and compare it with the preview and the original input.</p><p>The purpose is to detect data loss, text that no longer matches the source, or layout problems users only notice after sharing the document. For API failures, inspect whether the front end distinguishes a timeout or validation error from a completed generation.</p></section>
+<section class="detail-section" aria-labelledby="section-4"><h2 id="section-4">What this case demonstrates</h2><p>Offer AI combines product development and quality checks across a mobile form, backend, AI response and document export. The public store screen uses an example résumé; the verification described here focuses on whether the content survives each step of the workflow.</p></section>
+
+        <div class="proof detail-external" aria-label="Project links"><a href="https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai">Offer AI on Google Play</a></div><p class="detail-return"><a href="../../#offer-ai">Back to portfolio</a></p>
+      </div>
+      <figure class="detail-evidence" aria-label="Project evidence"><img src="../../assets/media/offer-export.webp" width="584" height="906" loading="lazy" decoding="async" alt="Offer AI export screen with an example résumé and a Save or send PDF action"><figcaption>Real example screen from the app’s Google Play listing. This is sample data, not a client’s résumé.</figcaption></figure>
+    </div>
+  </article>
+  <section class="detail-reach" aria-labelledby="detail-contact"><h2 id="detail-contact">Let’s talk about your project</h2><p>Need a mobile application built or an export workflow checked? I can help define the test scope, examine the actual output and document reproducible issues.</p><div class="intro-actions"><a href="../../#contact" class="detail-contact-button">Contact</a><a href="../../cv/CV_Maksym_Kasianov_QA_EN.pdf" download="CV_Maksym_Kasianov_QA_EN.pdf">Download CV (PDF)</a></div></section>
+  <section class="detail-related" aria-labelledby="detail-related"><h2 id="detail-related">Explore related work</h2><ul><li><a href="../../services/qa-testing/">QA testing for web, mobile apps and APIs <span aria-hidden="true">↗</span></a><p>Manual QA, regression testing, reproducible bug reports and targeted automation for web services, Android and iOS apps, and REST APIs. View Maksym Kasianov’s project evidence.</p></li><li><a href="../../services/app-development/">Android apps, Telegram bots and AI integrations <span aria-hidden="true">↗</span></a><p>Development of Android and Flutter applications, web services, Telegram bots and AI integrations with API and database backends. See working product examples by Maksym Kasianov.</p></li><li><a href="../../case-studies/rushvpn/">RushVPN: testing network handover on Android <span aria-hidden="true">↗</span></a><p>RushVPN Android QA case study: a WireGuard tunnel stays marked Connected after switching Wi-Fi to mobile data. Read the concrete environment, steps, expected and observed behaviour.</p></li></ul></section>
+</main>
+<footer><span>© 2026 Maksym Kasianov</span><a href="../../">Back to portfolio</a></footer>
+</body></html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кейс VoxFlow Temp Mail: Telegram-бот і тестування доставки пошти | Максим Касьянов</title>
+<meta name="description" content="Кейс розробки й QA VoxFlow Temp Mail: тимчасова вебскринька, команди Telegram-бота, затримки IMAP/SMTP, вкладення та перевірка кодів підтвердження.">
+<meta name="author" content="Максим Касьянов">
+<link rel="canonical" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/">
+<link rel="alternate" hreflang="en" href="https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/">
+<link rel="alternate" hreflang="uk" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/">
+<link rel="alternate" hreflang="x-default" href="https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Максим Касьянов">
+<meta property="og:title" content="Кейс VoxFlow Temp Mail: Telegram-бот і тестування доставки пошти | Максим Касьянов">
+<meta property="og:description" content="Кейс розробки й QA VoxFlow Temp Mail: тимчасова вебскринька, команди Telegram-бота, затримки IMAP/SMTP, вкладення та перевірка кодів підтвердження.">
+<meta property="og:url" content="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/">
+<meta property="og:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Максим Касьянов — QA-інженер та розробник продуктів">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Кейс VoxFlow Temp Mail: Telegram-бот і тестування доставки пошти | Максим Касьянов">
+<meta name="twitter:description" content="Кейс розробки й QA VoxFlow Temp Mail: тимчасова вебскринька, команди Telegram-бота, затримки IMAP/SMTP, вкладення та перевірка кодів підтвердження.">
+<meta name="twitter:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta name="theme-color" content="#faf9f5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/#page","url":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/","name":"Кейс VoxFlow Temp Mail: Telegram-бот і тестування доставки пошти | Максим Касьянов","description":"Кейс розробки й QA VoxFlow Temp Mail: тимчасова вебскринька, команди Telegram-бота, затримки IMAP/SMTP, вкладення та перевірка кодів підтвердження.","inLanguage":"uk","author":{"@type":"Person","@id":"https://moslyharmless.github.io/cv-portfolio/#person","name":"Максим Касьянов","url":"https://moslyharmless.github.io/cv-portfolio/uk/"},"breadcrumb":{"@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Портфоліо","item":"https://moslyharmless.github.io/cv-portfolio/uk/"},{"@type":"ListItem","position":2,"name":"VoxFlow Temp Mail: доставка пошти й тестування Telegram-бота","item":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/"}]}]}</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../../assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=cc859d3e99d5">
+<link rel="stylesheet" href="../../../assets/details.css?v=fbadd5aa8c91">
+</head><body id="top" class="detail-page">
+<a href="#main" class="skip">До змісту</a>
+<header class="mast">
+  <div class="identity"><a class="brand" href="../../../uk/"><span aria-hidden="true">MK</span><span class="sr">Максим Касьянов</span></a></div>
+  <div class="tools">
+    <nav id="nav" aria-label="Основна навігація"><a href="../../../uk/">Портфоліо</a><a href="../../../uk/#work">Проєкти</a><a href="../../../uk/#contact">Контакти</a></nav>
+    <nav class="languages choices" aria-label="Мова"><a href="../../../case-studies/voxflow-temp-mail/" hreflang="en" lang="en" aria-label="English">EN</a><a href="../../../uk/case-studies/voxflow-temp-mail/" hreflang="uk" lang="uk" aria-label="Українська" aria-current="page">Українська</a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article class="detail-article" aria-labelledby="detail-title">
+    <header class="detail-heading">
+      <nav class="crumbs" aria-label="Портфоліо"><a href="../../../uk/">Портфоліо</a><span aria-hidden="true">/</span><span>Кейс</span></nav>
+      <h1 id="detail-title">VoxFlow Temp Mail: доставка пошти й тестування Telegram-бота</h1>
+      <p class="detail-intro">Я розробив і протестував Telegram-бота для VoxFlow Temp Mail. Сервіс створює тимчасову адресу на 20 хвилин, а вебскринька й розширення Firefox є додатковими способами доступу. Важливо не лише створити адресу: очікуваний лист і код мають надійти та залишатися впізнаваними в різних інтерфейсах.</p>
+      <p class="detail-author">Автор <a href="../../../uk/#about">Максим Касьянов</a></p>
+      <p class="detail-stack">Python · aiogram 3 · PostgreSQL · IMAP/SMTP</p>
+    </header>
+    <div class="detail-body">
+      <div class="detail-story">
+        
+        <section class="detail-section" aria-labelledby="section-1"><h2 id="section-1">Що може піти не так</h2><p>Видима скринька — останній етап ланцюга доставки листа. Повідомлення вже може бути на сервері, а користувач Telegram ще чекає. Код із листа також може відображатися некоректно, якщо його витягнуто чи скопійовано не з того фрагмента.</p><p>Я перевіряв зв’язок між доставкою на сервер та станом, який бачить користувач бота, а не робив висновок про роботу сервісу лише за активною адресою.</p></section>
+<section class="detail-section" aria-labelledby="section-2"><h2 id="section-2">Що я перевіряв</h2><ul><li>Команди бота й інлайн-клавіатури, зокрема некоректне введення та повторні дії.</li><li>Доставка IMAP/SMTP, затримки та вкладення; зіставлення коду в листі з кодом, який показує бот.</li><li>Сценарій оплати Telegram Stars і відповідні преміум-ліміти.</li><li>Приклад вебскриньки показує створення й копіювання тимчасової адреси; розширення Firefox сповіщає про лист і дозволяє копіювати код одним натисканням.</li></ul></section>
+<section class="detail-section" aria-labelledby="section-3"><h2 id="section-3">Чек-лист для повторення</h2><p>Для перевірки тимчасової адреси створіть її, звірте час дії, надішліть тестовий лист і порівняйте вміст у потрібних інтерфейсах. Час надсилання та надходження слід зафіксувати окремо, перш ніж визначати компонент, де виникла затримка.</p><p>Для сценаріїв вкладень та витягування коду використовуйте контрольовані повідомлення. Далі перевірте некоректне введення й момент закінчення дії адреси. Це практичний чек-лист інтеграції; демонстраційний запис на сторінці показує лише створення й копіювання, а не виміряну доставку.</p></section>
+<section class="detail-section" aria-labelledby="section-4"><h2 id="section-4">Що показує цей кейс</h2><p>Проєкт поєднує Telegram-сценарій, асинхронну доставку електронної пошти та збереження стану. Це приклад QA бекенду й сценарію в кількох інтерфейсах. Запис демонструє створення адреси; доставка й перевірка кодів є окремими сценаріями.</p></section>
+
+        <div class="proof detail-external" aria-label="Посилання на проєкт"><a href="https://temp-mail.voxflow.uk/">Вебскринька VoxFlow</a><a href="https://t.me/tempmailtime_bot">Telegram-бот</a><a href="https://addons.mozilla.org/en-US/firefox/addon/voxflow-temp-mail/">Розширення Firefox</a></div><p class="detail-return"><a href="../../../uk/#bots">До портфоліо</a></p>
+      </div>
+      <figure class="detail-evidence" aria-label="Матеріали проєкту"><video src="../../../assets/media/voxflow-inbox-loop.mp4" poster="../../../assets/media/voxflow-inbox-poster.webp" width="760" height="1000" muted playsinline controls preload="none" aria-label="Запис вебскриньки VoxFlow Temp Mail: створення тимчасової адреси та її копіювання">Для відтворення використовуйте кнопки відеоплеєра.</video><figcaption>Справжній 5-секундний запис вебінтерфейсу з демонстраційною адресою. Приватну скриньку й особисті листи не показано.</figcaption></figure>
+    </div>
+  </article>
+  <section class="detail-reach" aria-labelledby="detail-contact"><h2 id="detail-contact">Обговорімо ваш проєкт</h2><p>Потрібен Telegram-бот, вебсервіс або перевірка асинхронних сповіщень? Можу допомогти визначити очікувану поведінку, проаналізувати інтерфейси та відтворити збої.</p><div class="intro-actions"><a href="../../../uk/#contact" class="detail-contact-button">Контакти</a><a href="../../../cv/CV_Maksym_Kasianov_QA_UA.pdf" download="CV_Maksym_Kasianov_QA_UA.pdf">Завантажити резюме (PDF)</a></div></section>
+  <section class="detail-related" aria-labelledby="detail-related"><h2 id="detail-related">Детальніше про інші роботи</h2><ul><li><a href="../../../uk/services/qa-testing/">QA-тестування вебсайтів, мобільних застосунків та API <span aria-hidden="true">↗</span></a><p>Ручне й регресійне тестування, відтворювані баг-репорти та автоматизація перевірок для вебсервісів, Android, iOS і REST API. Приклади робіт Максима Касьянова.</p></li><li><a href="../../../uk/services/app-development/">Розробка Android-застосунків, Telegram-ботів та інтеграцій ШІ <span aria-hidden="true">↗</span></a><p>Розробка Android і Flutter, вебсервісів, Telegram-ботів та інтеграцій ШІ з API й базами даних. Приклади робочих продуктів Максима Касьянова.</p></li><li><a href="../../../uk/case-studies/offer-ai/">Offer AI: тестування резюме від форми до PDF <span aria-hidden="true">↗</span></a><p>Кейс розробки й QA застосунку Offer AI для Android: валідація полів, відповіді ШІ, експорт PDF/DOCX українською та англійською, помилки FastAPI.</p></li></ul></section>
+</main>
+<footer><span>© 2026 Максим Касьянов</span><a href="../../../uk/">До портфоліо</a></footer>
+</body></html>

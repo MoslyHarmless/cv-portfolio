@@ -9,4 +9,7 @@ Run **python build.py** to regenerate both pages, their CSS and JavaScript, prin
 - assets/fonts: Inter WOFF and its SIL OFL license. Older image and font assets remain available for backwards compatibility.
 - cv/: both current downloadable PDF files and print HTML. The approved release preserves the PDFs byte for byte.
 
+- document/seo_pages.json, details.py and details.css: five bilingual, content-led service/case pages; sitemap entries and reciprocal hreflang are generated from the route records. Case claims refer to the existing project evidence.
+- googledb36915a2a38ae25.html and the verification meta tag in document/head-en.html are Google Search Console ownership proofs; keep them intact.
+
 The public site is hosted on GitHub Pages. Preserve canonical / and /uk/ routes, historical section/project fragment IDs, all public links and both PDF filenames when editing.

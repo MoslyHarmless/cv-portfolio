@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RushVPN Case Study: Android VPN Network Handover Testing | Maksym Kasianov</title>
+<meta name="description" content="RushVPN Android QA case study: a WireGuard tunnel stays marked Connected after switching Wi-Fi to mobile data. Read the concrete environment, steps, expected and observed behaviour.">
+<meta name="author" content="Maksym Kasianov">
+<link rel="canonical" href="https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/">
+<link rel="alternate" hreflang="en" href="https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/">
+<link rel="alternate" hreflang="uk" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/">
+<link rel="alternate" hreflang="x-default" href="https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maksym Kasianov">
+<meta property="og:title" content="RushVPN Case Study: Android VPN Network Handover Testing | Maksym Kasianov">
+<meta property="og:description" content="RushVPN Android QA case study: a WireGuard tunnel stays marked Connected after switching Wi-Fi to mobile data. Read the concrete environment, steps, expected and observed behaviour.">
+<meta property="og:url" content="https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/">
+<meta property="og:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maksym Kasianov — QA engineer &amp; product developer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RushVPN Case Study: Android VPN Network Handover Testing | Maksym Kasianov">
+<meta name="twitter:description" content="RushVPN Android QA case study: a WireGuard tunnel stays marked Connected after switching Wi-Fi to mobile data. Read the concrete environment, steps, expected and observed behaviour.">
+<meta name="twitter:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta name="theme-color" content="#faf9f5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/#page","url":"https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/","name":"RushVPN Case Study: Android VPN Network Handover Testing | Maksym Kasianov","description":"RushVPN Android QA case study: a WireGuard tunnel stays marked Connected after switching Wi-Fi to mobile data. Read the concrete environment, steps, expected and observed behaviour.","inLanguage":"en","author":{"@type":"Person","@id":"https://moslyharmless.github.io/cv-portfolio/#person","name":"Maksym Kasianov","url":"https://moslyharmless.github.io/cv-portfolio/"},"breadcrumb":{"@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Portfolio","item":"https://moslyharmless.github.io/cv-portfolio/"},{"@type":"ListItem","position":2,"name":"RushVPN: testing network handover on Android","item":"https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/"}]}]}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=cc859d3e99d5">
+<link rel="stylesheet" href="../../assets/details.css?v=fbadd5aa8c91">
+</head><body id="top" class="detail-page">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="identity"><a class="brand" href="../../"><span aria-hidden="true">MK</span><span class="sr">Maksym Kasianov</span></a></div>
+  <div class="tools">
+    <nav id="nav" aria-label="Main navigation"><a href="../../">Portfolio</a><a href="../../#work">Projects</a><a href="../../#contact">Contact</a></nav>
+    <nav class="languages choices" aria-label="Language"><a href="../../case-studies/rushvpn/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a href="../../uk/case-studies/rushvpn/" hreflang="uk" lang="uk" aria-label="Українська">Українська</a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article class="detail-article" aria-labelledby="detail-title">
+    <header class="detail-heading">
+      <nav class="crumbs" aria-label="Portfolio"><a href="../../">Portfolio</a><span aria-hidden="true">/</span><span>Case study</span></nav>
+      <h1 id="detail-title">RushVPN: testing network handover on Android</h1>
+      <p class="detail-intro">I built and tested RushVPN, an Android WireGuard client with paid subscriptions. One important mobile scenario is switching from Wi-Fi to mobile data. A Connected label does not prove that traffic can actually reach a page, so I checked both the connection state and the user-visible result.</p>
+      <p class="detail-author">By <a href="../../#about">Maksym Kasianov</a></p>
+      <p class="detail-stack">Android · WireGuard · RevenueCat · AdMob</p>
+    </header>
+    <div class="detail-body">
+      <div class="detail-story">
+        <section class="detail-report" aria-labelledby="example-report"><h2 id="example-report">Example bug report from project testing</h2><dl class="ledger"><div><dt>Environment</dt><dd>Android 14 · Pixel 7 · RushVPN 1.3</dd></div><div><dt>Steps</dt><dd>Connect on Wi-Fi, load a page, disable Wi-Fi with mobile data enabled and reload.</dd></div><div><dt>Expected</dt><dd>Traffic resumes through the tunnel within five seconds.</dd></div><div><dt>Observed</dt><dd>The status still reads Connected. Traffic returns only after a manual reconnect.</dd></div></dl></section>
+        <section class="detail-section" aria-labelledby="section-1"><h2 id="section-1">The user impact</h2><p>After a network change, the phone may show a connection as active while the application fails to deliver usable traffic. The case illustrates an inconsistent state: the indicator and the user&#x27;s actual experience don&#x27;t match. The expected time in the test is a scenario acceptance criterion, not a measured reliability claim.</p></section>
+<section class="detail-section" aria-labelledby="section-2"><h2 id="section-2">Other checks in the project</h2><ul><li>Handover between Wi-Fi and mobile data: reconnect behaviour and tunnel states.</li><li>Onboarding and the Android system VPN permission, including permission denial.</li><li>Purchase, restore and expiry of subscriptions in the RevenueCat sandbox.</li><li>End-to-end UI/UX checks, including that ads do not obstruct core actions.</li></ul></section>
+<section class="detail-section" aria-labelledby="section-3"><h2 id="section-3">How I isolate this class of issue</h2><p>A reproduction report should make the starting network and destination network clear. Observe the on-screen state and try the same action used before the network transition, such as reloading the page. Record the expected behaviour separately from what happened so a developer has a concrete scenario to investigate.</p><p>A useful retest would repeat the Wi-Fi-to-mobile transition after a change, and also exercise the reverse transition. If it is in scope, include temporary network loss and permission-denied states. These are suggested follow-up checks, not a claim that the illustrated defect has already been fixed.</p></section>
+<section class="detail-section" aria-labelledby="section-4"><h2 id="section-4">What this case demonstrates</h2><p>The example shows why an end-to-end verification matters for VPN or network-dependent mobile applications. A state label alone is insufficient. By documenting environment, steps and observed behaviour, I give a developer a reproducible scenario rather than a vague report that the network stops working.</p></section>
+
+        <div class="proof detail-external" aria-label="Project links"><a href="https://moslyharmless.github.io/rush-vpn-website/">RushVPN website</a></div><p class="detail-return"><a href="../../#rushvpn">Back to portfolio</a></p>
+      </div>
+      
+    </div>
+  </article>
+  <section class="detail-reach" aria-labelledby="detail-contact"><h2 id="detail-contact">Let’s talk about your project</h2><p>Working on an Android application with network changes, subscriptions or permissions? I can help define and reproduce these user flows, then report the conditions under which they fail.</p><div class="intro-actions"><a href="../../#contact" class="detail-contact-button">Contact</a><a href="../../cv/CV_Maksym_Kasianov_QA_EN.pdf" download="CV_Maksym_Kasianov_QA_EN.pdf">Download CV (PDF)</a></div></section>
+  <section class="detail-related" aria-labelledby="detail-related"><h2 id="detail-related">Explore related work</h2><ul><li><a href="../../services/qa-testing/">QA testing for web, mobile apps and APIs <span aria-hidden="true">↗</span></a><p>Manual QA, regression testing, reproducible bug reports and targeted automation for web services, Android and iOS apps, and REST APIs. View Maksym Kasianov’s project evidence.</p></li><li><a href="../../services/app-development/">Android apps, Telegram bots and AI integrations <span aria-hidden="true">↗</span></a><p>Development of Android and Flutter applications, web services, Telegram bots and AI integrations with API and database backends. See working product examples by Maksym Kasianov.</p></li><li><a href="../../case-studies/offer-ai/">Offer AI: testing a résumé from form to PDF <span aria-hidden="true">↗</span></a><p>A QA and development case study of Offer AI, an Android résumé builder: input validation, AI output, English and Ukrainian PDF/DOCX export, and FastAPI errors.</p></li></ul></section>
+</main>
+<footer><span>© 2026 Maksym Kasianov</span><a href="../../">Back to portfolio</a></footer>
+</body></html>

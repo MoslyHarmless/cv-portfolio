@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoxFlow Temp Mail Case Study: Telegram Bot &amp; Email Delivery | Maksym Kasianov</title>
+<meta name="description" content="Development and QA case study of VoxFlow Temp Mail: temporary inbox web flow, Telegram bot commands, IMAP/SMTP latency, attachment and verification-code checks.">
+<meta name="author" content="Maksym Kasianov">
+<link rel="canonical" href="https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/">
+<link rel="alternate" hreflang="en" href="https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/">
+<link rel="alternate" hreflang="uk" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/voxflow-temp-mail/">
+<link rel="alternate" hreflang="x-default" href="https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Maksym Kasianov">
+<meta property="og:title" content="VoxFlow Temp Mail Case Study: Telegram Bot &amp; Email Delivery | Maksym Kasianov">
+<meta property="og:description" content="Development and QA case study of VoxFlow Temp Mail: temporary inbox web flow, Telegram bot commands, IMAP/SMTP latency, attachment and verification-code checks.">
+<meta property="og:url" content="https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/">
+<meta property="og:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maksym Kasianov — QA engineer &amp; product developer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VoxFlow Temp Mail Case Study: Telegram Bot &amp; Email Delivery | Maksym Kasianov">
+<meta name="twitter:description" content="Development and QA case study of VoxFlow Temp Mail: temporary inbox web flow, Telegram bot commands, IMAP/SMTP latency, attachment and verification-code checks.">
+<meta name="twitter:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta name="theme-color" content="#faf9f5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/#page","url":"https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/","name":"VoxFlow Temp Mail Case Study: Telegram Bot & Email Delivery | Maksym Kasianov","description":"Development and QA case study of VoxFlow Temp Mail: temporary inbox web flow, Telegram bot commands, IMAP/SMTP latency, attachment and verification-code checks.","inLanguage":"en","author":{"@type":"Person","@id":"https://moslyharmless.github.io/cv-portfolio/#person","name":"Maksym Kasianov","url":"https://moslyharmless.github.io/cv-portfolio/"},"breadcrumb":{"@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Portfolio","item":"https://moslyharmless.github.io/cv-portfolio/"},{"@type":"ListItem","position":2,"name":"VoxFlow Temp Mail: email delivery and Telegram bot testing","item":"https://moslyharmless.github.io/cv-portfolio/case-studies/voxflow-temp-mail/"}]}]}</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=cc859d3e99d5">
+<link rel="stylesheet" href="../../assets/details.css?v=fbadd5aa8c91">
+</head><body id="top" class="detail-page">
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="identity"><a class="brand" href="../../"><span aria-hidden="true">MK</span><span class="sr">Maksym Kasianov</span></a></div>
+  <div class="tools">
+    <nav id="nav" aria-label="Main navigation"><a href="../../">Portfolio</a><a href="../../#work">Projects</a><a href="../../#contact">Contact</a></nav>
+    <nav class="languages choices" aria-label="Language"><a href="../../case-studies/voxflow-temp-mail/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a href="../../uk/case-studies/voxflow-temp-mail/" hreflang="uk" lang="uk" aria-label="Українська">Українська</a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article class="detail-article" aria-labelledby="detail-title">
+    <header class="detail-heading">
+      <nav class="crumbs" aria-label="Portfolio"><a href="../../">Portfolio</a><span aria-hidden="true">/</span><span>Case study</span></nav>
+      <h1 id="detail-title">VoxFlow Temp Mail: email delivery and Telegram bot testing</h1>
+      <p class="detail-intro">I built and tested the Telegram bot for VoxFlow Temp Mail. The service provides a temporary email address for 20 minutes, with a web inbox and a Firefox extension as additional access points. The challenge is not only generating an address: an awaited message and its code must arrive and remain identifiable across the interfaces.</p>
+      <p class="detail-author">By <a href="../../#about">Maksym Kasianov</a></p>
+      <p class="detail-stack">Python · aiogram 3 · PostgreSQL · IMAP/SMTP</p>
+    </header>
+    <div class="detail-body">
+      <div class="detail-story">
+        
+        <section class="detail-section" aria-labelledby="section-1"><h2 id="section-1">What can go wrong</h2><p>The visible inbox is only the end of a mail-delivery chain. A message can already be on the server while the Telegram user still waits for it. A code in a message may also be displayed incorrectly if it is extracted or copied from the wrong content.</p><p>I checked the connection between server delivery and the bot’s user-facing state, rather than assuming the bot was correct because it showed an active address.</p></section>
+<section class="detail-section" aria-labelledby="section-2"><h2 id="section-2">What I tested</h2><ul><li>Bot commands and inline keyboards, including invalid input and repeated actions.</li><li>IMAP/SMTP delivery, latency and attachments; comparing the verification code in the email with the code shown by the bot.</li><li>Telegram Stars payment flow and the associated premium limits.</li><li>The web inbox example shows creation and copying of a temporary address; the Firefox extension notifies the user and supports one-click code copying.</li></ul></section>
+<section class="detail-section" aria-labelledby="section-3"><h2 id="section-3">A repeatable mail-flow checklist</h2><p>For a temporary address test, create an address, confirm its displayed validity period, send a test email to it and compare the content received through each intended interface. Record send and arrival times separately instead of assuming a delivery delay originates in one specific component.</p><p>Use controlled messages for attachment and code-extraction tests. Then check invalid input and the expired-address boundary. This is a practical checklist for testing the integration; the example recording on the page only demonstrates address creation and copying, not a measured delivery test.</p></section>
+<section class="detail-section" aria-labelledby="section-4"><h2 id="section-4">What this case demonstrates</h2><p>This project connects a Telegram workflow with asynchronous email delivery and persistent state. It is an example of backend-oriented QA and a user journey spanning more than one interface. The recording documents address creation; actual delivery and verification-code checks are separate scenarios.</p></section>
+
+        <div class="proof detail-external" aria-label="Project links"><a href="https://temp-mail.voxflow.uk/">VoxFlow web inbox</a><a href="https://t.me/tempmailtime_bot">Telegram bot</a><a href="https://addons.mozilla.org/en-US/firefox/addon/voxflow-temp-mail/">Firefox extension</a></div><p class="detail-return"><a href="../../#bots">Back to portfolio</a></p>
+      </div>
+      <figure class="detail-evidence" aria-label="Project evidence"><video src="../../assets/media/voxflow-inbox-loop.mp4" poster="../../assets/media/voxflow-inbox-poster.webp" width="760" height="1000" muted playsinline controls preload="none" aria-label="Screen recording of the VoxFlow Temp Mail web inbox: create a temporary address and copy it">Play the demonstration using the video controls.</video><figcaption>Authentic 5-second web-interface recording with an example address. No live private inbox or personal email is shown.</figcaption></figure>
+    </div>
+  </article>
+  <section class="detail-reach" aria-labelledby="detail-contact"><h2 id="detail-contact">Let’s talk about your project</h2><p>Need a Telegram bot, a web service or integration testing around asynchronous notifications? I can help establish the expected behaviour, inspect the relevant interfaces and reproduce failures.</p><div class="intro-actions"><a href="../../#contact" class="detail-contact-button">Contact</a><a href="../../cv/CV_Maksym_Kasianov_QA_EN.pdf" download="CV_Maksym_Kasianov_QA_EN.pdf">Download CV (PDF)</a></div></section>
+  <section class="detail-related" aria-labelledby="detail-related"><h2 id="detail-related">Explore related work</h2><ul><li><a href="../../services/qa-testing/">QA testing for web, mobile apps and APIs <span aria-hidden="true">↗</span></a><p>Manual QA, regression testing, reproducible bug reports and targeted automation for web services, Android and iOS apps, and REST APIs. View Maksym Kasianov’s project evidence.</p></li><li><a href="../../services/app-development/">Android apps, Telegram bots and AI integrations <span aria-hidden="true">↗</span></a><p>Development of Android and Flutter applications, web services, Telegram bots and AI integrations with API and database backends. See working product examples by Maksym Kasianov.</p></li><li><a href="../../case-studies/offer-ai/">Offer AI: testing a résumé from form to PDF <span aria-hidden="true">↗</span></a><p>A QA and development case study of Offer AI, an Android résumé builder: input validation, AI output, English and Ukrainian PDF/DOCX export, and FastAPI errors.</p></li></ul></section>
+</main>
+<footer><span>© 2026 Maksym Kasianov</span><a href="../../">Back to portfolio</a></footer>
+</body></html>

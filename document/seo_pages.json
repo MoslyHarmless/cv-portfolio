@@ -1,0 +1,576 @@
+{
+  "qa": {
+    "path": "services/qa-testing/",
+    "group": "services",
+    "related": [
+      "offer",
+      "rush",
+      "mail",
+      "development"
+    ],
+    "langs": {
+      "en": {
+        "title": "Web, Mobile & API QA Testing | Maksym Kasianov",
+        "h1": "QA testing for web, mobile apps and APIs",
+        "description": "Manual QA, regression testing, reproducible bug reports and targeted automation for web services, Android and iOS apps, and REST APIs. View Maksym Kasianov’s project evidence.",
+        "intro": "I test products from the user's point of view, then inspect the requests, data and states behind the interface. I can help you evaluate a new feature, reproduce a difficult defect or put repeatable checks in place before release.",
+        "sections": [
+          {
+            "h": "What I can test",
+            "p": [
+              "The useful test scope starts with the product and its risks, not a fixed list of clicks. We agree which devices, browsers, user journeys and environments matter."
+            ],
+            "bullets": [
+              "Web: navigation, forms, responsive layouts, cross-browser behaviour and failed requests.",
+              "Mobile: Android and iOS test scenarios, device and network changes, permissions, payment flows and localization.",
+              "REST API: request validation, status codes, JSON payloads, error responses and timeout behaviour; SQL checks when database access is provided.",
+              "Regression: the features that still need to work after a change, including repeatable smoke checks."
+            ]
+          },
+          {
+            "h": "How I work",
+            "p": [
+              "I first clarify acceptance criteria and isolate the main risks. I choose positive, negative and boundary cases using equivalence partitioning, state transitions and decision tables where useful. Testing may be exploratory as well as planned.",
+              "For a defect I record the affected version, environment, reproduction steps, expected and observed results, and the evidence needed to investigate. I use Postman, Chrome DevTools and Android tools to distinguish client behaviour from a backend problem."
+            ]
+          },
+          {
+            "h": "What you can receive",
+            "p": [
+              "The deliverables depend on the agreed scope. I can supply a test plan or checklist, test cases, prioritized bug reports and a summary of what was tested and what remains unverified. In Jira or TestRail, I can fit the work into an existing issue and test workflow."
+            ],
+            "bullets": [
+              "A clear release checklist for critical user flows.",
+              "Reproducible issue reports with screenshots or logs when available.",
+              "Targeted automated UI smoke and regression tests using Playwright or Selenium, with CI runs when the project supports them."
+            ]
+          },
+          {
+            "h": "Evidence from my own projects",
+            "p": [
+              "In Offer AI I checked English and Ukrainian PDF/DOCX exports, including fonts and special characters. In VoxFlow Temp Mail I checked mail delivery and code matching over IMAP/SMTP. RushVPN illustrates why I check actual connectivity, not only a Connected label during a network transition.",
+              "These independent projects show the checks in context. The linked studies include the test approach and, where recorded, a concrete expected-versus-observed result."
+            ]
+          }
+        ],
+        "cta": "Tell me which flow is failing or what you are preparing to release. A build URL, test account (when appropriate) and expected behaviour are enough to establish an initial scope."
+      },
+      "uk": {
+        "title": "QA-тестування вебсайтів, мобільних застосунків та API | Максим Касьянов",
+        "h1": "QA-тестування вебсайтів, мобільних застосунків та API",
+        "description": "Ручне й регресійне тестування, відтворювані баг-репорти та автоматизація перевірок для вебсервісів, Android, iOS і REST API. Приклади робіт Максима Касьянова.",
+        "intro": "Перевіряю продукт з погляду користувача, а також аналізую запити, дані та стани за інтерфейсом. Можу допомогти оцінити нову функцію, відтворити складний дефект або налагодити повторювані перевірки перед релізом.",
+        "sections": [
+          {
+            "h": "Що можу протестувати",
+            "p": [
+              "Обсяг тестування залежить від продукту та його ризиків, а не від кількості кліків. Узгоджуємо пристрої, браузери, сценарії та середовища, які мають значення."
+            ],
+            "bullets": [
+              "Веб: навігація, форми, адаптивна верстка, поведінка в різних браузерах і помилки запитів.",
+              "Мобільні застосунки: сценарії на Android та iOS, зміна пристроїв і мереж, дозволи, оплата, локалізація.",
+              "REST API: валідація запитів, коди відповіді, JSON, повідомлення про помилки й тайм-аути; SQL-перевірки за наявності доступу до бази.",
+              "Регресія: функції, які мають працювати після змін, зокрема повторювані smoke-перевірки."
+            ]
+          },
+          {
+            "h": "Як працюю",
+            "p": [
+              "Спочатку уточнюю критерії приймання й визначаю основні ризики. Для позитивних, негативних і граничних сценаріїв використовую класи еквівалентності, переходи станів і таблиці рішень, де це доречно. Поєдную заплановані та дослідницькі перевірки.",
+              "У баг-репорті вказую версію, середовище, кроки відтворення, очікуваний і фактичний результати та докази. Postman, Chrome DevTools і засоби Android допомагають відрізнити збій інтерфейсу від проблеми на бекенді."
+            ]
+          },
+          {
+            "h": "Що можна отримати",
+            "p": [
+              "Результат залежить від погодженого обсягу. Можу підготувати тест-план або чек-лист, тест-кейси, баг-репорти з пріоритетами та підсумок того, що перевірено і що ще потребує перевірки. Працюю з Jira та TestRail, якщо вони використовуються в проєкті."
+            ],
+            "bullets": [
+              "Чек-лист критичних сценаріїв для релізу.",
+              "Відтворювані звіти про дефекти зі скриншотами або журналами, коли вони доступні.",
+              "Автоматизація вибраних smoke- та регресійних UI-тестів на Playwright або Selenium із запуском у CI, якщо це підтримує проєкт."
+            ]
+          },
+          {
+            "h": "Докази з власних проєктів",
+            "p": [
+              "В Offer AI перевіряв експорт PDF/DOCX українською та англійською, зокрема шрифти й спеціальні символи. У VoxFlow Temp Mail перевіряв доставку листів, затримки й відповідність кодів через IMAP/SMTP. RushVPN показує, чому перевіряю реальне з’єднання, а не лише напис «Підключено» після зміни мережі.",
+              "Ці власні проєкти показують перевірки в контексті продукту. У детальних кейсах наведено підхід до тестування й, де вони зафіксовані, приклади очікуваної та фактичної поведінки."
+            ]
+          }
+        ],
+        "cta": "Розкажіть, який сценарій не працює або що готуєте до релізу. Посилання на збірку, тестовий обліковий запис за потреби й очікувана поведінка допоможуть визначити початковий обсяг."
+      }
+    },
+    "homeLabel": {
+      "en": "Web, mobile & API QA services",
+      "uk": "QA-тестування вебу, мобільних застосунків та API"
+    }
+  },
+  "development": {
+    "path": "services/app-development/",
+    "group": "services",
+    "related": [
+      "offer",
+      "mail",
+      "qa"
+    ],
+    "langs": {
+      "en": {
+        "title": "Android App, Telegram Bot & AI Development | Maksym Kasianov",
+        "h1": "Android apps, Telegram bots and AI integrations",
+        "description": "Development of Android and Flutter applications, web services, Telegram bots and AI integrations with API and database backends. See working product examples by Maksym Kasianov.",
+        "intro": "I build mobile and web products that connect a usable interface to the services and data behind it. I can help with an Android or Flutter application, a Telegram workflow, a web service, or an AI feature that fits into an existing product.",
+        "sections": [
+          {
+            "h": "What I can build",
+            "p": [
+              "I focus on a useful flow rather than beginning with a large feature list. A small working version is a useful way to clarify how a user signs in, enters data and receives a result."
+            ],
+            "bullets": [
+              "Android and Flutter: screens, forms, navigation, API calls, data and error states.",
+              "Telegram bots: commands, inline keyboards, notifications and links to existing web or backend services.",
+              "Web services: responsive interfaces, API endpoints, database-backed flows and integrations.",
+              "AI features: language-model output or speech recognition, with handling for limits, errors and fallback states."
+            ]
+          },
+          {
+            "h": "From requirements to a working version",
+            "p": [
+              "We define the expected behaviour, platforms, data and integrations first. Where payment, accounts or personal information are involved, these requirements need to be agreed separately. I then build the core workflow, connect the relevant API or database, and check the product with real scenarios and edge cases.",
+              "For an existing app, I can work on a scoped extension or diagnose a failing integration rather than replacing a working system. Handoff can include source code, setup instructions and the tests or checklist appropriate to the agreed scope."
+            ]
+          },
+          {
+            "h": "Technologies and real examples",
+            "p": [
+              "I work with Dart/Flutter, Python, FastAPI, PostgreSQL, JavaScript/TypeScript and HTML/CSS. The technology choice follows the product, not a promise that every stack will be used.",
+              "Offer AI connects an Android interface to a FastAPI backend and AI-assisted résumé generation. VoxFlow Temp Mail is an example of a Telegram workflow integrated with email and PostgreSQL. Interview AI — Aurora combines speech-to-text and LLM APIs; NutriScan AI connects a barcode-based flow to Open Food Facts."
+            ]
+          },
+          {
+            "h": "Quality is part of development",
+            "p": [
+              "I test form validation, API errors, unavailable data, lost network connections, permissions and boundary values as appropriate to the feature. AI outputs also need to be evaluated for invented facts, malformed output or unsuitable fallback behaviour.",
+              "The project cases below show how the components connect and which edge cases I tested while developing my own applications."
+            ]
+          }
+        ],
+        "cta": "If you have an idea, tell me what the user should be able to do, what platforms or services are involved, and whether you need a new product or an extension to an existing one."
+      },
+      "uk": {
+        "title": "Розробка Android-застосунків, Telegram-ботів та інтеграцій ШІ | Максим Касьянов",
+        "h1": "Розробка Android-застосунків, Telegram-ботів та інтеграцій ШІ",
+        "description": "Розробка Android і Flutter, вебсервісів, Telegram-ботів та інтеграцій ШІ з API й базами даних. Приклади робочих продуктів Максима Касьянова.",
+        "intro": "Створюю мобільні й вебпродукти, які поєднують зручний інтерфейс із сервісами та даними. Можу допомогти з Android- або Flutter-застосунком, сценарієм у Telegram, вебсервісом чи функцією ШІ в наявному продукті.",
+        "sections": [
+          {
+            "h": "Що можу розробити",
+            "p": [
+              "Починаю з потрібного користувачеві сценарію, а не з великого переліку функцій. Невелика робоча версія допомагає уточнити, як людина входить у систему, вводить дані й отримує результат."
+            ],
+            "bullets": [
+              "Android і Flutter: екрани, форми, навігація, виклики API, стани даних і помилок.",
+              "Telegram-боти: команди, інлайн-клавіатури, сповіщення та зв’язок із вебсервісами або бекендом.",
+              "Вебсервіси: адаптивні інтерфейси, API, сценарії з базами даних та інтеграції.",
+              "ШІ: інтеграція мовних моделей або розпізнавання мовлення з обробкою лімітів, помилок і резервних сценаріїв."
+            ]
+          },
+          {
+            "h": "Від вимог до робочої версії",
+            "p": [
+              "Спочатку визначаємо очікувану поведінку, платформи, дані та інтеграції. Оплату, облікові записи й персональні дані потрібно узгодити окремо. Далі будую основний сценарій, підключаю відповідні API або базу і перевіряю продукт на реальних та граничних випадках.",
+              "У наявному застосунку можу реалізувати окрему функцію або знайти причину збою інтеграції, не замінюючи робочу систему. Передача результату може включати вихідний код, інструкцію з налаштування та тести або чек-лист відповідно до обсягу."
+            ]
+          },
+          {
+            "h": "Технології та реальні приклади",
+            "p": [
+              "Працюю з Dart/Flutter, Python, FastAPI, PostgreSQL, JavaScript/TypeScript та HTML/CSS. Технології обираю під продукт, а не використовую весь стек заради переліку.",
+              "Offer AI поєднує Android-інтерфейс із бекендом FastAPI та створенням резюме за допомогою ШІ. VoxFlow Temp Mail є прикладом Telegram-сценарію, інтегрованого з електронною поштою та PostgreSQL. Interview AI — Aurora використовує розпізнавання мовлення та LLM API, а NutriScan AI — Open Food Facts у сценарії зі штрихкодами."
+            ]
+          },
+          {
+            "h": "Якість як частина розробки",
+            "p": [
+              "Залежно від функції перевіряю поля форми, помилки API, відсутність даних, втрату мережі, дозволи й граничні значення. Для ШІ також важливо перевіряти вигадані факти, зламаний формат відповіді та поведінку резервних сценаріїв.",
+              "Кейси нижче показують, як поєднані компоненти та які граничні сценарії я перевіряв під час розробки власних застосунків."
+            ]
+          }
+        ],
+        "cta": "Якщо маєте ідею, напишіть, що повинен робити користувач, які платформи чи сервіси потрібні та чи це новий продукт, чи розширення наявного."
+      }
+    },
+    "homeLabel": {
+      "en": "App, bot & AI development services",
+      "uk": "Розробка застосунків, Telegram-ботів та ШІ"
+    }
+  },
+  "offer": {
+    "path": "case-studies/offer-ai/",
+    "group": "cases",
+    "project": "offer-ai",
+    "related": [
+      "qa",
+      "development",
+      "rush"
+    ],
+    "external": [
+      [
+        "offer-ai",
+        "play"
+      ]
+    ],
+    "media": {
+      "type": "image",
+      "asset": "offer-export.webp",
+      "width": 584,
+      "height": 906
+    },
+    "langs": {
+      "en": {
+        "title": "Offer AI Case Study: Android Résumé PDF & API Testing | Maksym Kasianov",
+        "h1": "Offer AI: testing a résumé from form to PDF",
+        "description": "A QA and development case study of Offer AI, an Android résumé builder: input validation, AI output, English and Ukrainian PDF/DOCX export, and FastAPI errors.",
+        "intro": "I built Offer AI, an Android résumé builder with a FastAPI backend. Users enter their work history, generate or translate a résumé with AI, choose a template and export a document. A successful preview is not enough: the downloaded file also has to preserve the user's information and remain readable.",
+        "tech": "Android · FastAPI · OpenAI API · PostgreSQL",
+        "mediaAlt": "Offer AI export screen with an example résumé and a Save or send PDF action",
+        "mediaCaption": "Real example screen from the app’s Google Play listing. This is sample data, not a client’s résumé.",
+        "sections": [
+          {
+            "h": "Why the export flow matters",
+            "p": [
+              "The interface and exported document cross several boundaries: input, a generated response, template layout and the final file. Cyrillic can render correctly in a preview while a PDF font still fails, or a long entry can make a layout difficult to read. I checked the final PDF and DOCX directly rather than interpreting the preview as proof."
+            ]
+          },
+          {
+            "h": "What I tested",
+            "bullets": [
+              "Form validation: required fields, length limits, Cyrillic and special characters.",
+              "AI output: comparing generated or translated text against the supplied work history to catch invented facts and broken formatting.",
+              "Export: checking the fonts, encoding and layout of English and Ukrainian PDF and DOCX files.",
+              "Backend errors: inspecting status codes, error responses and timeouts in Postman."
+            ]
+          },
+          {
+            "h": "A repeatable test approach",
+            "p": [
+              "For a résumé export, start with a short valid example, then vary one input at a time: remove a required value, enter the allowed maximum length or use Ukrainian and English text with punctuation. Open the exported file separately and compare it with the preview and the original input.",
+              "The purpose is to detect data loss, text that no longer matches the source, or layout problems users only notice after sharing the document. For API failures, inspect whether the front end distinguishes a timeout or validation error from a completed generation."
+            ]
+          },
+          {
+            "h": "What this case demonstrates",
+            "p": [
+              "Offer AI combines product development and quality checks across a mobile form, backend, AI response and document export. The public store screen uses an example résumé; the verification described here focuses on whether the content survives each step of the workflow."
+            ]
+          }
+        ],
+        "cta": "Need a mobile application built or an export workflow checked? I can help define the test scope, examine the actual output and document reproducible issues."
+      },
+      "uk": {
+        "title": "Кейс Offer AI: тестування PDF-резюме Android та API | Максим Касьянов",
+        "h1": "Offer AI: тестування резюме від форми до PDF",
+        "description": "Кейс розробки й QA застосунку Offer AI для Android: валідація полів, відповіді ШІ, експорт PDF/DOCX українською та англійською, помилки FastAPI.",
+        "intro": "Я розробив Offer AI — конструктор резюме для Android із бекендом FastAPI. Користувач вводить досвід роботи, створює або перекладає резюме за допомогою ШІ, обирає шаблон і експортує документ. Успішного попереднього перегляду недостатньо: завантажений файл має зберігати інформацію та бути читабельним.",
+        "tech": "Android · FastAPI · OpenAI API · PostgreSQL",
+        "mediaAlt": "Екран експорту Offer AI зі зразком резюме та дією збереження або надсилання PDF",
+        "mediaCaption": "Справжній демонстраційний екран із Google Play. Показано зразок даних, а не резюме клієнта.",
+        "sections": [
+          {
+            "h": "Чому важливо перевіряти експорт",
+            "p": [
+              "Між інтерфейсом і готовим документом є кілька етапів: введення, згенерована відповідь, верстка шаблону та файл. Кирилиця може правильно відображатися у попередньому перегляді, але не в PDF через шрифти. Довгий запис може ускладнити читання. Я перевіряв готові PDF і DOCX окремо від попереднього перегляду."
+            ]
+          },
+          {
+            "h": "Що я перевіряв",
+            "bullets": [
+              "Валідація полів: обов’язкові значення, обмеження довжини, кирилиця й спецсимволи.",
+              "Відповіді ШІ: зіставлення створеного або перекладеного тексту з початковим досвідом роботи, пошук вигаданих фактів та порушень формату.",
+              "Експорт: шрифти, кодування й верстка PDF та DOCX українською й англійською.",
+              "Помилки бекенду: коди відповіді, повідомлення про помилки й тайм-аути в Postman."
+            ]
+          },
+          {
+            "h": "Як повторити перевірку",
+            "p": [
+              "Для експорту резюме варто почати з короткого валідного прикладу й змінювати по одному параметру: прибрати обов’язкове значення, ввести текст максимальної довжини або українські й англійські символи з пунктуацією. Потім відкрити готовий файл окремо та порівняти його з попереднім переглядом і початковими даними.",
+              "Мета — знайти втрату даних, розбіжності з вихідним текстом або проблеми верстки, які користувач помітить лише після надсилання документа. У разі помилки API перевіряємо, чи відрізняє інтерфейс тайм-аут або помилку валідації від завершеної генерації."
+            ]
+          },
+          {
+            "h": "Що показує цей кейс",
+            "p": [
+              "Offer AI поєднує розробку та QA на всіх етапах: мобільна форма, бекенд, відповідь ШІ й експорт документа. Публічний екран магазину показує зразок резюме; описані перевірки зосереджені на збереженні вмісту на кожному етапі."
+            ]
+          }
+        ],
+        "cta": "Потрібно розробити мобільний застосунок чи перевірити експорт документів? Можу допомогти визначити обсяг перевірок, проаналізувати готовий файл і задокументувати відтворювані дефекти."
+      }
+    },
+    "homeLabel": {
+      "en": "Read the Offer AI export case study",
+      "uk": "Детальний кейс експорту Offer AI"
+    }
+  },
+  "mail": {
+    "path": "case-studies/voxflow-temp-mail/",
+    "group": "cases",
+    "project": "bots",
+    "related": [
+      "qa",
+      "development",
+      "offer"
+    ],
+    "external": [
+      [
+        "bots",
+        "inbox"
+      ],
+      [
+        "bots",
+        "bot"
+      ],
+      [
+        "bots",
+        "firefox"
+      ]
+    ],
+    "media": {
+      "type": "video",
+      "asset": "voxflow-inbox-loop.mp4",
+      "poster": "voxflow-inbox-poster.webp",
+      "width": 760,
+      "height": 1000
+    },
+    "langs": {
+      "en": {
+        "title": "VoxFlow Temp Mail Case Study: Telegram Bot & Email Delivery | Maksym Kasianov",
+        "h1": "VoxFlow Temp Mail: email delivery and Telegram bot testing",
+        "description": "Development and QA case study of VoxFlow Temp Mail: temporary inbox web flow, Telegram bot commands, IMAP/SMTP latency, attachment and verification-code checks.",
+        "intro": "I built and tested the Telegram bot for VoxFlow Temp Mail. The service provides a temporary email address for 20 minutes, with a web inbox and a Firefox extension as additional access points. The challenge is not only generating an address: an awaited message and its code must arrive and remain identifiable across the interfaces.",
+        "tech": "Python · aiogram 3 · PostgreSQL · IMAP/SMTP",
+        "mediaAlt": "Screen recording of the VoxFlow Temp Mail web inbox: create a temporary address and copy it",
+        "mediaCaption": "Authentic 5-second web-interface recording with an example address. No live private inbox or personal email is shown.",
+        "sections": [
+          {
+            "h": "What can go wrong",
+            "p": [
+              "The visible inbox is only the end of a mail-delivery chain. A message can already be on the server while the Telegram user still waits for it. A code in a message may also be displayed incorrectly if it is extracted or copied from the wrong content.",
+              "I checked the connection between server delivery and the bot’s user-facing state, rather than assuming the bot was correct because it showed an active address."
+            ]
+          },
+          {
+            "h": "What I tested",
+            "bullets": [
+              "Bot commands and inline keyboards, including invalid input and repeated actions.",
+              "IMAP/SMTP delivery, latency and attachments; comparing the verification code in the email with the code shown by the bot.",
+              "Telegram Stars payment flow and the associated premium limits.",
+              "The web inbox example shows creation and copying of a temporary address; the Firefox extension notifies the user and supports one-click code copying."
+            ]
+          },
+          {
+            "h": "A repeatable mail-flow checklist",
+            "p": [
+              "For a temporary address test, create an address, confirm its displayed validity period, send a test email to it and compare the content received through each intended interface. Record send and arrival times separately instead of assuming a delivery delay originates in one specific component.",
+              "Use controlled messages for attachment and code-extraction tests. Then check invalid input and the expired-address boundary. This is a practical checklist for testing the integration; the example recording on the page only demonstrates address creation and copying, not a measured delivery test."
+            ]
+          },
+          {
+            "h": "What this case demonstrates",
+            "p": [
+              "This project connects a Telegram workflow with asynchronous email delivery and persistent state. It is an example of backend-oriented QA and a user journey spanning more than one interface. The recording documents address creation; actual delivery and verification-code checks are separate scenarios."
+            ]
+          }
+        ],
+        "cta": "Need a Telegram bot, a web service or integration testing around asynchronous notifications? I can help establish the expected behaviour, inspect the relevant interfaces and reproduce failures."
+      },
+      "uk": {
+        "title": "Кейс VoxFlow Temp Mail: Telegram-бот і тестування доставки пошти | Максим Касьянов",
+        "h1": "VoxFlow Temp Mail: доставка пошти й тестування Telegram-бота",
+        "description": "Кейс розробки й QA VoxFlow Temp Mail: тимчасова вебскринька, команди Telegram-бота, затримки IMAP/SMTP, вкладення та перевірка кодів підтвердження.",
+        "intro": "Я розробив і протестував Telegram-бота для VoxFlow Temp Mail. Сервіс створює тимчасову адресу на 20 хвилин, а вебскринька й розширення Firefox є додатковими способами доступу. Важливо не лише створити адресу: очікуваний лист і код мають надійти та залишатися впізнаваними в різних інтерфейсах.",
+        "tech": "Python · aiogram 3 · PostgreSQL · IMAP/SMTP",
+        "mediaAlt": "Запис вебскриньки VoxFlow Temp Mail: створення тимчасової адреси та її копіювання",
+        "mediaCaption": "Справжній 5-секундний запис вебінтерфейсу з демонстраційною адресою. Приватну скриньку й особисті листи не показано.",
+        "sections": [
+          {
+            "h": "Що може піти не так",
+            "p": [
+              "Видима скринька — останній етап ланцюга доставки листа. Повідомлення вже може бути на сервері, а користувач Telegram ще чекає. Код із листа також може відображатися некоректно, якщо його витягнуто чи скопійовано не з того фрагмента.",
+              "Я перевіряв зв’язок між доставкою на сервер та станом, який бачить користувач бота, а не робив висновок про роботу сервісу лише за активною адресою."
+            ]
+          },
+          {
+            "h": "Що я перевіряв",
+            "bullets": [
+              "Команди бота й інлайн-клавіатури, зокрема некоректне введення та повторні дії.",
+              "Доставка IMAP/SMTP, затримки та вкладення; зіставлення коду в листі з кодом, який показує бот.",
+              "Сценарій оплати Telegram Stars і відповідні преміум-ліміти.",
+              "Приклад вебскриньки показує створення й копіювання тимчасової адреси; розширення Firefox сповіщає про лист і дозволяє копіювати код одним натисканням."
+            ]
+          },
+          {
+            "h": "Чек-лист для повторення",
+            "p": [
+              "Для перевірки тимчасової адреси створіть її, звірте час дії, надішліть тестовий лист і порівняйте вміст у потрібних інтерфейсах. Час надсилання та надходження слід зафіксувати окремо, перш ніж визначати компонент, де виникла затримка.",
+              "Для сценаріїв вкладень та витягування коду використовуйте контрольовані повідомлення. Далі перевірте некоректне введення й момент закінчення дії адреси. Це практичний чек-лист інтеграції; демонстраційний запис на сторінці показує лише створення й копіювання, а не виміряну доставку."
+            ]
+          },
+          {
+            "h": "Що показує цей кейс",
+            "p": [
+              "Проєкт поєднує Telegram-сценарій, асинхронну доставку електронної пошти та збереження стану. Це приклад QA бекенду й сценарію в кількох інтерфейсах. Запис демонструє створення адреси; доставка й перевірка кодів є окремими сценаріями."
+            ]
+          }
+        ],
+        "cta": "Потрібен Telegram-бот, вебсервіс або перевірка асинхронних сповіщень? Можу допомогти визначити очікувану поведінку, проаналізувати інтерфейси та відтворити збої."
+      }
+    },
+    "homeLabel": {
+      "en": "Read the VoxFlow email delivery case study",
+      "uk": "Детальний кейс доставки VoxFlow"
+    }
+  },
+  "rush": {
+    "path": "case-studies/rushvpn/",
+    "group": "cases",
+    "project": "rushvpn",
+    "related": [
+      "qa",
+      "development",
+      "offer"
+    ],
+    "external": [
+      [
+        "rushvpn",
+        "site"
+      ]
+    ],
+    "langs": {
+      "en": {
+        "title": "RushVPN Case Study: Android VPN Network Handover Testing | Maksym Kasianov",
+        "h1": "RushVPN: testing network handover on Android",
+        "description": "RushVPN Android QA case study: a WireGuard tunnel stays marked Connected after switching Wi-Fi to mobile data. Read the concrete environment, steps, expected and observed behaviour.",
+        "intro": "I built and tested RushVPN, an Android WireGuard client with paid subscriptions. One important mobile scenario is switching from Wi-Fi to mobile data. A Connected label does not prove that traffic can actually reach a page, so I checked both the connection state and the user-visible result.",
+        "tech": "Android · WireGuard · RevenueCat · AdMob",
+        "report": {
+          "h": "Example bug report from project testing",
+          "rows": [
+            [
+              "Environment",
+              "Android 14 · Pixel 7 · RushVPN 1.3"
+            ],
+            [
+              "Steps",
+              "Connect on Wi-Fi, load a page, disable Wi-Fi with mobile data enabled and reload."
+            ],
+            [
+              "Expected",
+              "Traffic resumes through the tunnel within five seconds."
+            ],
+            [
+              "Observed",
+              "The status still reads Connected. Traffic returns only after a manual reconnect."
+            ]
+          ]
+        },
+        "sections": [
+          {
+            "h": "The user impact",
+            "p": [
+              "After a network change, the phone may show a connection as active while the application fails to deliver usable traffic. The case illustrates an inconsistent state: the indicator and the user's actual experience don't match. The expected time in the test is a scenario acceptance criterion, not a measured reliability claim."
+            ]
+          },
+          {
+            "h": "Other checks in the project",
+            "bullets": [
+              "Handover between Wi-Fi and mobile data: reconnect behaviour and tunnel states.",
+              "Onboarding and the Android system VPN permission, including permission denial.",
+              "Purchase, restore and expiry of subscriptions in the RevenueCat sandbox.",
+              "End-to-end UI/UX checks, including that ads do not obstruct core actions."
+            ]
+          },
+          {
+            "h": "How I isolate this class of issue",
+            "p": [
+              "A reproduction report should make the starting network and destination network clear. Observe the on-screen state and try the same action used before the network transition, such as reloading the page. Record the expected behaviour separately from what happened so a developer has a concrete scenario to investigate.",
+              "A useful retest would repeat the Wi-Fi-to-mobile transition after a change, and also exercise the reverse transition. If it is in scope, include temporary network loss and permission-denied states. These are suggested follow-up checks, not a claim that the illustrated defect has already been fixed."
+            ]
+          },
+          {
+            "h": "What this case demonstrates",
+            "p": [
+              "The example shows why an end-to-end verification matters for VPN or network-dependent mobile applications. A state label alone is insufficient. By documenting environment, steps and observed behaviour, I give a developer a reproducible scenario rather than a vague report that the network stops working."
+            ]
+          }
+        ],
+        "cta": "Working on an Android application with network changes, subscriptions or permissions? I can help define and reproduce these user flows, then report the conditions under which they fail."
+      },
+      "uk": {
+        "title": "Кейс RushVPN: тестування перемикання мережі Android VPN | Максим Касьянов",
+        "h1": "RushVPN: тестування перемикання мережі на Android",
+        "description": "Кейс QA RushVPN: тунель WireGuard залишається «Підключено» після зміни Wi-Fi на мобільні дані. Середовище, кроки, очікуваний і фактичний результати.",
+        "intro": "Я розробив і протестував RushVPN — Android-клієнт WireGuard із платною підпискою. Один із важливих мобільних сценаріїв — перемикання з Wi-Fi на мобільні дані. Напис «Підключено» не доводить, що трафік справді проходить, тому перевіряв стан з’єднання та результат, який бачить користувач.",
+        "tech": "Android · WireGuard · RevenueCat · AdMob",
+        "report": {
+          "h": "Приклад баг-репорту за матеріалами тестування",
+          "rows": [
+            [
+              "Середовище",
+              "Android 14 · Pixel 7 · RushVPN 1.3"
+            ],
+            [
+              "Кроки",
+              "Підключитися через Wi-Fi, відкрити сторінку, вимкнути Wi-Fi з активними мобільними даними та оновити сторінку."
+            ],
+            [
+              "Очікування",
+              "Трафік через тунель відновлюється протягом п’яти секунд."
+            ],
+            [
+              "Фактично",
+              "Статус залишається «Підключено». Трафік відновлюється лише після ручного перепідключення."
+            ]
+          ]
+        },
+        "sections": [
+          {
+            "h": "Вплив на користувача",
+            "p": [
+              "Після зміни мережі телефон може показувати активне з’єднання, хоча застосунок не передає потрібний трафік. Кейс ілюструє суперечливий стан: індикатор та реальний досвід користувача не збігаються. Очікуваний час у тесті є критерієм конкретного сценарію, а не виміряним показником надійності."
+            ]
+          },
+          {
+            "h": "Інші перевірки в проєкті",
+            "bullets": [
+              "Перемикання між Wi-Fi та мобільною мережею: перепідключення й стани тунелю.",
+              "Онбординг і системний дозвіл Android на VPN, зокрема відмова в дозволі.",
+              "Купівля, відновлення та закінчення підписки в пісочниці RevenueCat.",
+              "Наскрізна перевірка UI/UX, зокрема того, що реклама не заважає основним діям."
+            ]
+          },
+          {
+            "h": "Як локалізую подібну проблему",
+            "p": [
+              "У звіті про відтворення потрібно чітко вказати початкову й цільову мережі. Слід спостерігати за станом інтерфейсу та повторити дію, яку виконано до перемикання, наприклад оновити сторінку. Окремо фіксуємо очікуваний і фактичний результати, щоб розробник отримав конкретний сценарій.",
+              "Повторна перевірка після змін може включати той самий перехід з Wi-Fi на мобільні дані та зворотний напрямок. Якщо це входить до обсягу, додаємо тимчасову втрату мережі й відмову в дозволах. Це запропоновані подальші перевірки, а не твердження, що показаний дефект уже виправлено."
+            ]
+          },
+          {
+            "h": "Що показує цей кейс",
+            "p": [
+              "Приклад демонструє важливість наскрізної перевірки для VPN і мобільних застосунків, залежних від мережі. Самого індикатора стану недостатньо. Опис середовища, кроків і фактичного результату дає розробнику відтворюваний сценарій замість загального повідомлення про проблеми з мережею."
+            ]
+          }
+        ],
+        "cta": "Розробляєте Android-застосунок зі зміною мережі, підписками чи дозволами? Можу допомогти визначити й відтворити ці сценарії та описати умови, за яких виникають збої."
+      }
+    },
+    "homeLabel": {
+      "en": "Read the RushVPN network testing case study",
+      "uk": "Детальний кейс тестування мережі RushVPN"
+    }
+  }
+}

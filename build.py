@@ -10,7 +10,8 @@ import sys
 from html import escape
 from pathlib import Path
 
-from document.renderer import Edition, style as document_style, script as document_script
+from document.renderer import Edition, style as document_style, script as document_script, seo_pages
+from document.details import DETAIL_STYLE, detail_html, detail_path
 from content import BASE_URL, CONTACTS, CV_FILES, EDUCATION, JOBS, LINK_LABELS, PROJECTS, SKILLS, TEXT
 
 ROOT = Path(__file__).parent
@@ -124,10 +125,11 @@ def cv_md(lang):
 
 def sitemap():
     urls = ""
-    for lang in LANGS:
-        alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{BASE_URL}{PAGE_PATH[l]}"/>' for l in LANGS)
-        alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}"/>'
-        urls += f"  <url>\n    <loc>{BASE_URL}{PAGE_PATH[lang]}</loc>{alts}\n  </url>\n"
+    for route in ("", *(record["path"] for record in seo_pages.values())):
+        for lang in LANGS:
+            alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{BASE_URL}{PAGE_PATH[l]}{route}"/>' for l in LANGS)
+            alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}{route}"/>'
+            urls += f"  <url>\n    <loc>{BASE_URL}{PAGE_PATH[lang]}{route}</loc>{alts}\n  </url>\n"
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             f"{urls}</urlset>\n")
@@ -145,6 +147,10 @@ def main():
     write("assets/site.js", document_script)
     write("index.html", page("en"))
     write("uk/index.html", page("uk"))
+    write("assets/details.css", DETAIL_STYLE)
+    for key in seo_pages:
+        for lang in LANGS:
+            write(detail_path(key, lang)+"index.html", detail_html(key,lang))
     write("sitemap.xml", sitemap())
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /cv/print/\n\nSitemap: {BASE_URL}sitemap.xml\n")
     md_names = {"en": "CV_Maksym_Kasianov_QA_EN.md", "uk": "CV_Maksym_Kasianov_QA_UK.md"}

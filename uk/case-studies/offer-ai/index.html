@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кейс Offer AI: тестування PDF-резюме Android та API | Максим Касьянов</title>
+<meta name="description" content="Кейс розробки й QA застосунку Offer AI для Android: валідація полів, відповіді ШІ, експорт PDF/DOCX українською та англійською, помилки FastAPI.">
+<meta name="author" content="Максим Касьянов">
+<link rel="canonical" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/">
+<link rel="alternate" hreflang="en" href="https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/">
+<link rel="alternate" hreflang="uk" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/">
+<link rel="alternate" hreflang="x-default" href="https://moslyharmless.github.io/cv-portfolio/case-studies/offer-ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Максим Касьянов">
+<meta property="og:title" content="Кейс Offer AI: тестування PDF-резюме Android та API | Максим Касьянов">
+<meta property="og:description" content="Кейс розробки й QA застосунку Offer AI для Android: валідація полів, відповіді ШІ, експорт PDF/DOCX українською та англійською, помилки FastAPI.">
+<meta property="og:url" content="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/">
+<meta property="og:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Максим Касьянов — QA-інженер та розробник продуктів">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Кейс Offer AI: тестування PDF-резюме Android та API | Максим Касьянов">
+<meta name="twitter:description" content="Кейс розробки й QA застосунку Offer AI для Android: валідація полів, відповіді ШІ, експорт PDF/DOCX українською та англійською, помилки FastAPI.">
+<meta name="twitter:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta name="theme-color" content="#faf9f5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/#page","url":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/","name":"Кейс Offer AI: тестування PDF-резюме Android та API | Максим Касьянов","description":"Кейс розробки й QA застосунку Offer AI для Android: валідація полів, відповіді ШІ, експорт PDF/DOCX українською та англійською, помилки FastAPI.","inLanguage":"uk","author":{"@type":"Person","@id":"https://moslyharmless.github.io/cv-portfolio/#person","name":"Максим Касьянов","url":"https://moslyharmless.github.io/cv-portfolio/uk/"},"breadcrumb":{"@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Портфоліо","item":"https://moslyharmless.github.io/cv-portfolio/uk/"},{"@type":"ListItem","position":2,"name":"Offer AI: тестування резюме від форми до PDF","item":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/offer-ai/"}]}]}</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../../assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=cc859d3e99d5">
+<link rel="stylesheet" href="../../../assets/details.css?v=fbadd5aa8c91">
+</head><body id="top" class="detail-page">
+<a href="#main" class="skip">До змісту</a>
+<header class="mast">
+  <div class="identity"><a class="brand" href="../../../uk/"><span aria-hidden="true">MK</span><span class="sr">Максим Касьянов</span></a></div>
+  <div class="tools">
+    <nav id="nav" aria-label="Основна навігація"><a href="../../../uk/">Портфоліо</a><a href="../../../uk/#work">Проєкти</a><a href="../../../uk/#contact">Контакти</a></nav>
+    <nav class="languages choices" aria-label="Мова"><a href="../../../case-studies/offer-ai/" hreflang="en" lang="en" aria-label="English">EN</a><a href="../../../uk/case-studies/offer-ai/" hreflang="uk" lang="uk" aria-label="Українська" aria-current="page">Українська</a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article class="detail-article" aria-labelledby="detail-title">
+    <header class="detail-heading">
+      <nav class="crumbs" aria-label="Портфоліо"><a href="../../../uk/">Портфоліо</a><span aria-hidden="true">/</span><span>Кейс</span></nav>
+      <h1 id="detail-title">Offer AI: тестування резюме від форми до PDF</h1>
+      <p class="detail-intro">Я розробив Offer AI — конструктор резюме для Android із бекендом FastAPI. Користувач вводить досвід роботи, створює або перекладає резюме за допомогою ШІ, обирає шаблон і експортує документ. Успішного попереднього перегляду недостатньо: завантажений файл має зберігати інформацію та бути читабельним.</p>
+      <p class="detail-author">Автор <a href="../../../uk/#about">Максим Касьянов</a></p>
+      <p class="detail-stack">Android · FastAPI · OpenAI API · PostgreSQL</p>
+    </header>
+    <div class="detail-body">
+      <div class="detail-story">
+        
+        <section class="detail-section" aria-labelledby="section-1"><h2 id="section-1">Чому важливо перевіряти експорт</h2><p>Між інтерфейсом і готовим документом є кілька етапів: введення, згенерована відповідь, верстка шаблону та файл. Кирилиця може правильно відображатися у попередньому перегляді, але не в PDF через шрифти. Довгий запис може ускладнити читання. Я перевіряв готові PDF і DOCX окремо від попереднього перегляду.</p></section>
+<section class="detail-section" aria-labelledby="section-2"><h2 id="section-2">Що я перевіряв</h2><ul><li>Валідація полів: обов’язкові значення, обмеження довжини, кирилиця й спецсимволи.</li><li>Відповіді ШІ: зіставлення створеного або перекладеного тексту з початковим досвідом роботи, пошук вигаданих фактів та порушень формату.</li><li>Експорт: шрифти, кодування й верстка PDF та DOCX українською й англійською.</li><li>Помилки бекенду: коди відповіді, повідомлення про помилки й тайм-аути в Postman.</li></ul></section>
+<section class="detail-section" aria-labelledby="section-3"><h2 id="section-3">Як повторити перевірку</h2><p>Для експорту резюме варто почати з короткого валідного прикладу й змінювати по одному параметру: прибрати обов’язкове значення, ввести текст максимальної довжини або українські й англійські символи з пунктуацією. Потім відкрити готовий файл окремо та порівняти його з попереднім переглядом і початковими даними.</p><p>Мета — знайти втрату даних, розбіжності з вихідним текстом або проблеми верстки, які користувач помітить лише після надсилання документа. У разі помилки API перевіряємо, чи відрізняє інтерфейс тайм-аут або помилку валідації від завершеної генерації.</p></section>
+<section class="detail-section" aria-labelledby="section-4"><h2 id="section-4">Що показує цей кейс</h2><p>Offer AI поєднує розробку та QA на всіх етапах: мобільна форма, бекенд, відповідь ШІ й експорт документа. Публічний екран магазину показує зразок резюме; описані перевірки зосереджені на збереженні вмісту на кожному етапі.</p></section>
+
+        <div class="proof detail-external" aria-label="Посилання на проєкт"><a href="https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai">Offer AI у Google Play</a></div><p class="detail-return"><a href="../../../uk/#offer-ai">До портфоліо</a></p>
+      </div>
+      <figure class="detail-evidence" aria-label="Матеріали проєкту"><img src="../../../assets/media/offer-export.webp" width="584" height="906" loading="lazy" decoding="async" alt="Екран експорту Offer AI зі зразком резюме та дією збереження або надсилання PDF"><figcaption>Справжній демонстраційний екран із Google Play. Показано зразок даних, а не резюме клієнта.</figcaption></figure>
+    </div>
+  </article>
+  <section class="detail-reach" aria-labelledby="detail-contact"><h2 id="detail-contact">Обговорімо ваш проєкт</h2><p>Потрібно розробити мобільний застосунок чи перевірити експорт документів? Можу допомогти визначити обсяг перевірок, проаналізувати готовий файл і задокументувати відтворювані дефекти.</p><div class="intro-actions"><a href="../../../uk/#contact" class="detail-contact-button">Контакти</a><a href="../../../cv/CV_Maksym_Kasianov_QA_UA.pdf" download="CV_Maksym_Kasianov_QA_UA.pdf">Завантажити резюме (PDF)</a></div></section>
+  <section class="detail-related" aria-labelledby="detail-related"><h2 id="detail-related">Детальніше про інші роботи</h2><ul><li><a href="../../../uk/services/qa-testing/">QA-тестування вебсайтів, мобільних застосунків та API <span aria-hidden="true">↗</span></a><p>Ручне й регресійне тестування, відтворювані баг-репорти та автоматизація перевірок для вебсервісів, Android, iOS і REST API. Приклади робіт Максима Касьянова.</p></li><li><a href="../../../uk/services/app-development/">Розробка Android-застосунків, Telegram-ботів та інтеграцій ШІ <span aria-hidden="true">↗</span></a><p>Розробка Android і Flutter, вебсервісів, Telegram-ботів та інтеграцій ШІ з API й базами даних. Приклади робочих продуктів Максима Касьянова.</p></li><li><a href="../../../uk/case-studies/rushvpn/">RushVPN: тестування перемикання мережі на Android <span aria-hidden="true">↗</span></a><p>Кейс QA RushVPN: тунель WireGuard залишається «Підключено» після зміни Wi-Fi на мобільні дані. Середовище, кроки, очікуваний і фактичний результати.</p></li></ul></section>
+</main>
+<footer><span>© 2026 Максим Касьянов</span><a href="../../../uk/">До портфоліо</a></footer>
+</body></html>

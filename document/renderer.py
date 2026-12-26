@@ -13,6 +13,7 @@ SLUG='Document-Portfolio-Motion'
 def read(name):
     return (SOURCE/name).read_text(encoding='utf-8')
 facts=json.loads(read('facts.json'))
+seo_pages=json.loads(read('seo_pages.json'))
 copy=json.loads(read('approved.json'))|json.loads(read('copy.json'))
 copy['subscriptions']={'en':'Subscriptions','uk':'Підписки'}
 assert all(set(v)=={'en','uk'} and all(v.values()) for v in copy.values())
@@ -44,6 +45,17 @@ class Edition:
         return self.pair({l:rows[l][name] for l in ('en','uk')})
     def resource(self,key):
         return data(key) if self.single else self.prefix+('' if key.startswith('cv/') or key=='favicon.svg' else 'assets/')+key
+    def seo_link(self,key):
+        record=seo_pages[key]
+        def anchor(lang):
+            if self.single:
+                prefix='https://moslyharmless.github.io/cv-portfolio/'+('uk/' if lang=='uk' else '')
+                extra=f' class="{lang}" lang="{lang}"'
+            else:
+                prefix='./'
+                extra=''
+            return f'<a{extra} href="{prefix}{record["path"]}">{h(record["homeLabel"][lang])}</a>'
+        return anchor('en')+anchor('uk') if self.single else anchor(self.lang)
     def portrait(self):
         large=self.resource('images/maksym-portrait-960.webp')
         responsive='' if self.single else (
@@ -153,6 +165,7 @@ class Edition:
         if key=='skills-content':return self.skills()
         if key=='education-content':return self.school()
         kind,sub=key.split('.',1)
+        if kind=='seo':return self.seo_link(sub)
         if kind=='asset':return self.resource('media/'+sub)
         if kind=='motion':return self.motion_view(sub)
         if kind=='stills':return self.stills()

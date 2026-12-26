@@ -106,6 +106,7 @@
         <h3 id="case-title">Як я створив Offer AI</h3>
         <p>Я розробив Android-застосунок і його бекенд на FastAPI. Користувач описує свій досвід, а ШІ допомагає скласти й перекласти резюме або супровідний лист.</p>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.maksymkasianov.offerai">Offer AI у Google Play</a>
+        <div class="proof"><a href="./case-studies/offer-ai/">Детальний кейс експорту Offer AI</a></div>
         <p class="stack">Android · FastAPI · OpenAI API · PostgreSQL</p>
       </div>
       <div class="testing">
@@ -144,7 +145,7 @@
       <h3>Чи встигне надійти код?</h3>
       <p>Лист уже може бути на сервері, а користувач усе ще чекає на нього в Telegram. Я перевіряв доставку через IMAP і SMTP, вимірював затримку та звіряв код у листі з тим, що показує бот.</p><p>Розширення Firefox сповіщає про нові листи й дає змогу скопіювати код одним натисканням.</p>
       <p class="stack">Python · aiogram 3 · PostgreSQL · IMAP/SMTP</p>
-      <div class="proof"><a href="https://temp-mail.voxflow.uk/">Вебскринька</a><a href="https://t.me/tempmailtime_bot">Telegram-бот</a><a href="https://addons.mozilla.org/en-US/firefox/addon/voxflow-temp-mail/">Розширення Firefox</a><a class="guide-link" lang="uk" href="https://temp-mail.voxflow.uk/uk/telegram/">Інструкція до бота</a></div>
+      <div class="proof"><a href="https://temp-mail.voxflow.uk/">Вебскринька</a><a href="https://t.me/tempmailtime_bot">Telegram-бот</a><a href="https://addons.mozilla.org/en-US/firefox/addon/voxflow-temp-mail/">Розширення Firefox</a><a class="guide-link" lang="uk" href="https://temp-mail.voxflow.uk/uk/telegram/">Інструкція до бота</a> <a href="./case-studies/voxflow-temp-mail/">Детальний кейс доставки VoxFlow</a></div>
       <details><summary>Інші перевірки</summary><p>У боті я також перевіряв команди, некоректне введення, клавіатури та вкладення. В інших Telegram-проєктах працював із завантаженням відео, бронюванням і платежами через Telegram Stars.</p></details>
     </div>
   </article>
@@ -154,6 +155,7 @@
       <h2 id="rush-title" lang="en">RushVPN</h2>
       <p>Я розробив і протестував WireGuard-клієнт для Android із платною підпискою. Коли телефон змінює мережу, з’єднання має відновитися.</p>
       <a class="store" href="https://moslyharmless.github.io/rush-vpn-website/">Сайт RushVPN</a>
+      <div class="proof"><a href="./case-studies/rushvpn/">Детальний кейс тестування мережі RushVPN</a></div>
       <p class="stack">Android · WireGuard · RevenueCat · AdMob</p>
       <details><summary>Інші перевірки</summary><ul><li>Перемикання між Wi-Fi і мобільною мережею: автоперепідключення та стани тунелю</li><li>Купівля, відновлення та закінчення підписки в пісочниці RevenueCat</li><li>Онбординг і системний дозвіл на VPN, зокрема сценарій відмови</li><li>Реклама не заважає основним діям; наскрізна перевірка UI/UX</li></ul></details>
     </div>
@@ -207,8 +209,8 @@
   <section class="section spread services" id="services" aria-labelledby="services-title">
     <div class="aside"><h2 id="services-title">Послуги</h2></div>
     <dl class="ledger">
-      <div><dt>QA та регресійне тестування</dt><dd>Тестую сайти, мобільні застосунки й API, описую кроки відтворення дефектів та автоматизую стабільні перевірки. <a href="#report">RushVPN</a></dd></div>
-      <div><dt>Мобільні застосунки</dt><dd>Розробляю застосунки для Android і на Flutter, підключаю їх до API та налаштовую бази даних. <a href="#offer-ai">Offer AI</a>, <a href="#nutriscan">NutriScan AI</a>, <a href="#razom">Razom</a></dd></div>
+      <div><dt>QA та регресійне тестування</dt><dd>Тестую сайти, мобільні застосунки й API, описую кроки відтворення дефектів та автоматизую стабільні перевірки. <a href="#report">RushVPN</a>. <a href="./services/qa-testing/">QA-тестування вебу, мобільних застосунків та API</a></dd></div>
+      <div><dt>Мобільні застосунки</dt><dd>Розробляю застосунки для Android і на Flutter, підключаю їх до API та налаштовую бази даних. <a href="#offer-ai">Offer AI</a>, <a href="#nutriscan">NutriScan AI</a>, <a href="#razom">Razom</a>. <a href="./services/app-development/">Розробка застосунків, Telegram-ботів та ШІ</a></dd></div>
       <div><dt>Боти й вебсервіси</dt><dd>Поєдную сценарії в Telegram із вебінтерфейсами, електронною поштою та сповіщеннями. <a href="#bots">VoxFlow Temp Mail</a></dd></div>
       <div><dt>Інтеграції ШІ</dt><dd>Інтегрую мовні моделі й розпізнавання мовлення, перевіряю відповіді, тайм-аути та резервні сценарії. <a href="#aurora">Interview AI</a></dd></div>
     </dl>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="uk"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кейс RushVPN: тестування перемикання мережі Android VPN | Максим Касьянов</title>
+<meta name="description" content="Кейс QA RushVPN: тунель WireGuard залишається «Підключено» після зміни Wi-Fi на мобільні дані. Середовище, кроки, очікуваний і фактичний результати.">
+<meta name="author" content="Максим Касьянов">
+<link rel="canonical" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/">
+<link rel="alternate" hreflang="en" href="https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/">
+<link rel="alternate" hreflang="uk" href="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/">
+<link rel="alternate" hreflang="x-default" href="https://moslyharmless.github.io/cv-portfolio/case-studies/rushvpn/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Максим Касьянов">
+<meta property="og:title" content="Кейс RushVPN: тестування перемикання мережі Android VPN | Максим Касьянов">
+<meta property="og:description" content="Кейс QA RushVPN: тунель WireGuard залишається «Підключено» після зміни Wi-Fi на мобільні дані. Середовище, кроки, очікуваний і фактичний результати.">
+<meta property="og:url" content="https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/">
+<meta property="og:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Максим Касьянов — QA-інженер та розробник продуктів">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Кейс RushVPN: тестування перемикання мережі Android VPN | Максим Касьянов">
+<meta name="twitter:description" content="Кейс QA RushVPN: тунель WireGuard залишається «Підключено» після зміни Wi-Fi на мобільні дані. Середовище, кроки, очікуваний і фактичний результати.">
+<meta name="twitter:image" content="https://moslyharmless.github.io/cv-portfolio/og.png">
+<meta name="theme-color" content="#faf9f5">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/#page","url":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/","name":"Кейс RushVPN: тестування перемикання мережі Android VPN | Максим Касьянов","description":"Кейс QA RushVPN: тунель WireGuard залишається «Підключено» після зміни Wi-Fi на мобільні дані. Середовище, кроки, очікуваний і фактичний результати.","inLanguage":"uk","author":{"@type":"Person","@id":"https://moslyharmless.github.io/cv-portfolio/#person","name":"Максим Касьянов","url":"https://moslyharmless.github.io/cv-portfolio/uk/"},"breadcrumb":{"@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Портфоліо","item":"https://moslyharmless.github.io/cv-portfolio/uk/"},{"@type":"ListItem","position":2,"name":"RushVPN: тестування перемикання мережі на Android","item":"https://moslyharmless.github.io/cv-portfolio/uk/case-studies/rushvpn/"}]}]}</script>
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../../assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../../assets/site.css?v=cc859d3e99d5">
+<link rel="stylesheet" href="../../../assets/details.css?v=fbadd5aa8c91">
+</head><body id="top" class="detail-page">
+<a href="#main" class="skip">До змісту</a>
+<header class="mast">
+  <div class="identity"><a class="brand" href="../../../uk/"><span aria-hidden="true">MK</span><span class="sr">Максим Касьянов</span></a></div>
+  <div class="tools">
+    <nav id="nav" aria-label="Основна навігація"><a href="../../../uk/">Портфоліо</a><a href="../../../uk/#work">Проєкти</a><a href="../../../uk/#contact">Контакти</a></nav>
+    <nav class="languages choices" aria-label="Мова"><a href="../../../case-studies/rushvpn/" hreflang="en" lang="en" aria-label="English">EN</a><a href="../../../uk/case-studies/rushvpn/" hreflang="uk" lang="uk" aria-label="Українська" aria-current="page">Українська</a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <article class="detail-article" aria-labelledby="detail-title">
+    <header class="detail-heading">
+      <nav class="crumbs" aria-label="Портфоліо"><a href="../../../uk/">Портфоліо</a><span aria-hidden="true">/</span><span>Кейс</span></nav>
+      <h1 id="detail-title">RushVPN: тестування перемикання мережі на Android</h1>
+      <p class="detail-intro">Я розробив і протестував RushVPN — Android-клієнт WireGuard із платною підпискою. Один із важливих мобільних сценаріїв — перемикання з Wi-Fi на мобільні дані. Напис «Підключено» не доводить, що трафік справді проходить, тому перевіряв стан з’єднання та результат, який бачить користувач.</p>
+      <p class="detail-author">Автор <a href="../../../uk/#about">Максим Касьянов</a></p>
+      <p class="detail-stack">Android · WireGuard · RevenueCat · AdMob</p>
+    </header>
+    <div class="detail-body">
+      <div class="detail-story">
+        <section class="detail-report" aria-labelledby="example-report"><h2 id="example-report">Приклад баг-репорту за матеріалами тестування</h2><dl class="ledger"><div><dt>Середовище</dt><dd>Android 14 · Pixel 7 · RushVPN 1.3</dd></div><div><dt>Кроки</dt><dd>Підключитися через Wi-Fi, відкрити сторінку, вимкнути Wi-Fi з активними мобільними даними та оновити сторінку.</dd></div><div><dt>Очікування</dt><dd>Трафік через тунель відновлюється протягом п’яти секунд.</dd></div><div><dt>Фактично</dt><dd>Статус залишається «Підключено». Трафік відновлюється лише після ручного перепідключення.</dd></div></dl></section>
+        <section class="detail-section" aria-labelledby="section-1"><h2 id="section-1">Вплив на користувача</h2><p>Після зміни мережі телефон може показувати активне з’єднання, хоча застосунок не передає потрібний трафік. Кейс ілюструє суперечливий стан: індикатор та реальний досвід користувача не збігаються. Очікуваний час у тесті є критерієм конкретного сценарію, а не виміряним показником надійності.</p></section>
+<section class="detail-section" aria-labelledby="section-2"><h2 id="section-2">Інші перевірки в проєкті</h2><ul><li>Перемикання між Wi-Fi та мобільною мережею: перепідключення й стани тунелю.</li><li>Онбординг і системний дозвіл Android на VPN, зокрема відмова в дозволі.</li><li>Купівля, відновлення та закінчення підписки в пісочниці RevenueCat.</li><li>Наскрізна перевірка UI/UX, зокрема того, що реклама не заважає основним діям.</li></ul></section>
+<section class="detail-section" aria-labelledby="section-3"><h2 id="section-3">Як локалізую подібну проблему</h2><p>У звіті про відтворення потрібно чітко вказати початкову й цільову мережі. Слід спостерігати за станом інтерфейсу та повторити дію, яку виконано до перемикання, наприклад оновити сторінку. Окремо фіксуємо очікуваний і фактичний результати, щоб розробник отримав конкретний сценарій.</p><p>Повторна перевірка після змін може включати той самий перехід з Wi-Fi на мобільні дані та зворотний напрямок. Якщо це входить до обсягу, додаємо тимчасову втрату мережі й відмову в дозволах. Це запропоновані подальші перевірки, а не твердження, що показаний дефект уже виправлено.</p></section>
+<section class="detail-section" aria-labelledby="section-4"><h2 id="section-4">Що показує цей кейс</h2><p>Приклад демонструє важливість наскрізної перевірки для VPN і мобільних застосунків, залежних від мережі. Самого індикатора стану недостатньо. Опис середовища, кроків і фактичного результату дає розробнику відтворюваний сценарій замість загального повідомлення про проблеми з мережею.</p></section>
+
+        <div class="proof detail-external" aria-label="Посилання на проєкт"><a href="https://moslyharmless.github.io/rush-vpn-website/">Сайт RushVPN</a></div><p class="detail-return"><a href="../../../uk/#rushvpn">До портфоліо</a></p>
+      </div>
+      
+    </div>
+  </article>
+  <section class="detail-reach" aria-labelledby="detail-contact"><h2 id="detail-contact">Обговорімо ваш проєкт</h2><p>Розробляєте Android-застосунок зі зміною мережі, підписками чи дозволами? Можу допомогти визначити й відтворити ці сценарії та описати умови, за яких виникають збої.</p><div class="intro-actions"><a href="../../../uk/#contact" class="detail-contact-button">Контакти</a><a href="../../../cv/CV_Maksym_Kasianov_QA_UA.pdf" download="CV_Maksym_Kasianov_QA_UA.pdf">Завантажити резюме (PDF)</a></div></section>
+  <section class="detail-related" aria-labelledby="detail-related"><h2 id="detail-related">Детальніше про інші роботи</h2><ul><li><a href="../../../uk/services/qa-testing/">QA-тестування вебсайтів, мобільних застосунків та API <span aria-hidden="true">↗</span></a><p>Ручне й регресійне тестування, відтворювані баг-репорти та автоматизація перевірок для вебсервісів, Android, iOS і REST API. Приклади робіт Максима Касьянова.</p></li><li><a href="../../../uk/services/app-development/">Розробка Android-застосунків, Telegram-ботів та інтеграцій ШІ <span aria-hidden="true">↗</span></a><p>Розробка Android і Flutter, вебсервісів, Telegram-ботів та інтеграцій ШІ з API й базами даних. Приклади робочих продуктів Максима Касьянова.</p></li><li><a href="../../../uk/case-studies/offer-ai/">Offer AI: тестування резюме від форми до PDF <span aria-hidden="true">↗</span></a><p>Кейс розробки й QA застосунку Offer AI для Android: валідація полів, відповіді ШІ, експорт PDF/DOCX українською та англійською, помилки FastAPI.</p></li></ul></section>
+</main>
+<footer><span>© 2026 Максим Касьянов</span><a href="../../../uk/">До портфоліо</a></footer>
+</body></html>
