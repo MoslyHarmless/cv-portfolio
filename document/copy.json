@@ -330,5 +330,53 @@
   "motion.save": {
     "en": "Save image",
     "uk": "Зберегти"
+  },
+  "personal.greeting": {
+    "en": "Hello, I’m",
+    "uk": "Вітаю, я"
+  },
+  "personal.summary": {
+    "en": "Since 2022, I’ve been building and testing Android and Flutter apps, web services and Telegram bots. I integrate AI and APIs, and check how products behave in real user scenarios.",
+    "uk": "З 2022 року розробляю й тестую Android- та Flutter-застосунки, вебсервіси й Telegram-ботів. Інтегрую ШІ та API, перевіряю роботу продуктів у реальних сценаріях."
+  },
+  "personal.offer": {
+    "en": "How I can help",
+    "uk": "Чим можу допомогти"
+  },
+  "personal.mobile": {
+    "en": "Mobile & web development",
+    "uk": "Мобільна та веброзробка"
+  },
+  "personal.qa": {
+    "en": "QA: web, mobile & API",
+    "uk": "QA: веб, мобільні застосунки, API"
+  },
+  "personal.bots": {
+    "en": "Telegram bots & automation",
+    "uk": "Telegram-боти й автоматизація"
+  },
+  "personal.ai": {
+    "en": "AI integrations",
+    "uk": "Інтеграції ШІ"
+  },
+  "personal.contact": {
+    "en": "Get in touch",
+    "uk": "Зв’язатися"
+  },
+  "personal.work": {
+    "en": "View projects",
+    "uk": "Переглянути проєкти"
+  },
+  "personal.location": {
+    "en": "Zhytomyr, Ukraine",
+    "uk": "Житомир, Україна"
+  },
+  "personal.availability": {
+    "en": "Open to QA and development work",
+    "uk": "Відкритий до пропозицій у QA та розробці"
+  },
+  "personal.portrait": {
+    "en": "Portrait of Maksym Kasianov",
+    "uk": "Портрет Максима Касьянова"
   }
 }

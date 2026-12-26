@@ -16,7 +16,7 @@ copy=json.loads(read('approved.json'))|json.loads(read('copy.json'))
 copy['subscriptions']={'en':'Subscriptions','uk':'Підписки'}
 assert all(set(v)=={'en','uk'} and all(v.values()) for v in copy.values())
 template=read('page.html').replace('{{offer-content}}', read('offer.html'))
-style=read('site.css')+read('spreads.css')+read('motion.css')
+style=read('site.css')+read('spreads.css')+read('motion.css')+read('personal.css')
 script=read('site.js')+'\n'+read('motion.js')
 MIMES={'.woff':'font/woff','.mp4':'video/mp4','.webp':'image/webp','.pdf':'application/pdf','.svg':'image/svg+xml'}
 def data(name):
@@ -42,6 +42,14 @@ class Edition:
         return self.pair({l:rows[l][name] for l in ('en','uk')})
     def resource(self,key):
         return data(key) if self.single else self.prefix+('' if key.startswith('cv/') or key=='favicon.svg' else 'assets/')+key
+    def portrait(self):
+        large=self.resource('images/maksym-portrait-960.webp')
+        responsive='' if self.single else (
+            f' srcset="{self.resource("images/maksym-portrait-480.webp")} 480w, {large} 960w"'
+            ' sizes="(max-width: 46rem) 30vw, (max-width: 75rem) 40vw, 31rem"')
+        alt=h(copy['personal.portrait']['en' if self.single else self.lang])
+        return (f'<figure class="intro-portrait"><img src="{large}"{responsive} width="960" height="960"'
+                f' alt="{alt}" decoding="async" fetchpriority="high"></figure>')
     def film(self,kind):
         assert kind=='offer'
         key,name,box='film','Offer AI','plate player'
@@ -133,6 +141,7 @@ class Edition:
         key=m[1]
         if key in copy:return self.t(key)
         if key=='language-control':return self.languages()
+        if key=='portrait':return self.portrait()
         if key=='guide':
             def anchor(l):
                 cls=l if self.single else 'guide-link'
@@ -175,7 +184,6 @@ class Edition:
             head=read('head-'+self.lang+'.html')
             head+=f'''<link rel="icon" href="{self.prefix}favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{self.prefix}assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="{self.prefix}assets/media/offer-cover.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width:46.01rem)">
 <link rel="stylesheet" href="{self.prefix}assets/site.css">
 <script defer src="{self.prefix}assets/site.js"></script>
 '''

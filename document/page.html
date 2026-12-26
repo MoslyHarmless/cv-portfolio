@@ -1,7 +1,7 @@
 <body id="top">
 <a href="#main" class="skip">{{skip}}</a>
 <header class="mast">
-  <div class="identity"><h1 id="name">{{name}}</h1><p class="role">{{intro.role}}</p></div>
+  <div class="identity"><a class="brand" href="#top"><span aria-hidden="true">MK</span><span class="sr">{{name}}</span></a></div>
   <div class="tools">
     <nav id="nav" aria-labelledby="nav-label">
       <span class="sr" id="nav-label">{{nav}}</span>
@@ -12,18 +12,24 @@
   </div>
 </header>
 <main id="main" tabindex="-1">
-  <article id="offer-ai" aria-labelledby="project">
-    <div class="feature">
-      <div class="lead">
-        <h2 id="project" lang="en">Offer AI</h2>
-        <p class="subject">{{intro.subject}}</p>
-        <p class="note">{{intro.note}}</p>
-        <div class="actions">{{button.offer}}<a class="case-link" href="#case">{{read}}</a></div>
-      </div>
-      {{stage.offer}}
+  <section id="about" class="personal-intro" aria-labelledby="name">
+    <div class="intro-title">
+      <p class="intro-greeting">{{personal.greeting}}</p>
+      <h1 id="name">{{name}}</h1>
+      <p class="intro-role">{{intro.role}}</p>
     </div>
-    {{offer-content}}
-  </article>
+    {{portrait}}
+    <div class="intro-details">
+      <p class="intro-summary">{{personal.summary}}</p>
+      <p class="intro-offers-title">{{personal.offer}}</p>
+      <ul class="intro-offers">
+        <li>{{personal.mobile}}</li><li>{{personal.qa}}</li>
+        <li>{{personal.bots}}</li><li>{{personal.ai}}</li>
+      </ul>
+      <div class="intro-actions">{{pdf.hero}}<a class="intro-contact" href="#contact">{{personal.contact}}</a><a class="intro-work" href="#work">{{personal.work}} <span aria-hidden="true">↓</span></a></div>
+      <p class="intro-location">{{personal.availability}} <span aria-hidden="true">·</span> {{personal.location}}</p>
+    </div>
+  </section>
 
   <section id="work" class="directory" aria-labelledby="work-title">
     <div><h2 id="work-title">{{projects}}</h2></div>
@@ -38,6 +44,19 @@
       <a href="#services">{{services}}</a><a href="#approach">{{method}}</a><a href="#experience">{{experience}}</a><a href="#skills">{{skills}}</a><a href="#education">{{education}}</a>
     </nav>
   </section>
+
+  <article id="offer-ai" aria-labelledby="project">
+    <div class="feature">
+      <div class="lead">
+        <h2 id="project" lang="en">Offer AI</h2>
+        <p class="subject">{{intro.subject}}</p>
+        <p class="note">{{intro.note}}</p>
+        <div class="actions">{{button.offer}}<a class="case-link" href="#case">{{read}}</a></div>
+      </div>
+      {{stage.offer}}
+    </div>
+    {{offer-content}}
+  </article>
 
   <article id="bots" class="section motion-case mail-case" aria-labelledby="bots-title">
     <div class="motion-intro">

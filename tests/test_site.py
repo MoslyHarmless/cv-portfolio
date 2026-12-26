@@ -20,6 +20,26 @@ class Elements(HTMLParser):
         return [a for t, a in self.nodes if t == tag]
 
 class SiteRegression(unittest.TestCase):
+    def test_personal_first_and_portrait(self):
+        for lang, suffix in PAGE_PATH.items():
+            with self.subTest(lang=lang):
+                source=page(lang); d=Elements(source)
+                main_index=next(i for i,(t,a) in enumerate(d.nodes) if t=="main")
+                self.assertEqual(d.nodes[main_index+1][1].get("id"), "about")
+                self.assertEqual(len(d.attrs("h1")),1)
+                self.assertEqual(d.attrs("h1")[0].get("id"),"name")
+                indices={a.get("id"):i for i,(_,a) in enumerate(d.nodes) if a.get("id")}
+                self.assertLess(indices["about"],indices["work"])
+                self.assertLess(indices["work"],indices["offer-ai"])
+                image=next(a for a in d.attrs("img") if "maksym-portrait" in a["src"])
+                self.assertEqual(image.get("fetchpriority"),"high")
+                self.assertEqual(image.get("width"),"960")
+                self.assertEqual(image.get("height"),"960")
+                self.assertTrue(image["alt"])
+                for candidate in image["srcset"].split(","):
+                    self.assertTrue((ROOT/suffix/candidate.strip().split()[0]).is_file())
+                self.assertEqual(len([a for a in d.attrs("a") if a.get("download")==CV_FILES[lang]]),4)
+
     def test_routes_content_and_assets(self):
         for lang, suffix in PAGE_PATH.items():
             with self.subTest(lang=lang):

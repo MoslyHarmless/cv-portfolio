@@ -1,0 +1,101 @@
+
+
+/* Personal first screen — preserve the Document edition's paper, typography and rule system. */
+.mast .brand {
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:1.62rem;font-weight:700;line-height:1;letter-spacing:-.09em;
+  text-decoration:none;min-width:2.75rem;min-height:2.75rem;
+}
+.mast .brand:hover{color:var(--accent)}
+.personal-intro {
+  display:grid;
+  grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);
+  grid-template-areas:"title portrait" "details portrait";
+  align-items:center;align-content:center;
+  column-gap:clamp(2.2rem,6.8vw,8rem);row-gap:1.35rem;
+  padding-block:clamp(2.8rem,6.6vw,6.3rem);
+}
+.intro-title{grid-area:title;align-self:end;min-width:0}
+.intro-greeting{font-size:var(--small);letter-spacing:-.012em;color:var(--secondary);margin-bottom:.8rem}
+.personal-intro h1{
+  width:100%;font-size:clamp(3rem,5.8vw,6.3rem);
+  line-height:.99;font-weight:700;letter-spacing:-.068em;text-wrap:balance
+}
+.intro-role{
+  margin-top:1rem;font-size:clamp(1.21rem,1.83vw,1.9rem);
+  color:var(--accent);line-height:1.26;letter-spacing:-.035em;text-wrap:balance
+}
+.intro-details{grid-area:details;align-self:start;min-width:0}
+.intro-summary{font-size:clamp(1.06rem,1.3vw,1.4rem);line-height:1.53;max-width:52ch;text-wrap:pretty}
+.intro-offers-title{margin-top:1.5rem;font-weight:700;font-size:var(--small);line-height:1.4}
+.intro-offers{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:.46rem .9rem;padding:0;margin:.65rem 0 0;list-style:none;
+  font-size:clamp(.99rem,1.13vw,1.2rem);line-height:1.42;color:var(--secondary)
+}
+.intro-offers li{display:flex;align-items:baseline;gap:.55em}
+.intro-offers li::before{content:"";width:.4rem;height:.4rem;border-radius:50%;background:var(--accent);flex:0 0 auto;transform:translateY(-.15em)}
+.intro-actions{
+  display:flex;align-items:center;flex-wrap:wrap;gap:.65rem 1.3rem;
+  margin-top:clamp(1.45rem,2.8vw,2.7rem);font-size:clamp(.99rem,1.15vw,1.18rem);
+}
+.intro-actions a{min-height:2.85rem;display:inline-flex;align-items:center;gap:.35em}
+.intro-actions a[download]{
+  background:var(--accent);color:#fff;border-radius:3px;
+  padding:.8em 1.1em;text-decoration:none;line-height:1.25
+}
+.intro-actions a[download]:hover{background:#1b40ae}
+.intro-actions a[download] .type{font-size:.85em;color:#edf1ff}
+.intro-contact{color:var(--ink)}
+.intro-work{color:var(--secondary);text-decoration:none}
+.intro-work:hover{color:var(--accent);text-decoration:underline}
+.intro-location{font-size:clamp(.87rem,1vw,1rem);color:var(--secondary);margin-top:1.2rem;line-height:1.5}
+.intro-portrait{grid-area:portrait;justify-self:end;width:min(100%,32rem);align-self:center;min-width:0}
+.intro-portrait img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#dce1e4}
+#offer-ai{border-top:1px solid var(--ink)}
+@media(max-width:75rem){
+  .personal-intro{column-gap:clamp(1.75rem,4.6vw,4rem);padding-block:clamp(2.45rem,5vw,4.2rem)}
+  .personal-intro h1{font-size:clamp(3.1rem,5.9vw,4.9rem)}
+}
+@media(max-width:61rem){
+  .personal-intro{grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);column-gap:2rem}
+  .intro-offers{grid-template-columns:minmax(0,1fr)}
+  .intro-actions{gap:.5rem 1.05rem}
+}
+@media(max-width:46rem){
+  .mast .brand{grid-column:1;grid-row:1;justify-self:start;min-height:2.5rem}
+  .mast #nav{grid-row:2}
+  .personal-intro{
+    display:grid;grid-template-columns:minmax(0,1fr) clamp(6rem,30vw,9rem);
+    grid-template-areas:"title portrait" "details details";
+    column-gap:1rem;row-gap:1.35rem;align-items:center;
+    padding-block:1.65rem 2.25rem
+  }
+  .intro-title{align-self:center}
+  .intro-greeting{font-size:.91rem;margin-bottom:.4rem}
+  .personal-intro h1{font-size:clamp(2.2rem,8vw,3.15rem);line-height:1.04;letter-spacing:-.055em;overflow-wrap:normal;text-wrap:initial}
+  .intro-role{font-size:clamp(.99rem,3.65vw,1.2rem);margin-top:.55rem;line-height:1.32;text-wrap:initial}
+  .intro-portrait{width:100%;align-self:center}
+  .intro-summary{font-size:1.065rem;max-width:none;line-height:1.5}
+  .intro-offers-title{margin-top:1.15rem}
+  .intro-offers{grid-template-columns:minmax(0,1fr);margin-top:.48rem;gap:.34rem}
+  .intro-actions{margin-top:1.2rem;column-gap:1rem}
+  .intro-actions a[download]{padding:.73em .86em}
+  .intro-location{font-size:.9rem;margin-top:.85rem}
+}
+@media(max-width:23rem){
+  .personal-intro{column-gap:.75rem;grid-template-columns:minmax(0,1fr) 6rem;row-gap:1.1rem;padding-top:1.5rem}
+  .personal-intro h1{font-size:clamp(1.98rem,7.5vw,2.2rem)}
+  .intro-role{font-size:.96rem}
+  .intro-actions{column-gap:.8rem}
+}
+@media print{
+  .personal-intro{padding:1.6rem 0;grid-template-columns:1.6fr 1fr;column-gap:1.5rem;row-gap:.8rem}
+  .personal-intro h1{font-size:2.3rem}
+  .intro-portrait{width:min(100%,12rem)}
+  .intro-actions{display:none}
+}
+@media(forced-colors:active){
+  .intro-actions a[download]{border:1px solid ButtonText}
+  .intro-offers li::before{background:CanvasText}
+}
